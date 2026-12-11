@@ -1,0 +1,884 @@
+[
+  {
+    "question_id": "DLC-001",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Image acquisition hashes and EWF metadata"
+  },
+  {
+    "question_id": "DLC-001",
+    "image_id": "RM#2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Image acquisition hashes and EWF metadata"
+  },
+  {
+    "question_id": "DLC-001",
+    "image_id": "RM#3-Type1",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Image acquisition hashes and EWF metadata"
+  },
+  {
+    "question_id": "DLC-001",
+    "image_id": "RM#3-Type2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Image acquisition hashes and EWF metadata"
+  },
+  {
+    "question_id": "DLC-001",
+    "image_id": "RM#3-Type3",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Image acquisition hashes and EWF metadata"
+  },
+  {
+    "question_id": "DLC-002",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Partition table"
+  },
+  {
+    "question_id": "DLC-003",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SOFTWARE registry CurrentVersion"
+  },
+  {
+    "question_id": "DLC-004",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SYSTEM registry TimeZoneInformation"
+  },
+  {
+    "question_id": "DLC-005",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SYSTEM registry ComputerName"
+  },
+  {
+    "question_id": "DLC-006",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SAM registry and Security event log"
+  },
+  {
+    "question_id": "DLC-007",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Security event log and SAM"
+  },
+  {
+    "question_id": "DLC-008",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SYSTEM registry and System event log"
+  },
+  {
+    "question_id": "DLC-009",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SYSTEM registry TCP/IP interfaces"
+  },
+  {
+    "question_id": "DLC-010",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SOFTWARE uninstall registry and installation logs"
+  },
+  {
+    "question_id": "DLC-011",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "NTUSER.DAT UserAssist and Prefetch"
+  },
+  {
+    "question_id": "DLC-012",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Security and System event logs"
+  },
+  {
+    "question_id": "DLC-013",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Browser history and installed application registry"
+  },
+  {
+    "question_id": "DLC-014",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Browser profile directories"
+  },
+  {
+    "question_id": "DLC-015",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Chrome History and IE WebCache"
+  },
+  {
+    "question_id": "DLC-016",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Chrome History and IE WebCache"
+  },
+  {
+    "question_id": "DLC-017",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "NTUSER.DAT WordWheelQuery"
+  },
+  {
+    "question_id": "DLC-018",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SOFTWARE registry and Outlook profile"
+  },
+  {
+    "question_id": "DLC-019",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Outlook OST path"
+  },
+  {
+    "question_id": "DLC-020",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Outlook profile and OST headers"
+  },
+  {
+    "question_id": "DLC-021",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Outlook OST including deleted records"
+  },
+  {
+    "question_id": "DLC-022",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SYSTEM USBSTOR and MountedDevices"
+  },
+  {
+    "question_id": "DLC-022",
+    "image_id": "RM#1",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "SYSTEM USBSTOR and MountedDevices"
+  },
+  {
+    "question_id": "DLC-022",
+    "image_id": "RM#2",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "SYSTEM USBSTOR and MountedDevices"
+  },
+  {
+    "question_id": "DLC-023",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "NTFS $MFT and $UsnJrnl"
+  },
+  {
+    "question_id": "DLC-024",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "NTUSER.DAT Map Network Drive MRU and RunMRU"
+  },
+  {
+    "question_id": "DLC-025",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "UsrClass.dat ShellBags for RM#2"
+  },
+  {
+    "question_id": "DLC-025",
+    "image_id": "RM#2",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "UsrClass.dat ShellBags for RM#2"
+  },
+  {
+    "question_id": "DLC-026",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Office MRU and shortcut records for RM#2"
+  },
+  {
+    "question_id": "DLC-026",
+    "image_id": "RM#2",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "Office MRU and shortcut records for RM#2"
+  },
+  {
+    "question_id": "DLC-027",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "UsrClass.dat ShellBags for network share"
+  },
+  {
+    "question_id": "DLC-028",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Office MRU and shortcut records for network share"
+  },
+  {
+    "question_id": "DLC-029",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Google Drive logs and application traces"
+  },
+  {
+    "question_id": "DLC-030",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Google Drive transaction logs"
+  },
+  {
+    "question_id": "DLC-031",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Google Drive sync configuration and account traces"
+  },
+  {
+    "question_id": "DLC-032",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "CD burning application traces and Prefetch"
+  },
+  {
+    "question_id": "DLC-032",
+    "image_id": "RM#3-Type3",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "CD burning application traces and Prefetch"
+  },
+  {
+    "question_id": "DLC-033",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "CD burning events and filesystem timeline"
+  },
+  {
+    "question_id": "DLC-033",
+    "image_id": "RM#3-Type3",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "CD burning events and filesystem timeline"
+  },
+  {
+    "question_id": "DLC-034",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "PC NTFS transaction logs"
+  },
+  {
+    "question_id": "DLC-034",
+    "image_id": "RM#3-Type3",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "PC NTFS transaction logs"
+  },
+  {
+    "question_id": "DLC-035",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Office MRU and shortcut records for CD-R"
+  },
+  {
+    "question_id": "DLC-035",
+    "image_id": "RM#3-Type3",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "Office MRU and shortcut records for CD-R"
+  },
+  {
+    "question_id": "DLC-036",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "NTFS $MFT timestamps"
+  },
+  {
+    "question_id": "DLC-037",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Print-related artifacts and XPS timeline"
+  },
+  {
+    "question_id": "DLC-038",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Thumbcache directory"
+  },
+  {
+    "question_id": "DLC-039",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Thumbcache 256 database"
+  },
+  {
+    "question_id": "DLC-040",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Sticky Notes directory"
+  },
+  {
+    "question_id": "DLC-041",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Sticky Notes database"
+  },
+  {
+    "question_id": "DLC-042",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "SYSTEM service configuration and Windows Search index"
+  },
+  {
+    "question_id": "DLC-043",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Windows Search index database"
+  },
+  {
+    "question_id": "DLC-044",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Windows Search index IE records"
+  },
+  {
+    "question_id": "DLC-045",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Windows Search index email records"
+  },
+  {
+    "question_id": "DLC-046",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Windows Search index Desktop records"
+  },
+  {
+    "question_id": "DLC-047",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Volume Shadow Copy metadata"
+  },
+  {
+    "question_id": "DLC-048",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Volume Shadow Copy Google Drive artifacts and current image"
+  },
+  {
+    "question_id": "DLC-049",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Volume Shadow Copy snapshot.db cloud_entry deleted records"
+  },
+  {
+    "question_id": "DLC-050",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Volume Shadow Copy and Outlook OST exclusion evidence"
+  },
+  {
+    "question_id": "DLC-051",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Recycle Bin metadata and files"
+  },
+  {
+    "question_id": "DLC-052",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "UserAssist Prefetch and deletion traces"
+  },
+  {
+    "question_id": "DLC-053",
+    "image_id": "RM#2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "RM#2 deleted filesystem entries and recovered content"
+  },
+  {
+    "question_id": "DLC-054",
+    "image_id": "RM#2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "RM#2 deleted file evidence and filesystem metadata"
+  },
+  {
+    "question_id": "DLC-055",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "PC and RM#2 file metadata and content comparison"
+  },
+  {
+    "question_id": "DLC-055",
+    "image_id": "RM#2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "PC and RM#2 file metadata and content comparison"
+  },
+  {
+    "question_id": "DLC-056",
+    "image_id": "RM#3-Type3",
+    "role": "answer_evidence_scope",
+    "artifact_target": "RM#3 hidden files and content comparison"
+  },
+  {
+    "question_id": "DLC-057",
+    "image_id": "RM#3-Type3",
+    "role": "answer_evidence_scope",
+    "artifact_target": "RM#3 filesystem metadata and hidden file evidence"
+  },
+  {
+    "question_id": "DLC-058",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact timeline"
+  },
+  {
+    "question_id": "DLC-058",
+    "image_id": "RM#2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact timeline"
+  },
+  {
+    "question_id": "DLC-058",
+    "image_id": "RM#3-Type3",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact timeline"
+  },
+  {
+    "question_id": "DLC-059",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact data transfer evidence"
+  },
+  {
+    "question_id": "DLC-059",
+    "image_id": "RM#2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact data transfer evidence"
+  },
+  {
+    "question_id": "DLC-059",
+    "image_id": "RM#3-Type3",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact data transfer evidence"
+  },
+  {
+    "question_id": "DLC-060",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact case synthesis"
+  },
+  {
+    "question_id": "DLC-060",
+    "image_id": "RM#2",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact case synthesis"
+  },
+  {
+    "question_id": "DLC-060",
+    "image_id": "RM#3-Type3",
+    "role": "answer_evidence_scope",
+    "artifact_target": "Cross-artifact case synthesis"
+  },
+  {
+    "question_id": "DLC-061",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_SOFTWARE.txt"
+  },
+  {
+    "question_id": "DLC-062",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_SYSTEM.txt"
+  },
+  {
+    "question_id": "DLC-063",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-064",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_System.txt"
+  },
+  {
+    "question_id": "DLC-065",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_System.txt"
+  },
+  {
+    "question_id": "DLC-066",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/timeline_utc.csv"
+  },
+  {
+    "question_id": "DLC-067",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/timeline_utc.csv"
+  },
+  {
+    "question_id": "DLC-068",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/recycle_bin.txt"
+  },
+  {
+    "question_id": "DLC-069",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_SOFTWARE.txt"
+  },
+  {
+    "question_id": "DLC-070",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-071",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-072",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-073",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-074",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-075",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-076",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_SOFTWARE.txt"
+  },
+  {
+    "question_id": "DLC-077",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-078",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_Security.txt"
+  },
+  {
+    "question_id": "DLC-079",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-080",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-081",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-082",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-083",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_System.txt"
+  },
+  {
+    "question_id": "DLC-084",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-085",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-086",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-087",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/evtx_System.txt"
+  },
+  {
+    "question_id": "DLC-088",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-089",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/artifacts/Chrome_History.sqlite"
+  },
+  {
+    "question_id": "DLC-090",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/artifacts/Chrome_History.sqlite"
+  },
+  {
+    "question_id": "DLC-091",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/artifacts/Chrome_History.sqlite"
+  },
+  {
+    "question_id": "DLC-092",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/artifacts/Chrome_History.sqlite"
+  },
+  {
+    "question_id": "DLC-093",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/artifacts/Chrome_History.sqlite"
+  },
+  {
+    "question_id": "DLC-094",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/artifacts/Chrome_History.sqlite"
+  },
+  {
+    "question_id": "DLC-095",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-095",
+    "image_id": "RM#1",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-096",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-097",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-098",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-099",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/timeline_utc.csv"
+  },
+  {
+    "question_id": "DLC-100",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-101",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/email.export/Root - Mailbox/IPM_SUBTREE/"
+  },
+  {
+    "question_id": "DLC-102",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/email.export/Root - Mailbox/IPM_SUBTREE/"
+  },
+  {
+    "question_id": "DLC-103",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/email.export/Root - Mailbox/IPM_SUBTREE/"
+  },
+  {
+    "question_id": "DLC-104",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/email.export/Root - Mailbox/IPM_SUBTREE/"
+  },
+  {
+    "question_id": "DLC-105",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/email.export/Root - Mailbox/IPM_SUBTREE/"
+  },
+  {
+    "question_id": "DLC-106",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_SOFTWARE.txt"
+  },
+  {
+    "question_id": "DLC-106",
+    "image_id": "RM#1",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_SOFTWARE.txt"
+  },
+  {
+    "question_id": "DLC-107",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_SYSTEM.txt"
+  },
+  {
+    "question_id": "DLC-107",
+    "image_id": "RM#1",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_SYSTEM.txt"
+  },
+  {
+    "question_id": "DLC-107",
+    "image_id": "RM#2",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_SYSTEM.txt"
+  },
+  {
+    "question_id": "DLC-108",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_SOFTWARE.txt"
+  },
+  {
+    "question_id": "DLC-108",
+    "image_id": "RM#2",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_SOFTWARE.txt"
+  },
+  {
+    "question_id": "DLC-109",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-109",
+    "image_id": "RM#1",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-110",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-110",
+    "image_id": "RM#3-Type3",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-111",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-112",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-113",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/timeline_utc.csv"
+  },
+  {
+    "question_id": "DLC-114",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/artifacts/Chrome_History.sqlite"
+  },
+  {
+    "question_id": "DLC-115",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-116",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-117",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/recycle_bin.txt"
+  },
+  {
+    "question_id": "DLC-118",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/timeline_utc.csv"
+  },
+  {
+    "question_id": "DLC-119",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-119",
+    "image_id": "RM#3-Type3",
+    "role": "referenced_media_not_required_evidence",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  },
+  {
+    "question_id": "DLC-120",
+    "image_id": "PC",
+    "role": "answer_evidence_scope",
+    "artifact_target": "facts/reg_NTUSER.DAT.txt"
+  }
+]

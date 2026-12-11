@@ -1,0 +1,28 @@
+{
+  "total": 120,
+  "origins": {
+    "Adopted NIST reference question": 60,
+    "Claude-assisted evidence-derived question": 60
+  },
+  "generated_source_question_matches": 60,
+  "generated_source_answer_matches": 60,
+  "changed_questions": [
+    "DLC-002",
+    "DLC-034",
+    "DLC-090"
+  ],
+  "changed_answers": [
+    "DLC-078",
+    "DLC-079",
+    "DLC-113",
+    "DLC-120"
+  ],
+  "recorded_confidence": {
+    "B": 84,
+    "C": 19,
+    "A": 17
+  },
+  "recorded_checker_pass": 60,
+  "record_locator_present": 8,
+  "limitations": "Retrospective provenance audit of supplied files, not fresh forensic validation or independent NIST PDF transcription. Original selection rationale and generation prompts not established."
+}

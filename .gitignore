@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+*.E01
+*.E02
+*.E03
+*.E04
+*.raw
+*.dd
+*.img
+evaluation_results.json

@@ -1,0 +1,87 @@
+{
+  "taxonomy_version": "universal-7-proposed",
+  "categories": [
+    {
+      "category_id": "C1",
+      "category": "Evidence Integrity and System Context",
+      "subcategories": [
+        {
+          "id": "C1.1",
+          "name": "Evidence integrity"
+        },
+        {
+          "id": "C1.2",
+          "name": "System and device profile"
+        },
+        {
+          "id": "C1.3",
+          "name": "Artifact locations"
+        }
+      ]
+    },
+    {
+      "category_id": "C2",
+      "category": "Identity and Attribution",
+      "subcategories": [
+        {
+          "id": "C2.1",
+          "name": "Accounts, identity and sessions"
+        }
+      ]
+    },
+    {
+      "category_id": "C3",
+      "category": "Activity and Timeline Reconstruction",
+      "subcategories": [
+        {
+          "id": "C3.1",
+          "name": "Activity and event timing"
+        },
+        {
+          "id": "C3.2",
+          "name": "Cross-event synthesis"
+        }
+      ]
+    },
+    {
+      "category_id": "C4",
+      "category": "Communication and Relationships",
+      "subcategories": [
+        {
+          "id": "C4.1",
+          "name": "Communications and contacts"
+        }
+      ]
+    },
+    {
+      "category_id": "C5",
+      "category": "Location and Movement",
+      "subcategories": [
+        {
+          "id": "C5.1",
+          "name": "Physical location and movement"
+        }
+      ]
+    },
+    {
+      "category_id": "C6",
+      "category": "Data Access, Transfer and Exfiltration",
+      "subcategories": [
+        {
+          "id": "C6.1",
+          "name": "Data access and transfer"
+        }
+      ]
+    },
+    {
+      "category_id": "C7",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "subcategories": [
+        {
+          "id": "C7.1",
+          "name": "Concealment, deletion and recovery"
+        }
+      ]
+    }
+  ]
+}

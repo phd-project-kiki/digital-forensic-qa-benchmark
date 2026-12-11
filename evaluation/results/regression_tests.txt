@@ -1,0 +1,11 @@
+test_baseline (__main__.Tests.test_baseline) ... ok
+test_human (__main__.Tests.test_human) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+test_preservation (__main__.Tests.test_preservation) ... ok
+test_unknown (__main__.Tests.test_unknown) ... ok
+test_wrong (__main__.Tests.test_wrong) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.065s
+
+OK

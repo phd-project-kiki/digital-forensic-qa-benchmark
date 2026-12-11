@@ -1,0 +1,1652 @@
+﻿question_id,question,expected_answer,legacy_type,standardized_type,justification,actual_scoring_method,reference_track,compatibility_assessment,review_note,review_status,original_audit_assessment,candidate_resolution
+DLC-001,What are the hash values (MD5 & SHA-1) of all images? Does the acquisition and verification hash value match?,"PC: MD5 a49d1254c873808c58e6f1bcd60b5bde; SHA-1 afe5c9ab487bd47a8a9856b1371c2384d44fd785; SUCCESS in supplied log
+RM#1: MD5 8bfa4230bf4e35db966b8c1a9321a0b1; SHA-1 f6bb840e98dd7c325af45539313fc3978fff812c; SUCCESS in supplied log
+RM#2: MD5 b4644902acab4583a1d0f9f1a08faa77; SHA-1 048961a85ca3eced8cc73f1517442d31d4dca0a3; SUCCESS in supplied log
+RM#3-Type3: MD5 df914108fb3d86744eb688eba482fbdf; SHA-1 7f3c2eb1f1e2db97be6e963625402a0e362a532c; SUCCESS in supplied log
+RM#3-Type1: MD5 858c7250183a44dd83eb706f3f178990; SHA-1 471d3eedca9add872fc0708297284e1960ff44f8; reference only; image not supplied
+RM#3-Type2: MD5 858c7250183a44dd83eb706f3f178990; SHA-1 471d3eedca9add872fc0708297284e1960ff44f8; reference only; image not supplied
+Stored/calculated MD5 agreement documented for PC, RM#1, RM#2 and RM#3-Type3 in supplied logs; Type1/2 agreement not established. SHA-1 calculation is not proof of acquisition SHA-1 agreement.",list,structured_object,"Requested/reference content: image labels, hash algorithms and digest values; acquisition comparison also requested. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,candidate correction implemented,Reference lacks explicit acquisition-versus-verification conclusion and RM#1; review completeness separately.,software tested; pending human ratification,review recommended,RM#1 supplied ewfverify log confirms stored/calculated MD5; SHA1 additional calculated value. Type1/2 reference only. Human rubric requires ratification.
+DLC-002,"Identify the PC image partition file systems, start sectors, total sectors and sizes (exclude bootability).",Partition 1: NTFS; start 2048; total 204800 sectors; 104857600 bytes. Partition 2: NTFS; start 206848; total 41734144 sectors; 21367881728 bytes.,list,structured_object,"Requested/reference content: partition-specific filesystem, sector counts and size. Related attributes must retain their associations; a flat string or set would lose field meaning.",field_level,automatic,candidate correction implemented,Legacy ground truth retains bootability column although current question and rubric exclude it.,software tested; pending human ratification,review recommended,Remove obsolete bootability; existing field rubric retained.
+DLC-003,"Explain installed OS information in detail. (OS name, install date, registered owner…)","OS Name | Windows 7 Ultimate
+Version | 6.1
+Build Number | 7601
+Registered Owner | informant
+System Root | C:\\Windows
+Install Date | 2015-03-22 14:34:26 (GMT)",list,structured_object,"Requested/reference content: OS name, build, owner and installation attributes. Related attributes must retain their associations; a flat string or set would lose field meaning.",field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-004,"What are the configured time zone, standard UTC offset and daylight time bias?","Timezone | Eastern Time (US & Canada) (UTC-05:00)
+Daylight Time Bias | +1",short,structured_object,"Requested/reference content: timezone name, offset and daylight bias. Related attributes must retain their associations; a flat string or set would lose field meaning.",field_level,automatic,candidate correction implemented,Question asks timezone; rubric additionally requires offset and daylight bias; clarify required fields.,software tested; pending human ratification,review recommended,Explicitly requests all three existing scored fields.
+DLC-005,What is the computer name?,INFORMANT-PC,short,identifier,Requested/reference content: computer hostname. A specific identifying token is requested; preserve its identity rather than paraphrase.,identifier_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-006,"List all accounts in OS except the system accounts: Administrator, Guest, systemprofile, LocalService, NetworkService. (Account name, login count, last logon date…)","Account | Last | Login
+NT | Login
+Account | SID | Status | Created | Login | Failure
+Hash | Count
+Time | Time | Time
+informant | 1000 | (a) | Enabled | 10 | 2015-03-22 | 2015-03-25 | 2015-03-25
+09:33:54 | 09:45:59 | 09:45:43
+admin11 | 1001 | (b) | Enabled | 2 | 2015-03-22 | 2015-03-22 | 2015-03-22
+10:51:54 | 10:57:02 | 10:53:02
+ITechTeam | 1002 | (c) | Enabled | 0 | 2015-03-22 | - | -
+10:52:30
+Temporary | 1003 | (d) | Enabled | 1 | 2015-03-22 | 2015-03-22 | 2015-03-22
+10:53:01 | 10:55:57 | 10:56:37
+(Timezone is applied)",list,structured_object,"Requested/reference content: account-specific SID, status and logon attributes. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-007,Who was the last user to logon into PC?,informant,short,string,Requested/reference content: last logged-on account name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-008,When was the last recorded shutdown date/time?,2015-03-25 11:31:05 (Eastern Time + DST),short,timestamp,Requested/reference content: single shutdown instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-009,Explain the information of network interface(s) with an IP address assigned by DHCP.,"Device Name | Intel(R) PRO/1000 MT Network Connection
+IP Address | 10.11.11.129
+Subnet Mask | 255.255.255.0
+Name Server | 10.11.11.2
+Domain | localdomain
+Default Gateway | 10.11.11.2
+DHCP Usage | Yes
+DHCP Server | 10.11.11.254",list,structured_object,"Requested/reference content: network adapter, IP and DHCP attributes. Related attributes must retain their associations; a flat string or set would lose field meaning.",field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-010,What applications were installed by the suspect after installing OS?,"Installation | Name | Version | Manufacturer | Installation Path
+Time
+2015-03-22 | Microsoft Office | 15.0.4420.1017 | Microsoft | C:\Program
+Files\Microsoft Office
+10:04:14 | Professional Plus | Corporation
+2013
+C:\Program Files
+2015-03-22 | Google Chrome | 41.0.2272.101 | Google Inc.
+(x86)\Google\Chrome\Ap
+10:11:51 | plication
+2015-03-22 | Google Update | 1.3.26.9 | Google Inc.
+10:16:03 | Helper
+2015-03-23 | Apple Application | 3.0.6 | Apple Inc. | C:\Program Files
+(x86)\Common
+15:00:45 | Support | Files\Apple\Apple
+Application Support\
+2015-03-23 | Bonjour | 3.0.0.10 | Apple Inc. | C:\Program Files
+(x86)\Bonjour\
+15:00:58
+2015-03-23 | Apple Software | 2.1.3.127 | Apple Inc. | C:\Program Files
+(x86)\Apple Software
+15:01:01 | Update | Update\
+2015-03-23 | Google Drive | 1.20.8672.3137 | Google Inc.
+15:02:46
+2015-03-25 | Microsoft .NET | 4.0.30319 | Microsoft | C:\Windows\Microsoft.N
+ET\Framework64\v4.0.30
+09:51:39 | Framework 4 | Corporation | 319
+2015-03-25 | Eraser | 6.2.2962 | The Eraser
+09:57:31 | Project
+(Timezone is applied)",list,structured_object,"Requested/reference content: application names, versions and installation details. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-011,"List application execution logs. (Executable path, execution time, execution count...)","Timestamp | Execution Path | Count | Source
+2015-03-22 | C:\Users\informant\Desktop\temp\IE11-Windows6.1-x64-en- | N/A | Shimcache
+11:11:04 | us.exe
+2015-03-22 | C:\Users\informant\Desktop\Download\IE11-Windows6.1- | N/A | Shimcache
+(Some | 11:11:04 | x64-en-us.exe
+2015-03-22 | C:\Users\informant\Desktop\Download\IE11-Windows6.1- | 1 | UserAssist
+Windows
+11:12:32 | x64-en-us.exe
+executables | 2015-03-23 | C:\Users\informant\Downloads\googledrivesync.exe | N/A | Shimcache
+and | 15:56:33
+duplicated | 2015-03-23 | C:\Users\INFORM~1\AppData\Local\Temp\GUMA150.tmp\ | N/A | Shimcache
+items are | 15:56:33 | GoogleUpdateSetup.exe
+excluded) | 2015-03-23 | C:\Users\informant\Downloads\icloudsetup.exe | N/A | Shimcache
+15:56:33
+2015-03-23 | C:\Windows\Installer\{789A5B64-9DD9-4BA5-915A- | N/A | Shimcache
+(Timezone | 16:00:59 | F0FC0A1B7BFE}\AppleSoftwareUpdateIco.exe
+is applied) | 2015-03-23 | C:\Users\INFORM~1\AppData\Local\Temp\GUMA150.tmp\ | N/A | Shimcache
+16:02:07 | GoogleUpdate.exe
+2015-03-23 | C:\Program Files (x86)\GUMA94B.tmp\GoogleUpdate.exe | N/A | Shimcache
+16:02:09
+2015-03-23 | C:\PROGRAM FILES\Microsoft | 1 | UserAssist
+16:26:50 | Office\Office15\EXCEL.EXE
+2015-03-23 | C:\PROGRAM FILES\Microsoft | 2 | UserAssist
+16:27:33 | Office\Office15\POWERPNT.EXE
+2015-03-24 | C:\PROGRAM FILES\MICROSOFT | 1 | Prefetch
+14:29:07 | GAMES\SOLITAIRE\SOLITAIRE.EXE
+2015-03-24 | C:\Windows\System32\StikyNot.exe | 2 | Prefetch
+14:31:55
+2015-03-24 | Microsoft.Windows.StickyNotes | 13 | UserAssist
+14:31:55
+2015-03-24 | C:\PROGRAM FILES | 71 | Prefetch
+17:05:38 | (X86)\GOOGLE\CHROME\APPLICATION\CHROME.EXE
+2015-03-25 | C:\PROGRAM FILES\MICROSOFT | 1 | Prefetch
+10:41:03 | OFFICE\OFFICE15\OUTLOOK.EXE
+2015-03-25 | C:\PROGRAM FILES\MICROSOFT | 5 | UserAssist
+10:41:03 | OFFICE\OFFICE15\OUTLOOK.EXE
+2015-03-25 | C:\PROGRAM FILES (X86)\WINDOWS MEDIA | 1 | Prefetch
+10:42:47 | PLAYER\wmplayer.exe
+2015-03-25 | Microsoft.Windows.MediaPlayer32 | 1 | UserAssist
+10:42:47
+2015-03-25 | C:\Users\informant\Desktop\Download\Eraser 6.2.0.2962.exe | N/A | Shimcache
+10:47:40
+2015-03-25 | C:\Users\informant\Desktop\Download\ccsetup504.exe | N/A | Shimcache
+10:48:28
+2015-03-25 | C:\USERS\INFORMANT\DESKTOP\DOWNLOAD\ERASE | 1 | Prefetch
+10:50:14 | R 6.2.0.2962.EXE
+2015-03-25 | C:\USERS\INFORMANT\DESKTOP\DOWNLOAD\ERASE | 1 | UserAssist
+10:50:14 | R 6.2.0.2962.EXE
+2015-03-25 | C:\Users\INFORM~1\AppData\Local\Temp\eraserInstallBoot | N/A | Shimcache
+10:50:15 | strapper\dotNetFx40_Full_setup.exe
+2015-03-25 | C:\USERS\INFORMANT\APPDATA\LOCAL\TEMP\ERAS | 1 | Prefetch
+10:50:15 | ERINSTALLBOOTSTRAPPER\DOTNETFX40_FULL_SET
+UP.EXE
+2015-03-25 | C:\USERS\INFORMANT\DESKTOP\DOWNLOAD\CCSET | 1 | Prefetch
+10:57:56 | UP504.EXE
+2015-03-25 | C:\USERS\INFORMANT\DESKTOP\DOWNLOAD\CCSET | 1 | UserAssist
+10:57:56 | UP504.EXE
+2015-03-25 | C:\PROGRAM FILES\Eraser\Eraser.exe | 1 | UserAssist
+11:12:28
+2015-03-25 | C:\PROGRAM FILES\Eraser\Eraser.exe | 2 | Prefetch
+11:13:30
+2015-03-25 | C:\PROGRAM FILES\CCLEANER\CCLEANER64.EXE | 1 | UserAssist
+11:15:50
+2015-03-25 | C:\PROGRAM FILES\CCLEANER\CCLEANER64.EXE | 2 | Prefetch
+11:15:50
+2015-03-25 | C:\PROGRAM FILES | 38 | Prefetch
+11:16:00 | (X86)\GOOGLE\UPDATE\GOOGLEUPDATE.EXE
+2015-03-25 | C:\PROGRAM FILES\CCLEANER\UNINST.EXE | 1 | Prefetch
+11:18:29
+2015-03-25 | C:\PROGRAM FILES | 1 | UserAssist
+11:21:30 | (X86)\GOOGLE\DRIVE\GOOGLEDRIVESYNC.EXE
+2015-03-25 | C:\PROGRAM FILES | 2 | Prefetch
+11:21:31 | (X86)\GOOGLE\DRIVE\GOOGLEDRIVESYNC.EXE
+2015-03-25 | C:\PROGRAM FILES\INTERNET EXPLORER\iexplore.exe | 2 | Prefetch
+11:22:06
+2015-03-25 | C:\PROGRAM FILES (X86)\INTERNET | 14 | Prefetch
+11:22:07 | EXPLORER\iexplore.exe
+2015-03-25 | C:\PROGRAM FILES\MICROSOFT | 3 | Prefetch
+11:24:48 | OFFICE\OFFICE15\WINWORD.EXE
+2015-03-25 | C:\PROGRAM FILES\MICROSOFT | 4 | UserAssist
+11:24:48 | OFFICE\OFFICE15\WINWORD.EXE
+2015-03-25 | C:\Windows\System32\xpsrchvw.exe | 1 | Prefetch
+11:28:47
+2015-03-25 | C:\Windows\System32\xpsrchvw.exe | 1 | UserAssist
+11:28:47
+N/A | C:\Users\informant\Downloads\icloudsetup.exe | N/A | UserAssist
+N/A | C:\PROGRAM FILES (X86)\Common Files\Apple\Internet | N/A | UserAssist
+Services\iCloud.exe
+N/A | C:\Users\informant\AppData\Local\Temp\eraserInstallBootstr N/A | UserAssist
+apper\dotNetFx40_Full_setup.exe
+MuiCache | C:\Program Files\Internet Explorer\iexplorer.exe
+MuiCache | C:\Users\informant\Desktop\Download\IE11-Windows6.1-x64-en-us.exe
+MuiCache | C:\Windows\System32\xpsrchvw.exe (XPS Viewer)
+Considerati | * ‘Execution Count’ may not be accurate.
+ons | * Timestamps of UserAssist and Prefetch: ‘Execution Time’
+* Timestamps of Shimcache: ‘Last Modified Time’ from filesystem metadata
+[File] Windows Prefetch folder
+> \Windows\Prefetch\*.pf
+> Executable file paths and their execution timestamps (+ execution counts)
+[File] IconCache
+> \Users\informant\AppData\Local\IconCache.db
+> Executable file paths and their icon images
+[Reg] UserAssist
+> HKU\informant\Software\Microsoft\Windows\CurrentVersion\Explorer\UserAssist\*\Count\
+> Executable file paths and their execution timestamps (+ execution counts)
+[Reg] Application Compatibility (Shimcache)
+> HKLM\SYSTEM\ControlSet###\Control\Session Manager\AppCompatCache\
+> Executable file paths and their modified timestamps
+[Reg] Application Compatibility Cache
+> HKU\informant\Software\Microsoft\Windows NT\CurrentVersion\AppCompatFlags\Compatibility Assistant\
+> Executable file paths and their modified timestamps
+[Reg] MuiCache
+> HKU\informant\Software\Classes\Local Settings\Software\Microsoft\Windows\Shell\MuiCache\
+> Executable file paths",list,structured_object,"Requested/reference content: execution paths, timestamps and counts. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-012,List all traces about the system on/off and the user logon/logoff. (It should be considered only during a time range between 09:00 and 18:00 in the timezone from Question 4.) Time Generated                           Event ID                   Description,"2015-03-22 10:51:14 | 4608 | Starting up
+2015-03-22 11:00:08 | 4624 | Logon
+2015-03-22 11:22:54 | 4624 | Logon
+2015-03-22 12:00:08 | 4647 | Logoff
+(Some | 2015-03-22 12:00:09 | 1100 | Shutdown
+duplicated and | 2015-03-23 13:24:23 | 4624 | Logon
+meaningless | 2015-03-23 13:24:23 | 4608 | Starting up
+items are | 2015-03-23 14:36:07 | 4624 | Logon
+excluded) | 2015-03-23 16:00:22 | 4624 | Logon
+2015-03-23 16:01:02 | 4624 | Logon
+2015-03-23 17:02:53 | 4647 | Logoff
+2015-03-23 17:02:59 | 1100 | Shutdown
+2015-03-24 09:21:29 | 4624 | Logon
+2015-03-24 09:21:29 | 4608 | Starting up
+2015-03-24 09:23:40 | 4624 | Logon
+2015-03-24 11:14:30 | 4624 | Logon
+2015-03-24 11:22:39 | 4624 | Logon
+2015-03-24 11:46:14 | 4624 | Logon
+2015-03-24 14:28:38 | 4624 | Logon
+2015-03-24 16:58:52 | 4624 | Logon
+2015-03-24 17:07:25 | 4647 | Logoff
+2015-03-24 17:07:26 | 1100 | Shutdown
+2015-03-25 09:05:41 | 4624 | Logon
+2015-03-25 09:05:41 | 4608 | Starting up
+2015-03-25 09:07:49 | 4624 | Logon
+2015-03-25 09:23:59 | 4624 | Logon
+2015-03-25 10:31:53 | 4624 | Logon
+2015-03-25 10:45:59 | 4637 | Logoff
+2015-03-25 10:50:28 | 4624 | Logon
+2015-03-25 10:50:30 | 4624 | Logon
+2015-03-25 10:50:50 | 4624 | Logon
+2015-03-25 10:56:55 | 4624 | Logon
+2015-03-25 10:57:18 | 4624 | Logon
+2015-03-25 11:18:54 | 4624 | Logon
+2015-03-25 11:30:57 | 4647 | Logoff
+2015-03-25 11:31:00 | 1100 | Shutdown
+(Timezone is applied)",list,structured_object,"Requested/reference content: system/session event times, IDs and descriptions. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-013,What web browsers were used?,"- Microsoft Internet Explorer v11.0.9600.17691
+(Microsoft Internet Explorer 9 or lower -> updated to IE 11 version)
+- Google Chrome v41.0.2272.101",list,list,"Requested/reference content: browser names and versions. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-014,List the browser history-related directory and file paths explicitly enumerated in the NIST reference answer (excluding the ellipsis).,"MS IE | C:\Users\informant\AppData\Local\Microsoft\Windows\History\
+(9 or lower) | C:\Users\informant\AppData\Local\Microsoft\Windows\Temporary Internet Files\
+C:\Users\informant\AppData\Roaming\Microsoft\Windows\Cookies\
+MS IE 11 | C:\Users\informant\AppData\Local\Microsoft\Windows\WebCache\WebCacheV01.dat
+Chrome | C:\Users\informant\AppData\Local\Google\Chrome\User Data\Default\History
+C:\Users\informant\AppData\Local\Google\Chrome\User Data\Default\Application Cache\
+C:\Users\informant\AppData\Local\Google\Chrome\User Data\Default\Media Cache\
+C:\Users\informant\AppData\Local\Google\Chrome\User Data\Default\GPUCache\
+C:\Users\informant\AppData\Local\Google\Chrome\User Data\Default\Cookies\
+C:\Users\informant\AppData\Local\Google\Chrome\User Data\Default\Extension Cookies
+C:\Users\informant\AppData\Local\Google\Chrome\User Data\Default\Extensions\
+……",list,list,"Requested/reference content: browser-associated history paths. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,human,candidate correction implemented,Reference groups paths by browser and ends with ellipsis; consider structured grouping if association required.,software tested; pending human ratification,review recommended,"List of paths, not browser associations; reference enumeration not exhaustive."
+DLC-015,"What websites were the suspect accessing? (Timestamp, URL...)","Timestamp | URL | Browser
+2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/ie-8-welcome | IE 8
+11:09:01
+2015-03-22 | https://www.google.com/ | IE 8
+11:09:47
+(Some | 2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/download-ie | IE 8
+duplicated and | 11:10:50
+meaningless | 2015-03-22 | http://download.microsoft.com/download/7/1/7/7179A150-F2D2-4502- | IE 8
+11:11:04 | 9D70-4B59EA148EAA/IE11-Windows6.1-x64-en-us.exe
+items are | 2015-03-22 | https://dl.google.com/update2/1.3.26.9/GoogleInstaller_en.application?appg | IE 8
+excluded) | 11:11:06 | uid%3D%7B8A69D345-D564-463C-AFF1-
+2015-03-22 | https://www.google.com/intl/en/chrome/browser/welcome.html | Chrome
+11:11:58
+2015-03-22 | https://www.google.com/#q=outlook+2013+settings | Chrome
+11:27:59
+2015-03-23 | http://www.bing.com/ | Chrome
+13:26:58
+2015-03-23 | https://www.google.com/webhp?hl=en | Chrome
+13:26:58
+2015-03-23 | http://go.microsoft.com/fwlink/?LinkId=69157 | IE 11
+13:27:36
+2015-03-23 | http://www.microsoft.com/en-us/ie-firstrun/win-7/ie-11/vie | IE 11
+13:27:49
+2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=data+leakage+methods | Chrome
+14:02:09
+2015-03-23 | http://www.sans.org/reading-room/whitepapers/awareness/data-leakage- | Chrome
+14:02:18 | threats-mitigation_1931
+2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=leaking+confidential+info | Chrome
+14:02:44 | rmation
+2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=information+leakage+case | Chrome
+14:03:40 | s
+2015-03-23 | http://www.emirates247.com/business/technology/top-5-sources-leaking- | Chrome
+14:04:54 | personal-data-2015-03-
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:05:48 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=intellect
+ual+property+theft
+2015-03-23 | http://www.fbi.gov/about-us/investigate/white_collar/ipr/ipr | Chrome
+14:05:55
+2015-03-23 | http://en.wikipedia.org/wiki/Intellectual_property | Chrome
+14:06:01
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:06:27 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to
++leak+a+secret
+2015-03-23 | http://research.microsoft.com/en-us/um/people/yael/publications/2001- | Chrome
+14:06:53 | leak_secret.pdf
+2015-03-23 | http://www.bing.com/news/search?q=file+sharing+and+tethering&FORM= | IE 11
+14:07:58 | HDRSC6
+2015-03-23 | http://sysinfotools.com/blog/tethering-internet-files-sharing/ | IE 11
+14:08:18
+2015-03-23 | http://www.bing.com/search?q=DLP%20DRM&qs=n&form=QBRE&pq=dl | IE 11
+14:08:31 | p%20drm&sc=8-7&sp=-
+1&sk=&cvid=6e206ee8751e4ad89f882ed52daf3aea&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=0
+2015-03-23 | http://www.bing.com/search?q=e- | IE 11
+14:08:54 | mail%20investigation&qs=n&form=QBRE&pq=e-
+mail%20investigation&sc=8-7&sp=-
+1&sk=&cvid=fe1c3738d8c7471284731724166959af&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=1
+2015-03-23 | http://www.bing.com/search?q=Forensic+Email+Investigation&FORM=QS | IE 11
+14:10:03 | RE1&sid=BE5E388F8757406CAA32E58334719A20&format=jsonv2&json
+cbid=3
+2015-03-23 | http://www.bing.com/search?q=what%20is%20windows%20system%20arti | IE 11
+14:10:27 | facts&qs=n&form=QBRE&pq=what%20is%20windows%20system%20arti
+facts&sc=0-27&sp=-
+1&sk=&cvid=1ef4ace146854d97acf263b53bf97b8c&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=4
+2015-03-23 | http://resources.infosecinstitute.com/windows-systems-and-artifacts-in- | IE 11
+14:11:12 | digital-forensics-part-i-registry/
+2015-03-23 | http://www.bing.com/search?q=investigation%20on%20windows%20machi | IE 11
+14:11:50 | ne&qs=n&form=QBRE&pq=investigation%20on%20windows%20machine
+&sc=8-4&sp=-
+1&sk=&cvid=eb73de7f523c48769d56201379f55e67&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=5
+2015-03-23 | https://technet.microsoft.com/en-us/library/cc162846.aspx | IE 11
+14:12:07
+2015-03-23 | http://www.bing.com/search?q=windows%20event%20logs&qs=n&form=Q | IE 11
+14:12:35 | BRE&pq=windows%20event%20logs&sc=0-32&sp=-
+1&sk=&cvid=36b33ac5151246398f7dc1ca79de069c&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=6
+2015-03-23 | https://support.microsoft.com/en-us/kb/308427 | IE 11
+14:12:45
+2015-03-23 | http://en.wikipedia.org/wiki/Event_Viewer | IE 11
+14:12:52
+2015-03-23 | http://www.bing.com/search?q=cd%20burning%20method&qs=n&form=Q | IE 11
+14:13:20 | BRE&pq=cd%20burning%20method&sc=8-2&sp=-
+1&sk=&cvid=b7dbe6fb67424c578172ba57330a0894&sid=BE5E388F8757
+406CAA32E58334719A20&format=jsonv2&jsoncbid=7
+2015-03-23 | http://www.bing.com/search?q=cd%20burning%20method%20in%20windo | IE 11
+14:13:37 | ws&qs=n&form=QBRE&pq=cd%20burning%20method%20in%20window
+s&sc=0-0&sp=-
+1&sk=&cvid=acec9b1dcb8146c58258ad65c770d76e&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=8
+2015-03-23 | https://msdn.microsoft.com/en- | IE 11
+14:13:57 | us/library/windows/desktop/dd562212(v=vs.85).aspx
+2015-03-23 | http://www.bing.com/search?q=external%20device%20and%20forensics&q | IE 11
+14:14:11 | s=n&form=QBRE&pq=external%20device%20and%20forensics&sc=8-
+9&sp=-
+1&sk=&cvid=c30c4b1f36114b1c9bc683838c69823a&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=9
+2015-03-23 | http://www.forensicswiki.org/wiki/USB_History_Viewing | IE 11
+14:14:24
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:14:50 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=cloud+s
+torage
+2015-03-23 | http://en.wikipedia.org/wiki/Cloud_storage | Chrome
+14:15:09
+2015-03-23 | http://www.pcadvisor.co.uk/test-centre/internet/3506734/best-cloud-storage- | Chrome
+14:15:32 | dropbox-google-drive-onedrive-icloud/
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:15:44 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=digital+
+forensics
+2015-03-23 | http://en.wikipedia.org/wiki/Digital_forensics | Chrome
+14:15:49
+2015-03-23 | http://nij.gov/topics/forensics/evidence/digital/pages/welcome.aspx | Chrome
+14:16:06
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:16:55 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to
++delete+data
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:17:14 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=anti-
+forensics
+2015-03-23 | http://forensicswiki.org/wiki/Anti-forensic_techniques | Chrome
+14:17:19
+2015-03-23 | https://defcon.org/images/defcon-20/dc-20-presentations/Perklin/DEFCON- | Chrome
+14:18:00 | 20-Perklin-AntiForensics.pdf
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:18:10 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=system
++cleaner
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:18:30 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to
++recover+data
+2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome
+14:19:03 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=data+re
+covery+tools
+2015-03-23 | http://en.wikipedia.org/wiki/List_of_data_recovery_software | Chrome
+14:19:17
+2015-03-23 | http://www.forensicswiki.org/wiki/Tools:Data_Recovery | Chrome
+14:19:21
+2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=apple+icloud | Chrome
+15:55:09
+2015-03-23 | https://www.apple.com/icloud/setup/pc.html | Chrome
+15:55:28
+2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=google+drive | Chrome
+15:56:04
+2015-03-23 | https://www.google.com/drive/download/ | Chrome
+15:56:15
+2015-03-23 | http://www.bing.com/news?FORM=Z9LH3 | IE 11
+16:43:52
+2015-03-23 | http://www.bing.com/news?q=Soccer+News&FORM=NSBABR | IE 11
+16:45:30
+2015-03-23 | http://www.bing.com/news?q=top+stories&FORM=NWRFSH | IE 11
+16:53:46
+2015-03-23 | http://www.bing.com/news?q=world+news&FORM=NSBABR | IE 11
+16:55:10
+2015-03-23 | http://www.bing.com/news?q=entertainment+news&FORM=NSBABR | IE 11
+16:55:18
+2015-03-23 | http://www.bing.com/news?q=business+news&FORM=NSBABR | IE 11
+16:55:54
+2015-03-24 | https://news.google.com/news/section?pz=1&cf=all&ned=us&topic=w&siid | Chrome
+11:22:46 | p=0b2226a6a5dab3b27ee85fc5e8d21f28f01e
+2015-03-24 | https://news.google.com/news/section?pz=1&cf=all&ned=us&topic=tc&siid | Chrome
+11:23:16 | p=e6116f8175cb189b8dd7fd58ef6bc922ec04&ar=1427212899
+2015-03-24 | https://news.google.com/news?pz=1&cf=all&ned=us&siidp=0c33ef04190b | Chrome
+14:59:52 | 3734a22c5bae18801ff1041e
+2015-03-24 | https://news.google.com/news/section?pz=1&cf=all&ned=us&topic=w&siid | Chrome
+15:00:27 | p=538c61c825aba06be7485be747a619778015
+2015-03-24 | https://www.google.com/#q=security+checkpoint+cd-r | Chrome
+17:06:50
+2015-03-25 | http://www.bing.com/search?q=anti- | IE 11
+10:46:44 | forensic+tools&qs=n&form=QBLH&pq=anti-forensic+tools&sc=8-
+13&sp=-1&sk=&cvid=e799e715fa2244a5a7967675bdcca9d3
+2015-03-25 | http://www.bing.com/search?q=eraser&qs=n&form=QBRE&pq=eraser&sc | IE 11
+10:46:54 | =8-6&sp=-
+1&sk=&cvid=e3b983fe889944179093ff5199b2eac4&sid=C7E8F3776E804
+120B57C623F21EF33C4&format=jsonv2&jsoncbid=0
+2015-03-25 | http://eraser.heidi.ie/ | IE 11
+10:46:59
+2015-03-25 | http://iweb.dl.sourceforge.net/project/eraser/Eraser%206/6.2/Eraser%206.2. | IE 11
+10:47:34 | 0.2962.exe
+2015-03-25 | http://www.bing.com/search?q=ccleaner&qs=n&form=QBRE&pq=ccleaner | IE 11
+10:47:51 | &sc=8-8&sp=-
+1&sk=&cvid=d434736d4e514ad497f68734a6779104&sid=C7E8F3776E80
+4120B57C623F21EF33C4&format=jsonv2&jsoncbid=1
+2015-03-25 | http://www.piriform.com/ccleaner/download | IE 11
+10:48:12
+(Timezone is applied)",list,structured_object,"Requested/reference content: website URLs, visit times and browser associations. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-016,"List all search keywords using web browsers. (Timestamp, URL, keyword...)","Timestamp | Keyword (URL) | Browser
+2015-03-23 | data leakage method | Chrome
+14:02:09
+(https://www.google.com/webhp?hl=en#hl=en&q=data+leakage+methods)
+2015-03-23 | leaking confidential information | Chrome
+(Some | 14:02:44
+duplicated and | (https://www.google.com/webhp?hl=en#hl=en&q=leaking+confidential+inf
+ormation)
+meaningless
+2015-03-23 | information leakage cases | Chrome
+items are | 14:03:40
+excluded) | (https://www.google.com/webhp?hl=en#hl=en&q=information+leakage+cases)
+2015-03-23 | intellectual property theft | Chrome
+14:05:48
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw
+=950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY
+H3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=intellect
+ual+property+theft)
+2015-03-23 | how to leak a secret | Chrome
+14:06:27
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to+leak+a+secret)
+2015-03-23 | file sharing and tethering | IE 11
+14:07:58
+(http://www.bing.com/news/search?q=file+sharing+and+tethering&FORM
+=HDRSC6)
+2015-03-23 | DLP DRM | IE 11
+14:08:31
+(http://www.bing.com/search?q=DLP%20DRM&qs=n&form=QBRE&pq=d
+lp%20drm&sc=8-7&sp=-
+1&sk=&cvid=6e206ee8751e4ad89f882ed52daf3aea&sid=BE5E388F87574
+06CAA32E58334719A20&format=jsonv2&jsoncbid=0)
+2015-03-23 | e-mail investigation | IE 11
+14:08:54
+(http://www.bing.com/search?q=e-
+mail%20investigation&qs=n&form=QBRE&pq=e-
+mail%20investigation&sc=8-7&sp=-
+1&sk=&cvid=fe1c3738d8c7471284731724166959af&sid=BE5E388F875740
+6CAA32E58334719A20&format=jsonv2&jsoncbid=1)
+2015-03-23 | Forensic Email Investigation | IE 11
+14:10:03
+(http://www.bing.com/search?q=Forensic+Email+Investigation&FORM=QSRE1
+&sid=BE5E388F8757406CAA32E58334719A20&format=jsonv2&jsoncbid=3)
+2015-03-23 | what is windows system artifacts | IE 11
+14:10:27
+(http://www.bing.com/search?q=what%20is%20windows%20system%20a
+rtifacts&qs=n&form=QBRE&pq=what%20is%20windows%20system%2
+0artifacts&sc=0-27&sp=-
+1&sk=&cvid=1ef4ace146854d97acf263b53bf97b8c&sid=BE5E388F8757406
+CAA32E58334719A20&format=jsonv2&jsoncbid=4)
+2015-03-23 | investigation on windows machine | IE 11
+14:11:50
+(http://www.bing.com/search?q=investigation%20on%20windows%20mac
+hine&qs=n&form=QBRE&pq=investigation%20on%20windows%20mac
+hine&sc=8-4&sp=-
+1&sk=&cvid=eb73de7f523c48769d56201379f55e67&sid=BE5E388F875740
+6CAA32E58334719A20&format=jsonv2&jsoncbid=5)
+2015-03-23 | windows event logs | IE 11
+14:12:35
+(http://www.bing.com/search?q=windows%20event%20logs&qs=n&form=
+QBRE&pq=windows%20event%20logs&sc=0-32&sp=-
+1&sk=&cvid=36b33ac5151246398f7dc1ca79de069c&sid=BE5E388F875740
+6CAA32E58334719A20&format=jsonv2&jsoncbid=6)
+2015-03-23 | cd burning method | IE 11
+14:13:20
+(http://www.bing.com/search?q=cd%20burning%20method&qs=n&form=
+QBRE&pq=cd%20burning%20method&sc=8-2&sp=-
+1&sk=&cvid=b7dbe6fb67424c578172ba57330a0894&sid=BE5E388F875740
+6CAA32E58334719A20&format=jsonv2&jsoncbid=7)
+2015-03-23 | cd burning method in windows | IE 11
+14:13:37
+(http://www.bing.com/search?q=cd%20burning%20method%20in%20win
+dows&qs=n&form=QBRE&pq=cd%20burning%20method%20in%20win
+dows&sc=0-0&sp=-
+1&sk=&cvid=acec9b1dcb8146c58258ad65c770d76e&sid=BE5E388F875740
+6CAA32E58334719A20&format=jsonv2&jsoncbid=8)
+2015-03-23 | external device and forensics | IE 11
+14:14:11
+(http://www.bing.com/search?q=external%20device%20and%20forensics
+&qs=n&form=QBRE&pq=external%20device%20and%20forensics&sc=8
+-9&sp=-
+1&sk=&cvid=c30c4b1f36114b1c9bc683838c69823a&sid=BE5E388F875740
+6CAA32E58334719A20&format=jsonv2&jsoncbid=9)
+2015-03-23 | cloud storage | Chrome
+14:14:50
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=cloud+storage)
+2015-03-23 | digital forensics | Chrome
+14:15:44
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=digital+forensics)
+2015-03-23 | how to delete data | Chrome
+14:16:55
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to+delete+data)
+2015-03-23 | anti-forensics | Chrome
+14:17:14
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=anti-forensics)
+2015-03-23 | system cleaner | Chrome
+14:18:10
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=system+cleaner)
+2015-03-23 | how to recover data | Chrome
+14:18:30
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to+recover+data)
+2015-03-23 | data recovery tools | Chrome
+14:19:03
+(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950
+&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s
+QTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=data+recovery+tools)
+2015-03-23 | apple icloud | Chrome
+15:55:09
+(https://www.google.com/webhp?hl=en#hl=en&q=apple+icloud)
+2015-03-23 | google drive | Chrome
+15:56:04
+(https://www.google.com/webhp?hl=en#hl=en&q=google+drive)
+2015-03-24 | security checkpoint cd-r | Chrome
+17:06:50
+(https://www.google.com/#q=security+checkpoint+cd-r)
+2015-03-25 | anti-forensic tools | IE 11
+10:46:44
+(http://www.bing.com/search?q=anti-
+forensic+tools&qs=n&form=QBLH&pq=anti-forensic+tools&sc=8-
+13&sp=-1&sk=&cvid=e799e715fa2244a5a7967675bdcca9d3)
+2015-03-25 | eraser | IE 11
+10:46:54
+(http://www.bing.com/search?q=eraser&qs=n&form=QBRE&pq=eraser&sc
+=8-6&sp=-
+1&sk=&cvid=e3b983fe889944179093ff5199b2eac4&sid=C7E8F3776E8041
+20B57C623F21EF33C4&format=jsonv2&jsoncbid=0)
+2015-03-25 | ccleaner | IE 11
+10:47:51
+(http://www.bing.com/search?q=ccleaner&qs=n&form=QBRE&pq=ccleaner
+&sc=8-8&sp=-
+1&sk=&cvid=d434736d4e514ad497f68734a6779104&sid=C7E8F3776E804
+120B57C623F21EF33C4&format=jsonv2&jsoncbid=1)
+(Timezone is applied)",list,structured_object,"Requested/reference content: search terms, times and browser associations. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-017,"List all user keywords at the search bar in Windows Explorer. (Timestamp, Keyword)","Timestamp (Timezone is applied) | Search Keyword
+2015-03-23 14:40:17 | secret
+(Timezone is applied)",list,structured_object,Requested/reference content: Explorer search keywords paired with times. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-018,What application was used for e-mail communication?,Microsoft Outlook 2013,short,string,Requested/reference content: email application name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-019,Where is the e-mail file located?,C:\Users\informant\AppData\Local\Microsoft\Office\iaman.informant@nist.gov.ost,short,file_path,Requested/reference content: OST filesystem location. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-020,What was the e-mail account used by the suspect?,iaman.informant@nist.gov,short,identifier,Requested/reference content: email account address. A specific identifying token is requested; preserve its identity rather than paraphrase.,identifier_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-021,"List all e-mails of the suspect. If possible, identify deleted e-mails. (You can identify the following items: Timestamp, From, To, Subject, Body, and Attachment) [Hint: just examine the OST file only.]","Timestamp | E-Mail Communication
+2015-03-23 | Source | [Inbox]
+13:29:27 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Hello, Iaman
+Body | How are you doing?
+(Timezone
+is applied) | 2015-03-23 | Source | [Sent Items]
+14:44:31 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | RE: Hello, Iaman
+Body | Successfully secured.
+---------------------------
+From: spy
+Sent: Monday, March 23, 2015 1:29 PM
+To: iaman
+Subject: Hello, Iaman
+How are you doing?
+2015-03-23 | Source | [Inbox]
+15:14:58 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Good job, buddy.
+Body | Good, job.
+I need a more detailed data about this business.
+2015-03-23 | Source | [Inbox]
+15:20:41 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | RE: Good job, buddy.
+Body | Okay, I got it.
+I’ll be in touch.
+---------------------------
+From: iaman
+Sent: Monday, March 23, 2015 3:19 PM
+To: spy
+Subject: RE: Good job, buddy.
+This is a sample.
+---------------------------
+From: spy
+Sent: Monday, March 23, 2015 3:15 PM
+To: iaman
+Subject: Good job, buddy.
+Good, job.
+I need a more detailed data about this business.
+2015-03-23 | Source | [Inbox]
+15:26:22 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Important request
+Body | I confirmed it.
+But, I need a more data.
+Do your best.
+2015-03-23 | Source | [Sent Items]
+15:27:05 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | RE: Important request
+Body | Umm….. I need time to think.
+---------------------------
+From: spy
+Sent: Monday, March 23, 2015 3:26 PM
+To: iaman
+Subject: Important request
+I confirmed it.
+But, I need a more data.
+Do your best.
+2015-03-23 | Source | Recovered Item from unused area of OST file
+16:38:47 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | It's me
+Body | Use links below,
+https://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing
+https://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing
+2015-03-23 | Source | [Deleted Items]
+16:41:19 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | RE: It's me
+Body | I got it.
+---------------------------
+From: iaman
+Sent: Monday, March 23, 2015 4:39 PM
+To: spy
+Subject: It's me
+Use links below,
+https://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing
+https://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing
+2015-03-24 | Source | [Inbox]
+09:25:57 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Last request
+Body | This is the last request.
+I want to get the remaining data.
+Source | [Deleted Items]
+From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+2015-03-24 | Subject | RE: Last request
+09:35:10 | Body | This is the last time..
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 9:34 AM
+To: iaman
+Subject: RE: Last request
+No problem.
+U can directly deliver storage devices that stored it.
+---------------------------
+From: iaman
+Sent: Tuesday, March 24, 2015 9:30 AM
+To: spy
+Subject: RE: Last request
+Stop it!
+It is very hard to transfer all data over the internet!
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 9:26 AM
+To: iaman
+Subject: Last request
+This is the last request.
+I want to get the remaining data.
+2015-03-24 | Source | [Deleted Items]
+15:34:02 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | RE: Watch out!
+Body | I am trying.
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 3:33 PM
+To: iaman
+Subject: Watch out!
+USB device may be easily detected.
+So, try another method.
+2015-03-24 | Source | [Deleted Items]
+17:05:09 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | Done
+Body | It’s done. See you tomorrow.
+Considerati | - Fortunately, a suspected OST file was not protected and encrypted with a password.
+ons | - OST file parsing -> Inbox, Deleted Items, Contact, and Calendar…
+- Deleted e-mail recovery from unused area of OST file.",list,structured_object,"Requested/reference content: message-specific sender, recipient, time, content and attachments. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-022,List external storage devices attached to PC.,"Device Name | Volume Name | Serial No. | First Connected | Connected Time
+Time | After Reboot
+SanDisk Cruzer | 4C530012450531101593 2015-03-23 | 2015-03-24
+Fit USB Device | 14:31:10 Mon | 09:38:00 Tue
+SanDisk Cruzer | IAMAN $_@ | 4C530012550531106501 2015-03-24 | 2015-03-24
+Fit USB Device | 09:58:32 Tue | 09:58:33 Tue",list,structured_object,Requested/reference content: storage device identifiers and connection attributes. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-023,"Identify all traces related to ‘renaming’ of files in Windows Desktop. (It should be considered only during a date range between 2015-03-23 and 2015-03-24.) [Hint: the parent directories of renamed files were deleted and their MFT entries were also overwritten. Therefore, you may not be able to find their full paths.]","Timestamp | USN | Path (Of course, just file names are OK) | Event
+2015-03-23 | 56306184 | \Users\informant\Desktop\S data\[secret_project]_detailed_proposal.docx | Renamed
+14:41:40 | Old
+56306328 | \Users\informant\Desktop\S data\landscape.png | Renamed
+New
+2015-03-23 | 56307712 | \Users\informant\Desktop\S data\[secret_project]_design_concept.ppt | Renamed
+14:41:55 | Old
+56307848 | \Users\informant\Desktop\S data\space_and_earth.mp4 | Renamed
+New
+2015-03-23 | 58506640 | \Users\informant\Desktop\S data\(secret_project)_pricing_decision.xlsx | Renamed
+16:30:44 | Old
+58506776 | \Users\informant\Desktop\S data\happy_holiday.jpg | Renamed
+New
+2015-03-23 | 58510288 | \Users\informant\Desktop\S data\[secret_project]_final_meeting.pptx | Renamed
+16:31:02 | Old
+58510424 | \Users\informant\Desktop\S data\do_u_wanna_build_a_snow_man.mp3 | Renamed
+New
+2015-03-24 | 59801680 | \Users\informant\Desktop\S data\Secret Project Data\design\ | Renamed
+09:49:51 | [secret_project]_detailed_design.pptx | Old
+59801816 | \Users\informant\Desktop\S data\Secret Project Data\design\ | Renamed
+winter_whether_advisory.zip | New
+2015-03-24 | 59802408 | \Users\informant\Desktop\S data\Secret Project Data\design\ | Renamed
+09:50:08 | [secret_project]_revised_points.ppt | Old
+59802544 | \Users\informant\Desktop\S data\Secret Project Data\design\ | Renamed
+winter_storm.amr | New
+2015-03-24 | 59803456 | \Users\informant\Desktop\S data\Secret Project Data\design\ | Renamed
+09:50:49 | [secret_project]_design_concept.ppt | Old
+59803592 | \Users\informant\Desktop\S data\Secret Project Data\design\ | Renamed
+space_and_earth.mp4 | New
+2015-03-24 | 59814352 | \Users\informant\Desktop\S data\Secret Project Data\final\ | Renamed
+09:52:35 | [secret_project]_final_meeting.pptx | Old
+59814488 | \Users\informant\Desktop\S data\Secret Project Data\final\ | Renamed
+do_u_wanna_build_a_snow_man.mp3 | New
+2015-03-24 | 59814904 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+09:52:56 | (secret_project)_market_analysis.xlsx | Old
+59815040 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+new_years_day.jpg | New
+2015-03-24 | 59815232 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+09:53:08 | (secret_project)_market_shares.xls | Old
+59815360 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+super_bowl.avi | New
+2015-03-24 | 59815536 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+09:53:38 | (secret_project)_price_analysis_#1.xlsx | Old
+59815680 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+my_favorite_movies.7z | New
+2015-03-24 | 59815968 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+09:53:52 | (secret_project)_price_analysis_#2.xls | Old
+59816104 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+my_favorite_cars.db | New
+2015-03-24 | 59816312 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+09:54:05 | (secret_project)_pricing_decision.xlsx | Old
+59816448 | \Users\informant\Desktop\S data\Secret Project Data\pricing decision\ | Renamed
+happy_holiday.jpg | New
+2015-03-24 | 59816880 | \Users\informant\Desktop\S data\Secret Project Data\progress\ | Renamed
+09:54:23 | [secret_project]_progress_#1.docx | Old
+59817008 | \Users\informant\Desktop\S data\Secret Project Data\progress\ | Renamed
+my_smartphone.png | New
+2015-03-24 | 59817984 | \Users\informant\Desktop\S data\Secret Project Data\progress\ | Renamed
+09:54:43 | [secret_project]_progress_#2.docx | Old
+59818112 | \Users\informant\Desktop\S data\Secret Project Data\progress\ | Renamed
+new_year_calendar.one | New
+2015-03-24 | 59818320 | \Users\informant\Desktop\S data\Secret Project Data\progress\ | Renamed
+09:54:52 | [secret_project]_progress_#3.doc | Old
+59818448 | \Users\informant\Desktop\S data\Secret Project Data\progress\ | Renamed
+my_friends.svg | New
+2015-03-24 | 59818624 | \Users\informant\Desktop\S data\Secret Project Data\proposal\ | Renamed
+09:55:08 | [secret_project]_detailed_proposal.docx | Old
+59818768 | \Users\informant\Desktop\S data\Secret Project Data\proposal\ | Renamed
+a_gift_from_you.gif | New
+2015-03-24 | 59818976 | \Users\informant\Desktop\S data\Secret Project Data\proposal\ | Renamed
+09:55:17 | [secret_project]_proposal.docx | Old
+59819096 | \Users\informant\Desktop\S data\Secret Project Data\proposal\ | Renamed
+landscape.png | New
+2015-03-24 | 59819272 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+09:55:32 | [secret_project]_technical_review_#1.docx | Old
+59819416 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+diary_#1d.txt | New
+2015-03-24 | 59819592 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+09:55:42 | [secret_project]_technical_review_#1.pptx | Old
+59819736 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+diary_#1p.txt | New
+2015-03-24 | 59819912 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+09:55:53 | [secret_project]_technical_review_#2.docx | Old
+59820056 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+diary_#2d.txt | New
+2015-03-24 | 59823280 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+09:56:09 | [secret_project]_technical_review_#2.ppt | Old
+59823424 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+diary_#2p.txt | New
+2015-03-24 | 59823600 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+09:56:14 | [secret_project]_technical_review_#3.doc | Old
+59823744 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+diary_#3d.txt | New
+2015-03-24 | 59823920 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+09:56:20 | [secret_project]_technical_review_#3.ppt | Old
+59824064 | \Users\informant\Desktop\S data\Secret Project Data\technical review\ | Renamed
+diary_#3p.txt | New
+(Timezone is applied)",list,structured_object,"Requested/reference content: rename events with time, USN, path and event type. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-024,What is the IP address of company’s shared network drive?,10.11.11.128,short,identifier,Requested/reference content: network share IP address. A specific identifying token is requested; preserve its identity rather than paraphrase.,identifier_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-025,List all directories that were traversed in ‘RM#2’.,"Timestamp | Directory Path | Source
+2015-03-24 | E:\Secret Project Data\ | ShellBag
+10:00:19 | (created)
+2015-03-24 | E:\Secret Project Data\technical review\ | ShellBag
+10:01:11 | (created)
+2015-03-24 | E:\Secret Project Data\proposal\ | ShellBag
+10:01:14 | (created)
+2015-03-24 | E:\Secret Project Data\progress\ | ShellBag
+10:01:15 | (created)
+2015-03-24 | E:\Secret Project Data\pricing decision\ | ShellBag
+10:01:17 | (created)
+2015-03-24 | E:\Secret Project Data\design\ | ShellBag
+10:01:29 | (last accessed)
+2015-03-24 | E:\Secret Project Data\ | ShellBag
+16:54:07 | (last accessed)
+2015-03-24 | E:\Secret Project Data\progress\ | ShellBag
+16:54:07 | (last accessed)
+(Timezone is applied)",list,structured_object,"Requested/reference content: removable directory paths, times and evidence sources. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-026,List all files that were opened in ‘RM#2’.,"Timestamp | Directory Path | Source
+2015-03-24 | E:\Secret Project Data\design\winter_whether_advisory.zip\ | JumpList
+10:01:23
+2015-03-24 | E:\Secret Project Data\design\winter_whether_advisory.zip\ppt\ | JumpList
+10:01:29
+2015-03-24 | E:\Secret Project Data\design\winter_whether_advisory.zip\ | ShellBag
+10:01:29 | (created)
+(Timezone is applied)",list,structured_object,"Requested/reference content: removable file or directory paths, times and evidence sources. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-027,List all directories that were traversed in the company’s network drive.,"Timestamp | Directory Path | Source
+2015-03-23 | \\10.11.11.128\secured_drive\Common Data\ | ShellBag
+16:24:01 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Past Projects\ | ShellBag
+16:24:08 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\design\ | ShellBag
+16:24:12 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\pricing decision\ | ShellBag
+16:24:15 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\final\ | ShellBag
+16:24:16 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\technical review\ | ShellBag
+16:24:18 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\proposal\ | ShellBag
+16:24:20 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\progress\ | ShellBag
+16:24:27 | (created)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\pricing decision\ | JumpList
+16:26:53
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\pricing decision\ | .LNK
+16:26:54 | (Windows)
+2015-03-23 | V:\Secret Project Data\ | ShellBag
+16:27:24 | (created)
+2015-03-23 | V:\Secret Project Data\final\ | ShellBag
+16:27:29 | (created)
+2015-03-23 | V:\Secret Project Data\final\ | JumpList
+16:27:33
+2015-03-23 | V:\Secret Project Data\final\ | .LNK
+16:27:33 | (Windows)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\ | ShellBag
+16:28:17 | (last accessed)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\pricing decision\ | ShellBag
+16:28:17 | (last accessed)
+2015-03-24 | \\10.11.11.128\secured_drive\ | ShellBag
+09:47:54 | (last accessed)
+2015-03-24 | \\10.11.11.128\secured_drive\Past Projects\ | ShellBag
+09:47:54 | (last accessed)
+(Timezone is applied)",list,structured_object,"Requested/reference content: network directory paths, times and evidence sources. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-028,List all files that were opened in the company’s network drive.,"Timestamp | Directory Path | Source
+2015-03-23 | \\10.11.11.128\SECURED_DRIVE\Secret Project Data\ | JumpList
+16:26:53 | pricing decision\(secret_project)_pricing_decision.xlsx
+2015-03-23 | \\10.11.11.128\SECURED_DRIVE\Secret Project Data\ | .LNK
+16:26:53 | pricing decision\(secret_project)_pricing_decision.xlsx | (Windows)
+2015-03-23 | \\10.11.11.128\SECURED_DRIVE\Secret Project Data\ | .LNK
+16:26:53 | pricing decision\(secret_project)_pricing_decision.xlsx | (Office)
+2015-03-23 | \\10.11.11.128\secured_drive\Secret Project Data\ | Registry
+16:26:56 | pricing decision\(secret_project)_pricing_decision.xlsx | (Office)
+2015-03-23 | V:\Secret Project Data\final\[secret_project]_final_meeting.pptx | JumpList
+16:27:33
+2015-03-23 | V:\Secret Project Data\final\[secret_project]_final_meeting.pptx | .LNK
+16:27:33 | (Windows)
+2015-03-23 | V:\Secret Project Data\final\[secret_project]_final_meeting.pptx | .LNK
+16:27:37 | (Office)
+2015-03-23 | V:\Secret Project Data\final\[secret_project]_final_meeting.pptx | Registry
+16:27:37 | (Office)
+(Timezone is applied)",list,structured_object,"Requested/reference content: network file paths, times and evidence sources. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-029,"Find traces related to cloud services on PC. (Service name, log files...)","Cloud Service | Type | Traces
+Google Drive | File/Dir | \Program Files (x86)\Google\Drive\
+Google Drive | File/Dir | \User\informant\AppData\Google\Drive\user_default\
+> sync_config.db (deleted)
+> snapshot.db | (deleted)
+> sync_log.log
+…
+Google Drive | File/Dir | \User\informant\Downloads\googledrivesync.exe
+Google Drive | Registry | HKU\informant\Software\Google\Drive
+Google Drive | Registry | HKU\informant\Software\Classes\GoogleDrive.*
+Apple iCloud | File/Dir | \User\informant\Downloads\icloudsetup.exe",list,structured_object,Requested/reference content: cloud service names and artifact traces. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-030,What files were deleted from Google Drive? Find the filename and modified timestamp of the file. [Hint: Find a transaction log file of Google Drive.],"Timestamp | File name | Modified Time (UTC-05)
+2015-03-23 | happy_holiday.jpg | 2015-01-30 11:49:20
+16:42:17
+2015-03-23 | do_u_wanna_build_a_snow_man.mp3 | 2015-01-29 15:35:14
+16:42:17
+(Timezone is applied)",list,structured_object,Requested/reference content: file names paired with deletion and modification times. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-031,Identify account information for synchronizing Google Drive.,"Logon Time (from sync_log.log) | Account
+2015-03-23 16:05:32 | iaman.informant.personal@gmail.com
+(Timezone is applied)",list,structured_object,Requested/reference content: Google Drive account paired with logon time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-032,What a method (or software) was used for burning CD-R?,"Windows default CD/DVD burning feature
+(-> No 3rd party application was used for burning CD-R)",short,string,Requested/reference content: burning software or method name. One textual response is requested; supporting context need not become a separate required field.,human_review,human,compatible with qualification,Textual method name is compatible with human semantic review.,pending human ratification,compatible with qualification,
+DLC-033,When did the suspect burn CD-R? [Hint: It may be one or more times.],"Timestamp | Source | Description
+2015-03-24 | $UsnJrnl | Burning Type 2: With a CD/DVD/ player (Mastered)
+15:47:47 | --------------------
+> DAT67383.tmp, DAT34216.tmp
+> FIL39751.tmp, POST39751.tmp
+2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)
+15:47:47 | (System)
+2015-03-24 | $UsnJrnl | Burning Type 2: With a CD/DVD/ player (Mastered)
+15:56:01 | --------------------
+> DAT32224.tmp, DAT08538.tmp
+> FIL66692.tmp, POST66692.tmp
+2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)
+15:56:11 | (System)
+2015-03-24 | $UsnJrnl | Burning Type 2: With a CD/DVD/ player (Mastered)
+16:24:19 | --------------------
+> DAT67829.tmp, DAT74017.tmp
+> FIL51898.tmp, POST51898.tmp
+2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)
+16:24:46 | (System)
+2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)
+16:41:21 | (System) | --------------------
+> DAT85234.tmp, DAT11399.tmp
+> FIL61821.tmp, POST61821.tmp
+2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)
+16:41:21 | (System)
+2015-03-24 | Registry | Selecting the method ‘Type 1: Like a USB flash drive’
+16:53:16 | (Burning Option) | --------------------
+> A registry key was updated because the suspect
+selected a new method for burning CD-R
+> It can be inferred from timestamps of RM#3 image
+2015-03-24 | RM#3 image | Formatting Type 1: Like a USB flash drive
+16:53:17
+2015-03-24 | RM#3 image | Burning Type 1: Like a USB flash drive
+16:54 ~ 16:58 | --------------------
+> Creating 17 confidential files
+> Renaming files
+> Creating 3 meaningless files
+> Deleting 17 confidential files
+(Timezone is applied)",list,structured_object,Requested/reference content: burning times paired with source and mode. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-034,Which file paths are documented in the PC burn-staging evidence for CD-R transfer?,"\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\de\
+> winter_storm.amr
+> winter_whether_advisory.zip
+\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\pd\
+> my_favorite_cars.db
+> my_favorite_movies.7z
+> new_years_day.jpg
+> super_bowl.avi
+\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\prog\
+> my_friends.svg
+> my_smartphone.png
+> new_year_calendar.one
+\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\prop\
+> a_gift_from_you.gif
+> landscape.png
+\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\tr\
+> diary_#1d.txt
+> diary_#1p.txt
+> diary_#2d.txt
+> diary_#2p.txt
+> diary_#3d.txt
+> diary_#3p.txt
+\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\
+> Penguins.jpg
+> Koala.jpg
+> Tulips.jpg",list,list,"Requested/reference content: multiple burn-staging file paths. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-035,What files were opened from CD-R?,"Timestamp | File (or Directory) Path | Source
+2015-03-24 | D:\de\winter_whether_advisory.zip\ | JumpList
+16:44:13
+2015-03-24 | D:\de\winter_whether_advisory.zip\ppt\ | JumpList
+16:44:14
+2015-03-24 | D:\de\winter_whether_advisory.zip\ppt\slides\ | JumpList
+16:44:16
+2015-03-24 | D:\de\winter_whether_advisory.zip\ppt\slideMasters\ | JumpList
+16:44:18
+2015-03-24 | D:\de\winter_whether_advisory.zip | .LNK
+16:44:18 | (Windows)
+2015-03-24 | D:\Penguins.jpg | .LNK
+17:01:10 | (Windows)
+2015-03-24 | D:\Koala.jpg | .LNK
+17:01:12 | (Windows)
+2015-03-24 | D:\Tulips.jpg | .LNK
+17:01:14 | (Windows)
+(Timezone is applied)",list,structured_object,"Requested/reference content: optical disc paths, times and sources. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-036,Identify all timestamps related to a resignation file in Windows Desktop. [Hint: the resignation file is a DOCX file in NTFS file system.],"Timestamp | Type | Source
+2015-03-24 14:48:40 | File Created | NTFS MFT Entry
+2015-03-24 14:59:30 | File Modified | $STANDARD_INFORMATION
+2015-03-24 14:59:30 | Last Accessed | attribute
+2015-03-24 14:59:30 | Entry Modified
+2015-03-24 14:48:40 | File Created | NTFS MFT Entry
+2015-03-24 14:59:30 | File Modified | $FILE_NAME
+2015-03-24 14:59:30 | Last Accessed | attribute
+2015-03-24 14:59:30 | Entry Modified
+2015-03-24 14:32:00 | File Created | OOXML
+2015-03-24 14:59:00 | File Modified | \docProps\core.xml
+(Timezone is applied)",list,structured_object,Requested/reference content: resignation file timestamps paired with event types and sources. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-037,How and when did the suspect print a resignation file?,"Type | Description
+How | Printed to XPS format
+When | 2015-03-25 11:28:34
+Where | \Users\informant\Desktop\Resignation_Letter_(Iaman_Informant).xps
+(Timezone is applied)",list,structured_object,"Requested/reference content: printing method, time and location. Related attributes must retain their associations; a flat string or set would lose field meaning.",field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-038,Where are ‘Thumbcache’ files located?,"\Users\informant\AppData\Local\Microsoft\Windows\Explorer\thumbcache_32.db
+\Users\informant\AppData\Local\Microsoft\Windows\Explorer\thumbcache_64.db
+\Users\informant\AppData\Local\Microsoft\Windows\Explorer\thumbcache_256.db
+\Users\informant\AppData\Local\Microsoft\Windows\Explorer\thumbcache_idx.db",list,list,"Requested/reference content: multiple thumbcache database paths. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-039,Identify traces related to confidential files stored in Thumbcache. (Include ‘256’ only),[Answer is an image in the PDF] ,image,visual,Requested/reference content: reference thumbnail imagery. The reference or requested output is graphical; text matching alone cannot assess it.,manual_rubric_pending,qualitative,qualitative; scoring not implemented,"Visual reference only; qualitative, no operational visual rubric.",pending human ratification,qualitative; scoring not implemented,
+DLC-040,Where are Sticky Note files located?,\Users\informant\AppData\Roaming\Microsoft\Sticky Notes\StickyNotes.snt,short,file_path,Requested/reference content: Sticky Notes filesystem location. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-041,Identify notes stored in the Sticky Note file.,"Timestamp (File Modified) | Content
+2015-03-24 14:31:59 | Tomorrow…
+Everything will be OK…",list,structured_object,Requested/reference content: note content paired with modification time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-042,"Was the ‘Windows Search and Indexing’ function enabled? How can you identify it? If it was enabled, what is a file path of the ‘Windows Search’ index database?","Search & Indexing | Enabled
+DB File path | C:\ProgramData\Microsoft\Search\Data\Applications\Windows\Windows.edb",short,structured_object,"Requested/reference content: indexing status, evidence and database path. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-043,What kinds of data were stored in Windows Search database?,"- Internet Explorer History
+- Microsoft Outlook
+- Files in %UserProfile% (Excluding ‘AppData’ directory)
+- Start Menu (/ProgramData/Microsoft/Windows/Start Menu/)
+- Sticky Note",list,list,"Requested/reference content: indexed data categories. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-044,Find traces of Internet Explorer usage stored in Windows Search database. (It should be considered only during a date range between 2015-03-22 and 2015-03-23.),"Date Modified | Microsoft IE TargetUrl
+2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/ie-8-welcome
+11:09:22
+2015-03-22 | http://www.msn.com/?ocid=iehp
+11:09:23
+2015-03-22 | https://www.google.com/?gws_rd=ssl
+11:09:40
+2015-03-22 | https://www.google.com/search?hl=en&source=hp&q=internet+explorer+11
+11:09:50 | &gbv=2&oq=internet+explorer+11&gs_l=heirloom-
+hp.3..0l10.5163.7893.0.9562.20.13.0.7.7.0.156.1110.11j2.13.0.msedr...0...1ac
+.1.34.heirloom-hp..0.20.1250.5j7Xm44tv5w
+2015-03-22 | http://www.google.com/url?url=http://windows.microsoft.com/en-us/internet-
+11:09:52 | explorer/download-
+ie&rct=j&frm=1&q=&esrc=s&sa=U&ei=6ykQVZWLGbeJsQT7goDACg&v
+ed=0CB8QFjAA&usg=AFQjCNEwsIz17kY-jTXbaWPcQDfBbVEi7A
+2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/download-ie
+11:09:54
+2015-03-22 | http://www.google.com/url?url=http://windows.microsoft.com/en-us/internet-
+11:09:56 | explorer/ie-11-worldwide-
+languages&rct=j&frm=1&q=&esrc=s&sa=U&ei=6ykQVZWLGbeJsQT7goD
+ACg&ved=0CCoQFjAB&usg=AFQjCNE7UKIWEBiWO2N96IFeo6ZywhR
+Lfw
+2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/ie-11-worldwide-
+11:10:24 | languages
+2015-03-22 | https://www.google.com/webhp?hl=en
+11:10:54
+2015-03-22 | https://www.google.com/chrome/index.html?hl=en&brand=CHNG&utm_sou
+11:10:58 | rce=en-hpp&utm_medium=hpp&utm_campaign=en
+2015-03-22 | http://download.microsoft.com/download/7/1/7/7179A150-F2D2-4502-
+11:11:06 | 9D70-4B59EA148EAA/IE11-Windows6.1-x64-en-us.exe
+2015-03-22 | https://www.google.com/chrome/browser/thankyou.html?brand=CHNG&plat
+11:11:16 | form=win&clickonceinstalled=1
+2015-03-23 | https://odc.officeapps.live.com/odc/emailhrd?lcid=1033&syslcid=1033&uilci
+13:26:33 | d=1033&app=5&ver=15&build=15.0.4420&p=0&a=1&hm=1&sp=0
+2015-03-23 | http://www.microsoft.com/en-us/ie-firstrun/win-7/ie-11/vie
+13:27:49
+2015-03-23 | http://www.bing.com/search
+13:27:49
+2015-03-23 | http://go.microsoft.com/fwlink/?LinkId=69157
+13:27:49
+2015-03-23 | http://www.bing.com/
+13:28:19
+2015-03-23 | http://www.bing.com/news/search?q=Top Stories&FORM=NSBABR
+14:07:52
+2015-03-23 | http://www.bing.com/search?q=Top+Stories&FORM=HDRSC1
+14:07:55
+2015-03-23 | http://www.bing.com/news/search?q=file+sharing+and+tethering&FORM=H
+14:07:58 | DRSC6
+2015-03-23 | http://www.bing.com/search?q=file+sharing+and+tethering&qs=n&form=QB
+14:08:00 | LH&pq=file+sharing+and+tethering&sc=0-18&sp=-
+1&sk=&cvid=171b77e4ffd54b2a92c4e97abf995fe1
+2015-03-23 | http://sysinfotools.com/blog/tethering-internet-files-sharing/
+14:08:18
+2015-03-23 | http://resources.infosecinstitute.com/windows-systems-and-artifacts-in-
+14:11:13 | digital-forensics-part-i-registry/
+2015-03-23 | https://technet.microsoft.com/en-us/library/cc162846.aspx
+14:12:08
+2015-03-23 | https://support.microsoft.com/en-us/kb/308427
+14:12:45
+2015-03-23 | http://en.wikipedia.org/wiki/Event_Viewer
+14:12:52
+2015-03-23 | https://msdn.microsoft.com/en-
+14:13:58 | us/library/windows/desktop/dd562212(v=vs.85).aspx
+2015-03-23 | http://www.forensicswiki.org/wiki/USB_History_Viewing
+14:14:25
+2015-03-23 | http://www.bing.com/search?q=external%20device%20and%20forensics&qs
+16:43:48 | =n&form=QBRE&pq=external%20device%20and%20forensics&sc=8-
+9&sp=-1&sk=&cvid=c30c4b1f36114b1c9bc683838c69823a
+2015-03-23 | http://www.bing.com/?FORM=Z9FD1
+16:43:50
+2015-03-23 | http://www.bing.com/news?FORM=Z9LH3
+16:43:52
+2015-03-23 | http://www.bing.com/news?q=science+technology+news&FORM=NWBTC
+16:44:58 | B
+2015-03-23 | http://www.wired.com/?p=1756538
+16:45:22
+2015-03-23 | http://www.bing.com/news?q=Soccer+News&FORM=NSBABR
+16:45:30
+2015-03-23 | http://www.bing.com/news?q=top+stories&FORM=NWRFSH
+16:53:47
+2015-03-23 | http://www.bing.com/news?q=us+news&FORM=NSBABR
+16:55:09
+2015-03-23 | http://www.bing.com/news?q=world+news&FORM=NSBABR
+16:55:10
+2015-03-23 | http://www.bing.com/news?q=local&FORM=NSBABR
+16:55:17
+2015-03-23 | http://www.bing.com/news?q=entertainment+news&FORM=NSBABR
+16:55:18
+2015-03-23 | http://www.bing.com/news?q=science+technology+news&FORM=NSBABR
+16:55:29
+2015-03-23 | http://www.bing.com/news?q=business+news&FORM=NSBABR
+16:55:55
+2015-03-23 | http://www.bing.com/news?q=political+news&FORM=NSBABR
+16:55:56
+2015-03-23 | http://www.bing.com/news?q=sports+news&FORM=NSBABR
+16:55:57
+2015-03-23 | http://www.bing.com/news?q=health+news&FORM=NSBABR
+16:55:59
+2015-03-23 | http://www.bing.com/news?q=top+stories&FORM=NSBABR
+16:56:09
+2015-03-23 | http://www.wired.com/2015/03/stealing-data-computers-using-heat/
+16:56:33
+(Timezone is applied)",list,structured_object,Requested/reference content: IE URLs paired with modification times. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-045,List the e-mail communication stored in Windows Search database. (It should be considered only during a date range between 2015-03-23 and 2015-03-24.),"Timestamp | E-Mail Communication
+2015-03-23 | Source | [Inbox]
+13:29:29 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Hello, Iaman
+Body | How are you doing?
+(Timezone
+2015-03-23 | Source | [Sent Items]
+is applied) | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+14:44:32
+Subject | RE: Hello, Iaman
+Body | Successfully secured.
+---------------------------
+From: spy
+Sent: Monday, March 23, 2015 1:29 PM
+To: iaman
+Subject: Hello, Iaman
+How are you doing?
+2015-03-23 | Source | [Inbox]
+15:14:58 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Good job, buddy.
+Body | Good, job.
+I need a more detailed data about this business.
+2015-03-23 | Source | [Sent Items]
+15:19:22 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | Good job, buddy.
+(Windows.edb only) | Attachment | space_and_earth.mp4
+Body | This is a sample.
+---------------------------
+From: spy
+Sent: Monday, March 23, 2015 3:15 PM
+To: iaman
+Subject: Good job, buddy.
+Good, job.
+I need a more detailed data about this business.
+2015-03-23 | Source | [Inbox]
+15:20:41 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | RE: Good job, buddy.
+Body | Okay, I got it.
+I’ll be in touch.
+---------------------------
+From: iaman
+Sent: Monday, March 23, 2015 3:19 PM
+To: spy
+Subject: RE: Good job, buddy.
+This is a sample.
+---------------------------
+From: spy
+Sent: Monday, March 23, 2015 3:15 PM
+To: iaman
+Subject: Good job, buddy.
+Good, job.
+I need a more detailed data about this business.
+2015-03-23 | Source | [Inbox]
+15:26:22 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Important request
+Body | I confirmed it.
+But, I need a more data.
+Do your best.
+2015-03-23 | Source | [Sent Items]
+15:27:05 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | RE: Important request
+Body | Umm….. I need time to think.
+---------------------------
+From: spy
+Sent: Monday, March 23, 2015 3:26 PM
+To: iaman
+Subject: Important request
+I confirmed it.
+But, I need a more data.
+Do your best.
+2015-03-23 | Source | [Sent Items]
+16:38:48 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | It's me
+Body | Use links below,
+https://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing
+https://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing
+2015-03-23 | Source | [Inbox]
+16:41:19 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | RE: It's me
+Body | I got it.
+---------------------------
+From: iaman
+Sent: Monday, March 23, 2015 4:39 PM
+To: spy
+Subject: It's me
+Use links below,
+https://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing
+https://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing
+2015-03-24 | Source | [Inbox]
+09:25:57 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Last request
+Body | This is the last request.
+I want to get the remaining data.
+2015-03-24 | Source | [Sent Items]
+09:30:11 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | RE: Last request
+(Windows.edb only) | Body | Stop it!
+It is very hard to transfer all data over the internet!
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 9:26 AM
+To: iaman
+Subject: Last request
+This is the last request.
+I want to get the remaining data.
+2015-03-24 | Source | [Inbox]
+09:33:45 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | RE: Last request
+(Windows.edb only) | Body | No problem.
+U can directly deliver storage devices that stored it.
+---------------------------
+From: iaman
+Sent: Tuesday, March 24, 2015 9:30 AM
+To: spy
+Subject: RE: Last request
+Stop it!
+It is very hard to transfer all data over the internet!
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 9:26 AM
+To: iaman
+Subject: Last request
+This is the last request.
+I want to get the remaining data.
+2015-03-24 | Source | [Sent Items]
+09:35:10 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | RE: Last request
+Body | This is the last time..
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 9:34 AM
+To: iaman
+Subject: RE: Last request
+No problem.
+U can directly deliver storage devices that stored it.
+---------------------------
+From: iaman
+Sent: Tuesday, March 24, 2015 9:30 AM
+To: spy
+Subject: RE: Last request
+Stop it!
+It is very hard to transfer all data over the internet!
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 9:26 AM
+To: iaman
+Subject: Last request
+This is the last request.
+I want to get the remaining data.
+2015-03-24 | Source | [Inbox]
+15:32:42 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov
+Subject | Watch out!
+(Windows.edb only) | Body | USB device may be easily detected.
+So, try another method.
+2015-03-24 | Source | [Sent Items]
+15:34:02 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | RE: Watch out!
+Body | I am trying.
+---------------------------
+From: spy
+Sent: Tuesday, March 24, 2015 3:33 PM
+To: iaman
+Subject: Watch out!
+USB device may be easily detected.
+So, try another method.
+2015-03-24 | Source | [Sent Items]
+17:05:10 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov
+Subject | Done
+Body | It’s done. See you tomorrow.
+Considerati | - Microsoft ESE (Extensible Storage Engine) database format
+ons | - Windows.edb
+> ‘System_ItemPathDisplay’ column
+> ‘System_Message_FromName’ column
+> ‘System_Message_ToAddress’ column
+> ‘System_Message_ToName’ column
+> ‘System_Message_DateSent’ column
+> ‘System_Message_DateReceived’ column
+> ‘System_Message_AttachmentNames’ column
+> ‘System_Search_AutoSummary’ column
+> ‘System_Search_AutoSummary’ column
+…
+- Some e-mail items can be found only in Windows Search database.",list,structured_object,Requested/reference content: indexed message attributes and content. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-046,List files and directories related to Windows Desktop stored in Windows Search database. (Windows Desktop directory: \Users\informant\Desktop\),"Date Created | Full Path
+2015-03-23 | C:\\Users\\informant\\Desktop\\Google Drive.lnk
+16:05:33
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:40:09 | Data\\design\\space_and_earth.mp4
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:40:09 | Data\\design\\winter_whether_advisory.zip
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:40:10 | Data\\design\\winter_storm.amr
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:40:11 | Data\\proposal\\[secret_project]_detailed_proposal.docx
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:40:13 | Data\\proposal\\[secret_project]_proposal.docx
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:47:58 | Data\\design\\[secret_project]_detailed_design.pptx
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:47:58 | Data\\final\\[secret_project]_final_meeting.pptx
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:47:58 | Data\\pricing decision\\(secret_project)_market_analysis.xlsx
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:47:58 | Data\\pricing decision\\(secret_project)_market_shares.xls
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:47:58 | Data\\pricing decision\\(secret_project)_price_analysis_#1.xlsx
+2015-03-24 | C:\\Users\\informant\\Desktop\\S data\\Secret Project Data\\Secret Project
+09:47:59 | Data\\proposal
+2015-03-24 | C:\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).docx
+14:48:41
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp
+15:52:06
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\IE11-Windows6.1-x64-en-us.exe
+15:52:36
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Chrysanthemum.jpg
+15:52:47
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Hydrangeas.jpg
+15:52:47
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Desert.jpg
+15:52:47
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Lighthouse.jpg
+15:52:47
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Koala.jpg
+15:52:47
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Jellyfish.jpg
+15:52:47
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Tulips.jpg
+15:52:47
+2015-03-24 | C:\\Users\\informant\\Desktop\\temp\\Penguins.jpg
+15:52:47
+(Timezone is applied)",list,structured_object,Requested/reference content: Desktop paths paired with creation times. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-047,Where are Volume Shadow Copies stored? When were they created?,"There is a Volume Shadow Copy in ‘\System Volume Information\’ directory
+\System Volume Information\{9b365826-d2ef-11e4-b734-000c29ff2429}{Global GUID}
+> Created Time: 2015-03-25 10:57:27 AM (Timezone is applied)
+> File size: 320 MB (335,544,320 bytes)
+(Timezone is applied)",list,structured_object,Requested/reference content: shadow copy location and creation time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-048,Find traces related to Google Drive service in Volume Shadow Copy. What are the differences between the current system image (of Question 29 ~ 31) and its VSC?,"Date Created | Date Modified | Path | Size | Format
+2015-03-23 | 2015-03-23 | \User\informant\AppData\Google\Drive | 20 KB | SQLite
+16:02:51 | 16:47:55 | \user_default\snapshot.db
+2015-03-23 | 2015-03-23 | \User\informant\AppData\Google\Drive | 11 KB | SQLite
+16:02:51 | 16:47:55 | \user_default\sync_config.db
+2015-03-23 | 2015-03-23 | \User\informant\AppData\Google\Drive | 341 KB | TEXT
+16:02:51 | 16:47:56 | \user_default\sync_log.log
+[ Current system image vs. VSC ]
+- The last log inside sync_log.log from VSC was added at 2015-03-23 16:47:56.
+- Two SQLite files (snapshot.db and sync_config.db) exist in VSC.
+- These files were deleted because of the logoff activity in 2015-03-25.
+- In other words, VSC was created before the logoff activity.
+(Timezone is applied)",list,structured_object,"Requested/reference content: historical cloud artifact paths, sizes, formats and dates. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-049,"What files were deleted from Google Drive? Find deleted records of cloud_entry table inside snapshot.db from VSC. (Just examine the SQLite database only. Let us suppose that a text based log file was wiped.) [Hint: DDL of cloud_entry table is as follows.] CREATE TABLE cloud_entry (doc_id TEXT, filename TEXT, modified INTEGER, created INTEGER, acl_role INTEGER, doc_type INTEGER, removed INTEGER, size INTEGER, checksum TEXT, shared INTEGER, resource_type TEXT, PRIMARY KEY (doc_id));","Record Info | Column | Size (bytes) | Data
+doc_id | (69-13)/2 = 28 | 0Bz0ye6gXtiZaVl8yVU5mWHlGbWc
+[File offset 0x702] | Filename | (75-13)/2 = 31 | do_u_wanna_build_a_snow_man.mp3
+modified | 4 | 0x54CBB610 (1422636560)
+RecordSize: 0x76 | -> 2015-01-30 11:49:20 (UTC-05)
+RowID: 0x03 | created | 4 | 0x5510786D (1427142765)
+HeaderSize: 0x0C | -> 2015-03-23 16:32:45 (UTC-04)
+acl_role | 0 | 0
+doc_type | 0 | 1
+removed | 0 | 0
+size | 3 | 0x686F86 (6844294)
+-> 6,844,294 bytes
+checksum | (77-13)/2 = 32 | 2c4553f99533d85adb104b3a5c38521a
+shared | 0 | 1
+resource_type | (21-13)/2 = 4 | file
+doc_id | fixed size (28) | 0Bz0ye6gXtiZaakx6d3R3c0JmM1U
+[File offset 0x77A] | Filename | (47-13)/2 = 17 | happy_holiday.jpg
+modified | 4 | 0x54CA9982 (1422563714)
+First 4 bytes are | -> 2015-01-29 15:35:14 (UTC-05)
+overwritten | created | 4 | 0x5510786A (1427142762)
+-> 2015-03-23 16:32:42 (UTC-04)
+RecordSize: N/A | acl_role | 0 | 0
+RowID: N/A | doc_type | 0 | 1
+HeaderSize: N/A
+removed | 0 | 0
+size | 3 | 0x6B8C5 (440517)
+-> 440,517 bytes
+checksum | (77-13)/2 = 32 | 0c77d6a2704155dbfdf29817769b7478
+shared | 0 | 1
+resource_type | (21-13)/2 = 4 | file
+Consideratio | - Deleted SQLite record recovery
+ns | > http://www.sqlite.org/fileformat2.html
+>…
+- (Deleted record #1) File offset 0x702 of snapshot.db from VSC
+- (Deleted record #2) File offset 0x77A of snapshot.db from VSC",list,structured_object,Requested/reference content: recovered database record fields and offsets. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-050,Why can’t we find Outlook’s e-mail data in Volume Shadow Copy?,"Outlook OST files were excluded by the following snapshot configuration.
+HKLM\System\CurrentControlSet\Control\BackupRestore\FilesNotToSnapshot\
+> OutlookOST: $UserProfile$\AppData\Local\Microsoft\Outlook\*.ost",list,narrative,Requested/reference content: causal explanation of OST snapshot exclusion. The task calls for explanation or synthesis rather than a single literal fact.,human_review,human,compatible with qualification,Narrative requires causal explanation; component review appropriate.,pending human ratification,compatible with qualification,
+DLC-051,Examine ‘Recycle Bin’ data in PC.,"$I Name | Timestamp | Original File (or Directory) Path
+Deleted
+$I40295N | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\prop
+15:51:47
+$IXWGVWC | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\prog
+15:51:47
+$I55Z163 | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\pd
+15:51:47
+$I9M7UMY | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\tr
+15:51:47
+$I508CBB.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Hydr
+16:11:42 | angeas.jpg
+$I8YP3XK.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Jellyf
+16:11:42 | ish.jpg
+$IDOI3HE.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Tulip
+16:11:42 | s.jpg
+$IFVCH5V.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Peng
+16:11:42 | uins.jpg
+$II3FM2A.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Dese
+16:11:42 | rt.jpg
+$IIQGWTT.ini | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\deskt
+16:11:42 | op.ini
+$IJEMT64.exe | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\IE11-
+16:11:42 | Windows6.1-x64-en-us.exe
+$IKXD1U3.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Chry
+16:11:42 | santhemum.jpg
+$IU3FKWI.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Koal
+16:11:42 | a.jpg
+$IX538VH.jpg | 2015-03-24 | C:\Users\informant\AppData\Local\Microsoft\Windows\Burn\Burn\Light
+16:11:42 | house.jpg
+(Timezone is applied)",list,structured_object,Requested/reference content: Recycle Bin entries with original paths and times. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-052,What actions were performed for anti-forensics on PC at the last day ‘2015-03-25’?,"Timestamp | Behavior | Description
+2015-03-25 | Search | anti-forensic tools
+10:46:44 | anti-forensic methods
+2015-03-25 | Search | eraser
+10:46:54 | anti-forensic methods
+2015-03-25 | Download | http://iweb.dl.sourceforge.net/project/eraser/Eraser%206
+10:47:34 | anti-forensic tools | /6.2/Eraser%206.2.0.2962.exe
+2015-03-25 | Search | ccleaner
+10:47:51 | anti-forensic methods
+2015-03-25 | Download | http://www.piriform.com/ccleaner/download
+10:48:12 | anti-forensic tools
+2015-03-25 | Install | \USERS\INFORMANT\DESKTOP\DOWNLOAD\ER
+10:50:14 | anti-forensic tools | ASER 6.2.0.2962.EXE
+2015-03-25 | Install | \USERS\INFORMANT\DESKTOP\DOWNLOAD\CCS
+10:57:56 | anti-forensic tools | ETUP504.EXE
+2015-03-25 | Run | \PROGRAM FILES\Eraser\Eraser.exe
+11:13:30 | anti-forensic tools
+2015-03-25 | Wiping | \User\Informant\Desktop\Temp\Chrysanthemum.jpg
+11:13:39 | files & directories | \User\Informant\Desktop\Temp\Desert.jpg
+\User\Informant\Desktop\Temp\Hydrangeas.jpg
+~ 11:14:44 | using Eraser | \User\Informant\Desktop\Temp\IE11-Windows6.1-x64-en-us.exe
+\User\Informant\Desktop\Temp\Jellyfish.jpg
+\User\Informant\Desktop\Temp\Koala.jpg
+\User\Informant\Desktop\Temp\Lighthouse.jpg
+\User\Informant\Desktop\Temp\Penguins.jpg
+\User\Informant\Desktop\Temp\Tulips.jpg
+\User\Informant\Desktop\Temp\Tulips.jpg
+\User\Informant\Desktop\Temp\
+(See below)
+2015-03-25 | Delete files | \Users\informant\Desktop\Download\ccsetup504.exe
+11:15:45 | [Shift] + [Delete] | \Users\informant\Desktop\Download\Eraser 6.2.0.2962.exe
+2015-03-25 | Run | \PROGRAM FILES\CCLEANER\CCLEANER64.EXE
+11:15:50 | anti-forensic tools
+2015-03-25 | Uninstall | \PROGRAM FILES\CCLEANER\UNINST.EXE
+11:18:29 | anti-forensic tools
+2015-03-25 | Disconnecting | sync_log.log
+11:22:47 | Google drive account
+> 2015-03-25 11:22:47,053 -0400 INFO pid=3164
+1528:MainThread | common.sync_app:1630
+Signing Out
+> 2015-03-25 11:22:48,878 -0400 INFO pid=3164
+1528:MainThread | common.sync_app:1741
+Deleting file:
+C:\Users\INFORM~1\AppData\Local\Google\Dr
+ive\user_default\sync_config.db
+> 2015-03-25 11:22:48,878 -0400 INFO pid=3164
+1528:MainThread | common.sync_app:1741
+Deleting file:
+C:\Users\INFORM~1\AppData\Local\Google\Dr
+ive\user_default\snapshot.db
+Delete some e-mails | See Question 21 and Question 45.
+N/A | in Outlook | (1) It's me
+(2) RE: It's me
+(3) Good job, buddy.
+(4) RE: Last request
+(5) Watch out!
+(6) RE: Watch out!
+(7) Done
+(Timezone is applied)",list,structured_object,Requested/reference content: anti-forensic-related actions paired with times and descriptions. Related attributes must retain their associations; a flat string or set would lose field meaning.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-053,Recover deleted files from USB drive ‘RM#2’.,"Recovery | Filename (Path) | Format | Filesize | Viewable
+Type
+Metadata | \DESIGN\winter_storm.amr | PPT | 13.8 MB O
+\DESIGN\winter_whether_advisory.zip | PPTX | 15.6 MB O
+(FAT | \pricing decision\my_favorite_cars.db | XLS | 1.20 MB O
+Directory | \pricing decision\my_favorite_movies.7z | XLSX | 97.7 KB O
+Entry) | \pricing decision\new_years_day.jpg | XLSX | 9.76 MB O
+\pricing decision\super_bowl.avi | XLS | 9.81 MB O
+\PROGRESS\my_friends.svg | DOC | 57.0 KB O
+\PROGRESS\my_smartphone.png | DOCX | 4.23 MB O
+\PROGRESS\new_year_calendar.one | DOCX | 26.7 KB O
+\PROPOSAL\a_gift_from_you.gif | DOCX | 33.5 MB O
+\PROPOSAL\landscape.png | DOCX | 6.18 MB O
+\technical review\diary_#1d.txt | DOCX | 118 KB | O
+\technical review\diary_#1p.txt | PPTX | 447 KB | O
+\technical review\diary_#2d.txt | DOCX | 643 KB | O
+\technical review\diary_#2p.txt | PPT | 1.10 MB O
+\technical review\diary_#3d.txt | DOC | 2.25 MB O
+\technical review\diary_#3p.txt | PPT | 317 KB | O
+Carving | - All other files do not have a relationship with this scenario.
+- Results from TestData (PhotoRec)
+> OGG, 3GP, GIF, JPG, XLS, DOC, MOV, MP4, MPG, PNG, TIF, WMA,
+WMV, XML…",list,structured_object,"Requested/reference content: recovered file names, formats, sizes and viewability. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-054,What actions were performed for anti-forensics on USB drive ‘RM#2’? [Hint: this can be inferred from the results of Question 53.],Quick format for deleting data,short,narrative,Requested/reference content: interpretation of USB formatting behavior. The task calls for explanation or synthesis rather than a single literal fact.,human_review,human,compatible with qualification,Reference is concise but asks inferred action; semantic review appropriate.,pending human ratification,compatible with qualification,
+DLC-055,What files were copied from PC to USB drive ‘RM#2’?,"Filename | Format | Filesize | JumpList and ShellBag entry in PC
+winter_storm.amr | PPT | 13.8 MB | None
+winter_whether_advisory.zip PPTX | 15.6 MB E:\Secret Project Data\design\winter_whether_advisory.zip
+my_favorite_cars.db | XLS | 1.20 MB | None
+my_favorite_movies.7z | XLSX | 97.7 KB | None
+new_years_day.jpg | XLSX | 9.76 MB | None
+super_bowl.avi | XLS | 9.81 MB | None
+my_friends.svg | DOC | 57.0 KB | None
+my_smartphone.png | DOCX | 4.23 MB | None
+new_year_calendar.one | DOCX | 26.7 KB | None
+a_gift_from_you.gif | DOCX | 33.5 MB | None
+landscape.png | DOCX | 6.18 MB | None
+diary_#1d.txt | DOCX | 118 KB | None
+diary_#1p.txt | PPTX | 447 KB | None
+diary_#2d.txt | DOCX | 643 KB | None
+diary_#2p.txt | PPT | 1.10 MB | None
+diary_#3d.txt | DOC | 2.25 MB | None
+diary_#3p.txt | PPT | 317 KB | None
+(Timezone is applied)",list,structured_object,"Requested/reference content: file names, formats, sizes and corroborating traces. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-056,Recover hidden files from the CD-R ‘RM#3’. How to determine proper filenames of the original files prior to renaming tasks?,"Recovery | Filename inferred from | Format | Filesize | Viewable
+Type | the First Page & its storage format
+Data | [secret_project]_revised_points.ppt | PPT | 13.8 MB | O
+Carving | [secret_project]_detailed_design.pptx | PPTX | 15.6 MB | O
+[secret_project]_price_analysis_#1.xlsx | XLSX | 97.7 KB | O
+[secret_project]_price_analysis_#2.xls | XLS | 1.20 MB | O
+[secret_project]_market_analysis.xlsx | XLSX | 9.76 MB | O
+[secret_project]_market_shares.xls | XLS | 9.81 MB | O
+[secret_project]_progress_#1.docx | DOCX | 4.23 MB | O
+[secret_project]_progress_#2.docx | DOCX | 26.7 KB | O
+[secret_project]_progress_#3.doc | DOC | 56.0 KB | O
+[secret_project]_detailed_proposal.docx | DOCX | - | Partial
+[secret_project]_proposal.docx | DOCX | 6.18 MB | O
+[secret_project]_technical_review_#1.docx | DOCX | 118 KB | O
+[secret_project]_technical_review_#1.pptx | PPTX | 447 KB | O
+[secret_project]_technical_review_#2.docx | DOCX | 643 KB | O
+[secret_project]_technical_review_#2.ppt | PPT | 1.10 MB | O
+[secret_project]_technical_review_#3.doc | DOC | 2.25 MB | O
+[secret_project]_technical_review_#3.ppt | PPT | 317 KB | O",list,structured_object,"Requested/reference content: recovered CD files, inferred names and recovery attributes. Related attributes must retain their associations; a flat string or set would lose field meaning.",human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-057,What actions were performed for anti-forensics on CD-R ‘RM#3’?,"(1) Formatting CD-R (Burning Type 1: Like a USB flash drive)
+(2) Copying confidential files and some meaningless files to CD-R
+(3) Deleting confidential files from CD-R for hiding them",list,narrative,Requested/reference content: explanation of optical disc concealment sequence. The task calls for explanation or synthesis rather than a single literal fact.,human_review,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-058,Create a detailed timeline of data leakage processes.,See Section 3,open,narrative,Requested/reference content: chronological synthesis of leakage events. The task calls for explanation or synthesis rather than a single literal fact.,manual_rubric_pending,qualitative,qualitative; scoring not implemented,Narrative timeline is qualitative; structured event list could be a future alternative.,pending human ratification,qualitative; scoring not implemented,
+DLC-059,List and explain methodologies of data leakage performed by the suspect.,"(1) Network Transmission
+- E-mail
+> 2015-03-23 15:19 – space_and_earth.mp4
+> 2015-03-23 16:38 – links of shared files in cloud storage service
+- Cloud storage services
+> 2015-03-23 16:32 – happy_holiday.jpg, do_u_wanna_build_a_snow_man.mp3
+(2) Storage Device
+- USB flash drive
+> 2015-03-24 09:58 ~ 10:00 – winter_whether_advisory.zip and so on
+> The suspect formatted the partition, but copied files exist in unused area
+- CD-R
+> 2015-03-24 16:54 ~ 16:58 – 17 files (e.g., winter_whether_advisory.zip and so on)
+> The suspect deleted the confidential files, but the files exist in unused area",open,narrative,Requested/reference content: explanation of multiple leakage methods. The task calls for explanation or synthesis rather than a single literal fact.,manual_rubric_pending,qualitative,qualitative; scoring not implemented,Narrative qualitative; no operational scoring rubric.,pending human ratification,qualitative; scoring not implemented,
+DLC-060,Create a visual diagram for a summary of results.,[Answer is an image in the PDF] - See Section 3 (Graphical Timeline of the Data Leakage Scenario),open,visual,Requested/reference content: graphical synthesis of case results. The reference or requested output is graphical; text matching alone cannot assess it.,manual_rubric_pending,qualitative,qualitative; scoring not implemented,Visual qualitative; no operational visual rubric.,pending human ratification,qualitative; scoring not implemented,
+DLC-061,Which Windows service pack is installed on the PC?,Service Pack 1,text,string,Requested/reference content: service pack name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-062,Was NTFS last-access time updating disabled on the PC? Give the registry value.,"Yes, disabled. NtfsDisableLastAccessUpdate = 1",text,structured_object,Requested/reference content: boolean configuration state and registry value. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-063,"What computer name did Windows use during setup, before the PC was named INFORMANT-PC?",WIN-D9RGPJQ68G8,text,identifier,Requested/reference content: setup hostname. A specific identifying token is requested; preserve its identity rather than paraphrase.,identifier_exact,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-064,What virtualization platform was the PC running on?,"VMware (device IDs show 'NECVMWar VMware SATA CD01' and USB VID_0E0F, VMware's vendor ID)",text,string,Requested/reference content: virtualization platform name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-065,"Which process started the final power-off of the PC, and at what time (UTC)?","Explorer.EXE, 2015-03-25 15:30:55 UTC (USER32 event 1074, 'power off')",text,structured_object,Requested/reference content: power-off process and timestamp. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-066,What is the Prefetch file name for Eraser.exe?,C:\Windows\Prefetch\ERASER.EXE-CE61944A.pf,path,file_path,Requested/reference content: Eraser Prefetch filename. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,compatible with qualification,Filename rather than full path requested; rubric accepts both.,pending human ratification,compatible with qualification,
+DLC-067,What is the Prefetch file name for CCleaner64.exe?,C:\Windows\Prefetch\CCLEANER64.EXE-779BD542.pf,path,file_path,Requested/reference content: CCleaner Prefetch filename. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,compatible with qualification,Filename rather than full path requested; rubric accepts both.,pending human ratification,compatible with qualification,
+DLC-068,Which Recycle Bin folder belongs to the informant account?,C:\$Recycle.Bin\S-1-5-21-2425377081-3129163575-2985601102-1000,path,file_path,Requested/reference content: user-specific Recycle Bin directory path. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-069,What is the machine SID prefix shared by all local user accounts?,S-1-5-21-2425377081-3129163575-2985601102,text,identifier,Requested/reference content: machine SID prefix. A specific identifying token is requested; preserve its identity rather than paraphrase.,identifier_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-070,"Which account created the admin11, ITechTeam and temporary accounts?","informant (Security event 4720, subject account)",text,string,Requested/reference content: creator account name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-071,When (UTC) was the ITechTeam account created?,2015-03-22 15:52:30 UTC,timestamp,timestamp,Requested/reference content: single account creation instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-072,"Which of the accounts admin11, ITechTeam and temporary were added to the local Administrators group?",admin11 and ITechTeam (temporary was added only to Users),list,list,"Requested/reference content: set of administrator account names. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-073,At what times (UTC) did admin11 log on interactively?,2015-03-22T15:53:44Z and 2015-03-22T15:57:02Z,list,list,"Requested/reference content: multiple interactive logon instants. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,candidate correction implemented,List of timestamps; item-set matching may require canonical UTC input; test equivalent timezone formats.,software tested; pending human ratification,review recommended,List of timestamps; normalize explicit offsets to UTC; reject timezone-naive values.
+DLC-074,When (UTC) did the 'temporary' account log on?,2015-03-22 15:55:57 UTC (only one logon),timestamp,timestamp,Requested/reference content: single temporary-account logon instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-075,Which extra local account has no retained logon events or associated user profile folder in the examined evidence?,ITechTeam (no logon events and no user profile folder),text,string,Requested/reference content: account name with absence-of-logon context. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,human,candidate correction implemented,Reference absence of retained evidence does not prove never logged on; scope question separately.,software tested; pending human ratification,review recommended,"Absence of retained evidence, not proof of never logging on."
+DLC-076,Which user profile folders exist under C:\Users for the local accounts?,"informant, admin11, temporary (no folder for ITechTeam)",list,list,"Requested/reference content: set of user profile folder names. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-077,"Which user name and target computer did informant give explicit credentials for, and when (UTC)?",User 'Company' on target server 'Company-PC'; 2015-03-23 20:23:27 UTC and 2015-03-24 13:47:06 UTC (event 4648),text,structured_object,"Requested/reference content: credential username, target and event times. Related attributes must retain their associations; a flat string or set would lose field meaning.",field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-078,When (UTC) did informant unlock the workstation (logon type 7)?,2015-03-24T18:28:38Z and 2015-03-25T14:45:59Z,list,list,"Requested/reference content: multiple workstation unlock instants. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,candidate correction implemented,List of timestamps; item-set matching may require canonical UTC input; test equivalent timezone formats.,software tested; pending human ratification,review recommended,List of timestamps; normalize explicit offsets to UTC; reject timezone-naive values.
+DLC-079,"According to UserAssist, how many times was Eraser.exe run, and when (UTC) was it last run?","1 time, last run 2015-03-25T15:12:28Z",text,structured_object,Requested/reference content: execution count and last execution time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-080,"According to UserAssist, when (UTC) was CCleaner64.exe last run?",2015-03-25 15:15:50 UTC,timestamp,timestamp,Requested/reference content: single CCleaner execution instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-081,What was the full path of the Eraser installer and when (UTC) was it run?,"C:\Users\informant\Desktop\Download\Eraser 6.2.0.2962.exe, run 2015-03-25 14:50:14 UTC",text,structured_object,Requested/reference content: installer path and execution time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-082,What was the full path of the CCleaner installer and when (UTC) was it run?,"C:\Users\informant\Desktop\Download\ccsetup504.exe, run 2015-03-25 14:57:56 UTC",text,structured_object,Requested/reference content: installer path and execution time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-083,"Which framework did the Eraser installer bring in, as shown by new services on 2015-03-25?",.NET Framework 4.0 (dotNetFx40_Full_setup.exe; NGEN v4.0.30319 services installed 14:52:05-14:52:06 UTC),text,string,Requested/reference content: framework name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-084,"Which program was used to view the resignation letter XPS file, and when (UTC)?","XPS Viewer (xpsrchvw.exe), 2015-03-25 15:28:47 UTC",text,structured_object,Requested/reference content: viewer name and execution time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-085,"According to UserAssist, how many times was cmd.exe run and when (UTC) was it last run?","4 times, last run 2015-03-23 20:10:19 UTC",text,structured_object,Requested/reference content: command execution count and last time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-086,"What entries are in informant's Run dialog history (RunMRU), most recent first?",1) \\10.11.11.128\secured_drive  2) cmd  (MRUList = 'ba'),list,list,"Requested/reference content: ordered RunMRU entries. Multiple values are requested; represent them as a collection, preserving order only when required.",field_level,automatic,compatible with qualification,Ordered list is encoded as first/second fields; order preserved by field-level rubric.,pending human ratification,compatible with qualification,
+DLC-087,"Which service was installed at 2015-03-23 20:00:56 UTC, and which install was it part of?","Bonjour Service (mDNSResponder.exe), part of the Apple iCloud install",text,structured_object,Requested/reference content: service name and associated installation. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-088,"According to UserAssist, when (UTC) was the Google Drive client (googledrivesync.exe) last run?",2015-03-25 15:21:30 UTC,timestamp,timestamp,Requested/reference content: single Google Drive execution instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-089,What Google search did the suspect make at 2015-03-24 21:06:50 UTC?,security checkpoint cd-r,text,string,Requested/reference content: search query text. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-090,What is the earliest retained Chrome history timestamp (UTC) for the search 'data leakage methods'?,2015-03-23 18:02:09 UTC,timestamp,timestamp,Requested/reference content: single earliest retained search instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-091,Which DEF CON presentation PDF did the suspect open in Chrome?,DEFCON-20-Perklin-AntiForensics.pdf,text,string,Requested/reference content: presentation filename. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,candidate correction implemented,Filename requested; string acceptable but filename/path boundary should be explicit.,software tested; pending human ratification,review recommended,Filename only; original timestamp preserved in audit.
+DLC-092,"Which files were downloaded with Chrome, and what are their sizes in bytes?","icloudsetup.exe (71,647,536 bytes) and googledrivesync.exe (880,208 bytes)",list,structured_object,Requested/reference content: file names paired with byte sizes. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-093,When (UTC) did the Chrome download of icloudsetup.exe start?,2015-03-23 19:55:47 UTC,timestamp,timestamp,Requested/reference content: single download start instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-094,What was the URL of the Apple support page visited to get iCloud for Windows?,https://support.apple.com/kb/DL1455,text,string,Requested/reference content: support page URL or title. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,candidate correction implemented,URL or page title is a textual response; identifier subtype could also be considered.,software tested; pending human ratification,review recommended,"URL explicitly requested; existing accepted URL variants retained. Prior evidence approval retained, wording change pending ratification."
+DLC-095,Which confidential Word document did the suspect open from removable drive E:?,E:\RM#1\Secret Project Data\proposal\[secret_project]_proposal.docx,path,file_path,Requested/reference content: Word document filesystem path. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-096,Which PowerPoint file did the suspect open from drive V:?,V:\Secret Project Data\final\[secret_project]_final_meeting.pptx,path,file_path,Requested/reference content: PowerPoint filesystem path. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-097,Which Excel file did the suspect open directly from the network path?,\\10.11.11.128\secured_drive\Secret Project Data\pricing decision\(secret_project)_pricing_decision.xlsx,path,file_path,Requested/reference content: Excel network path. A filesystem location or filename is requested; preserve path semantics.,path_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-098,"Which ZIP file appears in informant's recent documents, and when (UTC) was the .zip key last written?",winter_whether_advisory.zip; 2015-03-24 20:44:18 UTC,text,structured_object,Requested/reference content: ZIP filename and registry write time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-099,What is the size in bytes and creation time (UTC) of the resignation letter XPS file on the Desktop?,"178,139 bytes; created 2015-03-25 15:28:33 UTC",text,structured_object,Requested/reference content: file size and creation time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-100,Which folders appear in the RecentDocs 'Folder' list?,secret; pricing decision; final; BD-RE Drive (D:); BD-RE Drive (D:) IAMAN CD,list,list,"Requested/reference content: set of recent folder names. Multiple values are requested; represent them as a collection, preserving order only when required.",item_set,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-101,What is the e-mail address of the suspect's contact 'spy'?,spy.conspirator@nist.gov,text,identifier,Requested/reference content: contact email address. A specific identifying token is requested; preserve its identity rather than paraphrase.,identifier_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-102,"What was the subject of the e-mail in which the suspect sent Google Drive links, and how many links did it contain?","""It's me"" (sent 2015-03-23 4:39 PM local = 20:39 UTC); 2 Google Drive links",text,structured_object,Requested/reference content: message subject and link count. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-103,What warning did 'spy' send in the e-mail 'Watch out!'?,"'USB device may be easily detected. So, try another method.' (2015-03-24 3:33 PM local = 19:33 UTC)",text,string,Requested/reference content: warning meaning expressed in text. One textual response is requested; supporting context need not become a separate required field.,human_review,human,compatible with qualification,Single textual warning requires semantic rather than literal matching; human review appropriate.,pending human ratification,compatible with qualification,
+DLC-104,"What was the subject, time (UTC) and text of the last e-mail the suspect sent?","Subject 'Done', 2015-03-24 21:05:09 UTC, text 'It's done. See you tomorrow.'",text,structured_object,"Requested/reference content: message subject, time and body. Related attributes must retain their associations; a flat string or set would lose field meaning.",field_level,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-105,"In the 'Last request' thread, what delivery method did 'spy' suggest?",Deliver the storage devices that hold the data directly (in person),text,string,Requested/reference content: suggested delivery method expressed in text. One textual response is requested; supporting context need not become a separate required field.,human_review,human,compatible with qualification,Single textual delivery method requires semantic rather than literal matching; human review appropriate.,pending human ratification,compatible with qualification,
+DLC-106,What volume label and volume serial number were recorded for USB device RM#1 (serial 4C530012450531101593)?,"Label 'Authorized USB', volume serial 5C75-4D3E",text,structured_object,Requested/reference content: volume label and serial number. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-107,What USB vendor ID and product ID did the SanDisk Cruzer Fit devices report?,"VID_0781, PID_5571",text,structured_object,Requested/reference content: USB vendor and product IDs. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-108,"Which volume serial numbers were recorded for volume label 'IAMAN $_@', and when (UTC) were their keys last written?",9E6A-5B82 (2015-03-24 13:58:34 UTC) and B4D8-5399 (2015-03-24 21:02:34 UTC),list,structured_object,Requested/reference content: volume serials paired with registry write times. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-109,What drive letter and top folder name did RM#1 use on the PC?,"E:, top folder 'RM#1' (E:\RM#1\Secret Project Data\...)",text,structured_object,Requested/reference content: drive letter and top folder name. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-110,What drive letter and volume label did the burned optical disc show?,"D: (BD-RE Drive), label 'IAMAN CD'",text,structured_object,Requested/reference content: drive letter and optical volume label. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-111,What drive letter was the company share \\10.11.11.128\secured_drive mapped to?,V:,text,identifier,Requested/reference content: mapped drive letter. A specific identifying token is requested; preserve its identity rather than paraphrase.,identifier_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-112,When (UTC) was the 'Map Network Drive MRU' key last written?,2015-03-23 20:26:04 UTC,timestamp,timestamp,Requested/reference content: single registry write instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-113,When (UTC) was the local Google Drive folder C:\Users\informant\Google Drive created?,2015-03-23T20:05:32Z,timestamp,timestamp,Requested/reference content: single folder creation instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-114,When (UTC) did the Chrome download of googledrivesync.exe start?,2015-03-23 19:56:30 UTC,timestamp,timestamp,Requested/reference content: single download start instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-115,What Eraser version appears in the installed-product DisplayName in the SOFTWARE registry Uninstall entry?,6.2.0.2962,text,string,Requested/reference content: software version text. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,human,candidate correction implemented,Version string appropriate; distinguish installer evidence from installed version.,software tested; pending human ratification,review recommended,Parsed SOFTWARE export lines 387190 and 387209: DisplayVersion 6.2.2962 differs from DisplayName Eraser 6.2.0.2962; scope to DisplayName. No new independent approval.
+DLC-116,What version of CCleaner was installed (from the installer name)?,5.04 (ccsetup504.exe),text,string,Requested/reference content: software version text from installer name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-117,"What was in informant's Recycle Bin at acquisition, and when (UTC) was the folder last modified?",Empty (only desktop.ini); folder last modified 2015-03-25 15:14 UTC,text,structured_object,Requested/reference content: Recycle Bin contents and modification time. Related attributes must retain their associations; a flat string or set would lose field meaning.,field_level,human,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-118,When (UTC) was the Prefetch file for the Eraser installer created?,2015-03-25 14:50:24 UTC ('ERASER 6.2.0.2962.EXE-BE552234.pf'),timestamp,timestamp,Requested/reference content: single Prefetch creation instant. One temporal value is requested; normalize explicit timezone and precision.,timestamp_tolerance,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-119,Which optical disc label was accessed between the 'Watch out!' e-mail (19:33 UTC) and the 'Done' e-mail (21:05 UTC) on 2015-03-24?,IAMAN CD (MountPoints2/RecentDocs entries at 2015-03-24 21:01-21:02 UTC),text,string,Requested/reference content: optical disc label. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,provisionally compatible,No specific type/scoring conflict identified in this desk review.,pending human ratification,provisionally compatible,
+DLC-120,"According to UserAssist, which program did informant run last before the final shutdown?",XPS Viewer (xpsrchvw.exe) at 2015-03-25T15:28:47Z,text,string,Requested/reference content: last program name. One textual response is requested; supporting context need not become a separate required field.,normalized_exact,automatic,compatible with qualification,Question requests program only; rubric accepts program aliases and does not require contextual timestamp.,pending human ratification,compatible with qualification,

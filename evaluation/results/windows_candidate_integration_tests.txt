@@ -1,0 +1,75 @@
+test_category_and_type (__main__.Tests.test_category_and_type) ... ok
+test_human_components (__main__.Tests.test_human_components) ... ok
+test_human_hashes (__main__.Tests.test_human_hashes) ... FAIL
+test_human_template_integration (__main__.Tests.test_human_template_integration) ... ERROR
+test_question_delta (__main__.Tests.test_question_delta) ... ok
+test_rule_delta (__main__.Tests.test_rule_delta) ... ok
+test_score_parity (__main__.Tests.test_score_parity) ... ok
+test_template_components (__main__.Tests.test_template_components) ... FAIL
+test_template_hashes (__main__.Tests.test_template_hashes) ... FAIL
+test_timestamp_lists (__main__.Tests.test_timestamp_lists) ... ok
+
+======================================================================
+ERROR: test_human_template_integration (__main__.Tests.test_human_template_integration)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/regcheck.py", line 22, in test_human_template_integration
+    rev=copy.deepcopy(t[i]); rev.update(reviewer_id='synthetic',rationale='software test',prediction_sha256=digest(p[i]['answer'])); rev['component_decisions']=dict.fromkeys(rev['component_decisions'],'matched'); self.assertEqual(next(x for x in evaluate(b,r,p,{i:rev})['questions'] if x['question_id']==i)['reference']['score'],1)
+                                                                                                                                                                                                                                                      ~~~~~~~~^^^^^^^^^^^^^^^
+  File "/tmp/regcandidate/forensic_benchmark/dual_score.py", line 26, in evaluate
+    if rev.get('prediction_sha256')!=digest(ans) or rev.get('rubric_sha256')!=digest(r): raise ValueError('Stale review: '+i)
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Stale review: DLC-001
+
+======================================================================
+FAIL: test_human_hashes (__main__.Tests.test_human_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/regcheck.py", line 14, in test_human_hashes
+    def test_human_hashes(self): self.assertEqual([x['question_id'] for x in h if x['rubric_sha256']!=digest(r[x['question_id']])],[])
+                                 ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['DLC-001', 'DLC-014', 'DLC-075', 'DLC-115'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'DLC-001'
+
+- ['DLC-001', 'DLC-014', 'DLC-075', 'DLC-115']
++ []
+
+======================================================================
+FAIL: test_template_components (__main__.Tests.test_template_components)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/regcheck.py", line 16, in test_template_components
+    def test_template_components(self): self.assertEqual([i for i in t if set(t[i]['component_decisions'])!=set(r[i]['semantic_components'])],[])
+                                        ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['DLC-001'] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+'DLC-001'
+
+- ['DLC-001']
++ []
+
+======================================================================
+FAIL: test_template_hashes (__main__.Tests.test_template_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/regcheck.py", line 15, in test_template_hashes
+    def test_template_hashes(self): self.assertEqual([i for i in t if t[i]['rubric_sha256']!=digest(r[i])],[])
+                                    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['DLC-001', 'DLC-014', 'DLC-075', 'DLC-115'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'DLC-001'
+
+- ['DLC-001', 'DLC-014', 'DLC-075', 'DLC-115']
++ []
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.012s
+
+FAILED (failures=3, errors=1)

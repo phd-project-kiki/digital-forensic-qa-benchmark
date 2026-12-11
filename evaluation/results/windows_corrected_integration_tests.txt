@@ -1,0 +1,15 @@
+test_category_and_type (__main__.Tests.test_category_and_type) ... ok
+test_human_components (__main__.Tests.test_human_components) ... ok
+test_human_hashes (__main__.Tests.test_human_hashes) ... ok
+test_human_template_integration (__main__.Tests.test_human_template_integration) ... ok
+test_question_delta (__main__.Tests.test_question_delta) ... ok
+test_rule_delta (__main__.Tests.test_rule_delta) ... ok
+test_score_parity (__main__.Tests.test_score_parity) ... ok
+test_template_components (__main__.Tests.test_template_components) ... ok
+test_template_hashes (__main__.Tests.test_template_hashes) ... ok
+test_timestamp_lists (__main__.Tests.test_timestamp_lists) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.044s
+
+OK

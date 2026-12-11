@@ -1,0 +1,10 @@
+test_counts (__main__.Tests.test_counts) ... ok
+test_human_rules (__main__.Tests.test_human_rules) ... ok
+test_public_fields (__main__.Tests.test_public_fields) ... ok
+test_roundtrip (__main__.Tests.test_roundtrip) ... ok
+test_score_parity (__main__.Tests.test_score_parity) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.076s
+
+OK

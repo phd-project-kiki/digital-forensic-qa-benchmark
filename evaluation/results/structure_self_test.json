@@ -1,0 +1,1986 @@
+{
+  "tracks": {
+    "reference": {
+      "overall": {
+        "total": 120,
+        "eligible": 116,
+        "evaluated": 71,
+        "pending": 45,
+        "mean_score": 1.0,
+        "complete_mean": null,
+        "status_counts": {
+          "human_review_pending": 45,
+          "scored": 71,
+          "qualitative": 4
+        }
+      },
+      "by_category": {
+        "Activity and Timeline Reconstruction": {
+          "total": 32,
+          "eligible": 30,
+          "evaluated": 19,
+          "pending": 11,
+          "mean_score": 1.0,
+          "complete_mean": null,
+          "status_counts": {
+            "scored": 19,
+            "human_review_pending": 11,
+            "qualitative": 2
+          }
+        },
+        "Anti-Forensics and Evidence Recovery": {
+          "total": 19,
+          "eligible": 19,
+          "evaluated": 7,
+          "pending": 12,
+          "mean_score": 1.0,
+          "complete_mean": null,
+          "status_counts": {
+            "human_review_pending": 12,
+            "scored": 7
+          }
+        },
+        "Communication and Relationships": {
+          "total": 7,
+          "eligible": 7,
+          "evaluated": 2,
+          "pending": 5,
+          "mean_score": 1.0,
+          "complete_mean": null,
+          "status_counts": {
+            "scored": 2,
+            "human_review_pending": 5
+          }
+        },
+        "Data Access, Transfer and Exfiltration": {
+          "total": 22,
+          "eligible": 20,
+          "evaluated": 9,
+          "pending": 11,
+          "mean_score": 1.0,
+          "complete_mean": null,
+          "status_counts": {
+            "human_review_pending": 11,
+            "scored": 9,
+            "qualitative": 2
+          }
+        },
+        "Evidence Integrity and System Context": {
+          "total": 25,
+          "eligible": 25,
+          "evaluated": 21,
+          "pending": 4,
+          "mean_score": 1.0,
+          "complete_mean": null,
+          "status_counts": {
+            "human_review_pending": 4,
+            "scored": 21
+          }
+        },
+        "Identity and Attribution": {
+          "total": 15,
+          "eligible": 15,
+          "evaluated": 13,
+          "pending": 2,
+          "mean_score": 1.0,
+          "complete_mean": null,
+          "status_counts": {
+            "human_review_pending": 2,
+            "scored": 13
+          }
+        }
+      }
+    },
+    "evidence": {
+      "overall": {
+        "total": 120,
+        "eligible": 17,
+        "evaluated": 17,
+        "pending": 0,
+        "mean_score": 1.0,
+        "complete_mean": 1.0,
+        "status_counts": {
+          "not_validated": 99,
+          "scored": 17,
+          "qualitative": 4
+        }
+      },
+      "by_category": {
+        "Activity and Timeline Reconstruction": {
+          "total": 32,
+          "eligible": 8,
+          "evaluated": 8,
+          "pending": 0,
+          "mean_score": 1.0,
+          "complete_mean": 1.0,
+          "status_counts": {
+            "not_validated": 22,
+            "qualitative": 2,
+            "scored": 8
+          }
+        },
+        "Anti-Forensics and Evidence Recovery": {
+          "total": 19,
+          "eligible": 1,
+          "evaluated": 1,
+          "pending": 0,
+          "mean_score": 1.0,
+          "complete_mean": 1.0,
+          "status_counts": {
+            "not_validated": 18,
+            "scored": 1
+          }
+        },
+        "Communication and Relationships": {
+          "total": 7,
+          "eligible": 0,
+          "evaluated": 0,
+          "pending": 0,
+          "mean_score": null,
+          "complete_mean": null,
+          "status_counts": {
+            "not_validated": 7
+          }
+        },
+        "Data Access, Transfer and Exfiltration": {
+          "total": 22,
+          "eligible": 2,
+          "evaluated": 2,
+          "pending": 0,
+          "mean_score": 1.0,
+          "complete_mean": 1.0,
+          "status_counts": {
+            "not_validated": 18,
+            "qualitative": 2,
+            "scored": 2
+          }
+        },
+        "Evidence Integrity and System Context": {
+          "total": 25,
+          "eligible": 6,
+          "evaluated": 6,
+          "pending": 0,
+          "mean_score": 1.0,
+          "complete_mean": 1.0,
+          "status_counts": {
+            "not_validated": 19,
+            "scored": 6
+          }
+        },
+        "Identity and Attribution": {
+          "total": 15,
+          "eligible": 0,
+          "evaluated": 0,
+          "pending": 0,
+          "mean_score": null,
+          "complete_mean": null,
+          "status_counts": {
+            "not_validated": 15
+          }
+        }
+      }
+    }
+  },
+  "questions": [
+    {
+      "question_id": "DLC-001",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-002",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "C",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-003",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-004",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-005",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-006",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-007",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-008",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-009",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-010",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-011",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-012",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-013",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-014",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-015",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-016",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-017",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-018",
+      "category": "Communication and Relationships",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-019",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-020",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-021",
+      "category": "Communication and Relationships",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-022",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-023",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-024",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-025",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-026",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-027",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-028",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-029",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-030",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-031",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-032",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-033",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-034",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-035",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-036",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-037",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-038",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-039",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      },
+      "evidence": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-040",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-041",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-042",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-043",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-044",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-045",
+      "category": "Communication and Relationships",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-046",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-047",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-048",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-049",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-050",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-051",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-052",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-053",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-054",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-055",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-056",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-057",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "C",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-058",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "C",
+      "reference": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      },
+      "evidence": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-059",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "C",
+      "reference": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      },
+      "evidence": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-060",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "C",
+      "reference": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      },
+      "evidence": {
+        "mode": "qualitative",
+        "status": "qualitative",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-061",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-062",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-063",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-064",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-065",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-066",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-067",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-068",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-069",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-070",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-071",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-072",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-073",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-074",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-075",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-076",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-077",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-078",
+      "category": "Identity and Attribution",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-079",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-080",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-081",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-082",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-083",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-084",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-085",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-086",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-087",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-088",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-089",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-090",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "C",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-091",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-092",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-093",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-094",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-095",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-096",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-097",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-098",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-099",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-100",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-101",
+      "category": "Communication and Relationships",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-102",
+      "category": "Data Access, Transfer and Exfiltration",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-103",
+      "category": "Communication and Relationships",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-104",
+      "category": "Communication and Relationships",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-105",
+      "category": "Communication and Relationships",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-106",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-107",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-108",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-109",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-110",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-111",
+      "category": "Evidence Integrity and System Context",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-112",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-113",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-114",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-115",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-116",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-117",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "B",
+      "reference": {
+        "mode": "human",
+        "status": "human_review_pending",
+        "score": null
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-118",
+      "category": "Anti-Forensics and Evidence Recovery",
+      "confidence": "A",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      }
+    },
+    {
+      "question_id": "DLC-119",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    },
+    {
+      "question_id": "DLC-120",
+      "category": "Activity and Timeline Reconstruction",
+      "confidence": "B",
+      "reference": {
+        "mode": "automatic",
+        "status": "scored",
+        "score": 1.0
+      },
+      "evidence": {
+        "mode": "not_validated",
+        "status": "not_validated",
+        "score": null
+      }
+    }
+  ]
+}

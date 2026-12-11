@@ -1,0 +1,604 @@
+{
+  "DLC-001": {
+    "answer": "Class | Hash Algo. | Hash value\nPC | MD5 | A49D1254C873808C58E6F1BCD60B5BDE\nSHA-1 | AFE5C9AB487BD47A8A9856B1371C2384D44FD785\nRM#2 | MD5 | B4644902ACAB4583A1D0F9F1A08FAA77\nSHA-1 | 048961A85CA3ECED8CC73F1517442D31D4DCA0A3\nRM#3 | MD5 | 858C7250183A44DD83EB706F3F178990\n(Type1) | SHA-1 | 471D3EEDCA9ADD872FC0708297284E1960FF44F8\nRM#3 | MD5 | 858C7250183A44DD83EB706F3F178990\n(Type2) | SHA-1 | 471D3EEDCA9ADD872FC0708297284E1960FF44F8\nRM#3 | MD5 | DF914108FB3D86744EB688EBA482FBDF\n(Type3) | SHA-1 | 7F3C2EB1F1E2DB97BE6E963625402A0E362A532C"
+  },
+  "DLC-003": {
+    "answer": {
+      "os": "Windows 7 Ultimate",
+      "version": "6.1",
+      "build": "7601",
+      "owner": "informant",
+      "system_root": "C:\\Windows",
+      "install_time": "2015-03-22T14:34:26Z"
+    },
+    "evidence_ids": [
+      "EV-DLC-003"
+    ]
+  },
+  "DLC-004": {
+    "answer": {
+      "timezone": "Eastern Time (US & Canada)",
+      "standard_offset": "-05:00",
+      "daylight_bias": "+1"
+    },
+    "evidence_ids": []
+  },
+  "DLC-005": {
+    "answer": "INFORMANT-PC",
+    "evidence_ids": [
+      "EV-DLC-005"
+    ]
+  },
+  "DLC-006": {
+    "answer": "Account | Last | Login\nNT | Login\nAccount | SID | Status | Created | Login | Failure\nHash | Count\nTime | Time | Time\ninformant | 1000 | (a) | Enabled | 10 | 2015-03-22 | 2015-03-25 | 2015-03-25\n09:33:54 | 09:45:59 | 09:45:43\nadmin11 | 1001 | (b) | Enabled | 2 | 2015-03-22 | 2015-03-22 | 2015-03-22\n10:51:54 | 10:57:02 | 10:53:02\nITechTeam | 1002 | (c) | Enabled | 0 | 2015-03-22 | - | -\n10:52:30\nTemporary | 1003 | (d) | Enabled | 1 | 2015-03-22 | 2015-03-22 | 2015-03-22\n10:53:01 | 10:55:57 | 10:56:37\n(Timezone is applied)"
+  },
+  "DLC-007": {
+    "answer": "informant",
+    "evidence_ids": []
+  },
+  "DLC-008": {
+    "answer": "2015-03-25T11:31:05-04:00",
+    "evidence_ids": []
+  },
+  "DLC-009": {
+    "answer": {
+      "device": "Intel(R) PRO/1000 MT Network Connection",
+      "ip": "10.11.11.129",
+      "mask": "255.255.255.0",
+      "dns": "10.11.11.2",
+      "domain": "localdomain",
+      "gateway": "10.11.11.2",
+      "dhcp": "Yes",
+      "dhcp_server": "10.11.11.254"
+    },
+    "evidence_ids": []
+  },
+  "DLC-010": {
+    "answer": "Installation | Name | Version | Manufacturer | Installation Path\nTime\n2015-03-22 | Microsoft Office | 15.0.4420.1017 | Microsoft | C:\\Program\nFiles\\Microsoft Office\n10:04:14 | Professional Plus | Corporation\n2013\nC:\\Program Files\n2015-03-22 | Google Chrome | 41.0.2272.101 | Google Inc.\n(x86)\\Google\\Chrome\\Ap\n10:11:51 | plication\n2015-03-22 | Google Update | 1.3.26.9 | Google Inc.\n10:16:03 | Helper\n2015-03-23 | Apple Application | 3.0.6 | Apple Inc. | C:\\Program Files\n(x86)\\Common\n15:00:45 | Support | Files\\Apple\\Apple\nApplication Support\\\n2015-03-23 | Bonjour | 3.0.0.10 | Apple Inc. | C:\\Program Files\n(x86)\\Bonjour\\\n15:00:58\n2015-03-23 | Apple Software | 2.1.3.127 | Apple Inc. | C:\\Program Files\n(x86)\\Apple Software\n15:01:01 | Update | Update\\\n2015-03-23 | Google Drive | 1.20.8672.3137 | Google Inc.\n15:02:46\n2015-03-25 | Microsoft .NET | 4.0.30319 | Microsoft | C:\\Windows\\Microsoft.N\nET\\Framework64\\v4.0.30\n09:51:39 | Framework 4 | Corporation | 319\n2015-03-25 | Eraser | 6.2.2962 | The Eraser\n09:57:31 | Project\n(Timezone is applied)"
+  },
+  "DLC-011": {
+    "answer": "Timestamp | Execution Path | Count | Source\n2015-03-22 | C:\\Users\\informant\\Desktop\\temp\\IE11-Windows6.1-x64-en- | N/A | Shimcache\n11:11:04 | us.exe\n2015-03-22 | C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1- | N/A | Shimcache\n(Some | 11:11:04 | x64-en-us.exe\n2015-03-22 | C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1- | 1 | UserAssist\nWindows\n11:12:32 | x64-en-us.exe\nexecutables | 2015-03-23 | C:\\Users\\informant\\Downloads\\googledrivesync.exe | N/A | Shimcache\nand | 15:56:33\nduplicated | 2015-03-23 | C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\GUMA150.tmp\\ | N/A | Shimcache\nitems are | 15:56:33 | GoogleUpdateSetup.exe\nexcluded) | 2015-03-23 | C:\\Users\\informant\\Downloads\\icloudsetup.exe | N/A | Shimcache\n15:56:33\n2015-03-23 | C:\\Windows\\Installer\\{789A5B64-9DD9-4BA5-915A- | N/A | Shimcache\n(Timezone | 16:00:59 | F0FC0A1B7BFE}\\AppleSoftwareUpdateIco.exe\nis applied) | 2015-03-23 | C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\GUMA150.tmp\\ | N/A | Shimcache\n16:02:07 | GoogleUpdate.exe\n2015-03-23 | C:\\Program Files (x86)\\GUMA94B.tmp\\GoogleUpdate.exe | N/A | Shimcache\n16:02:09\n2015-03-23 | C:\\PROGRAM FILES\\Microsoft | 1 | UserAssist\n16:26:50 | Office\\Office15\\EXCEL.EXE\n2015-03-23 | C:\\PROGRAM FILES\\Microsoft | 2 | UserAssist\n16:27:33 | Office\\Office15\\POWERPNT.EXE\n2015-03-24 | C:\\PROGRAM FILES\\MICROSOFT | 1 | Prefetch\n14:29:07 | GAMES\\SOLITAIRE\\SOLITAIRE.EXE\n2015-03-24 | C:\\Windows\\System32\\StikyNot.exe | 2 | Prefetch\n14:31:55\n2015-03-24 | Microsoft.Windows.StickyNotes | 13 | UserAssist\n14:31:55\n2015-03-24 | C:\\PROGRAM FILES | 71 | Prefetch\n17:05:38 | (X86)\\GOOGLE\\CHROME\\APPLICATION\\CHROME.EXE\n2015-03-25 | C:\\PROGRAM FILES\\MICROSOFT | 1 | Prefetch\n10:41:03 | OFFICE\\OFFICE15\\OUTLOOK.EXE\n2015-03-25 | C:\\PROGRAM FILES\\MICROSOFT | 5 | UserAssist\n10:41:03 | OFFICE\\OFFICE15\\OUTLOOK.EXE\n2015-03-25 | C:\\PROGRAM FILES (X86)\\WINDOWS MEDIA | 1 | Prefetch\n10:42:47 | PLAYER\\wmplayer.exe\n2015-03-25 | Microsoft.Windows.MediaPlayer32 | 1 | UserAssist\n10:42:47\n2015-03-25 | C:\\Users\\informant\\Desktop\\Download\\Eraser 6.2.0.2962.exe | N/A | Shimcache\n10:47:40\n2015-03-25 | C:\\Users\\informant\\Desktop\\Download\\ccsetup504.exe | N/A | Shimcache\n10:48:28\n2015-03-25 | C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\ERASE | 1 | Prefetch\n10:50:14 | R 6.2.0.2962.EXE\n2015-03-25 | C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\ERASE | 1 | UserAssist\n10:50:14 | R 6.2.0.2962.EXE\n2015-03-25 | C:\\Users\\INFORM~1\\AppData\\Local\\Temp\\eraserInstallBoot | N/A | Shimcache\n10:50:15 | strapper\\dotNetFx40_Full_setup.exe\n2015-03-25 | C:\\USERS\\INFORMANT\\APPDATA\\LOCAL\\TEMP\\ERAS | 1 | Prefetch\n10:50:15 | ERINSTALLBOOTSTRAPPER\\DOTNETFX40_FULL_SET\nUP.EXE\n2015-03-25 | C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\CCSET | 1 | Prefetch\n10:57:56 | UP504.EXE\n2015-03-25 | C:\\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\CCSET | 1 | UserAssist\n10:57:56 | UP504.EXE\n2015-03-25 | C:\\PROGRAM FILES\\Eraser\\Eraser.exe | 1 | UserAssist\n11:12:28\n2015-03-25 | C:\\PROGRAM FILES\\Eraser\\Eraser.exe | 2 | Prefetch\n11:13:30\n2015-03-25 | C:\\PROGRAM FILES\\CCLEANER\\CCLEANER64.EXE | 1 | UserAssist\n11:15:50\n2015-03-25 | C:\\PROGRAM FILES\\CCLEANER\\CCLEANER64.EXE | 2 | Prefetch\n11:15:50\n2015-03-25 | C:\\PROGRAM FILES | 38 | Prefetch\n11:16:00 | (X86)\\GOOGLE\\UPDATE\\GOOGLEUPDATE.EXE\n2015-03-25 | C:\\PROGRAM FILES\\CCLEANER\\UNINST.EXE | 1 | Prefetch\n11:18:29\n2015-03-25 | C:\\PROGRAM FILES | 1 | UserAssist\n11:21:30 | (X86)\\GOOGLE\\DRIVE\\GOOGLEDRIVESYNC.EXE\n2015-03-25 | C:\\PROGRAM FILES | 2 | Prefetch\n11:21:31 | (X86)\\GOOGLE\\DRIVE\\GOOGLEDRIVESYNC.EXE\n2015-03-25 | C:\\PROGRAM FILES\\INTERNET EXPLORER\\iexplore.exe | 2 | Prefetch\n11:22:06\n2015-03-25 | C:\\PROGRAM FILES (X86)\\INTERNET | 14 | Prefetch\n11:22:07 | EXPLORER\\iexplore.exe\n2015-03-25 | C:\\PROGRAM FILES\\MICROSOFT | 3 | Prefetch\n11:24:48 | OFFICE\\OFFICE15\\WINWORD.EXE\n2015-03-25 | C:\\PROGRAM FILES\\MICROSOFT | 4 | UserAssist\n11:24:48 | OFFICE\\OFFICE15\\WINWORD.EXE\n2015-03-25 | C:\\Windows\\System32\\xpsrchvw.exe | 1 | Prefetch\n11:28:47\n2015-03-25 | C:\\Windows\\System32\\xpsrchvw.exe | 1 | UserAssist\n11:28:47\nN/A | C:\\Users\\informant\\Downloads\\icloudsetup.exe | N/A | UserAssist\nN/A | C:\\PROGRAM FILES (X86)\\Common Files\\Apple\\Internet | N/A | UserAssist\nServices\\iCloud.exe\nN/A | C:\\Users\\informant\\AppData\\Local\\Temp\\eraserInstallBootstr N/A | UserAssist\napper\\dotNetFx40_Full_setup.exe\nMuiCache | C:\\Program Files\\Internet Explorer\\iexplorer.exe\nMuiCache | C:\\Users\\informant\\Desktop\\Download\\IE11-Windows6.1-x64-en-us.exe\nMuiCache | C:\\Windows\\System32\\xpsrchvw.exe (XPS Viewer)\nConsiderati | * ‘Execution Count’ may not be accurate.\nons | * Timestamps of UserAssist and Prefetch: ‘Execution Time’\n* Timestamps of Shimcache: ‘Last Modified Time’ from filesystem metadata\n[File] Windows Prefetch folder\n> \\Windows\\Prefetch\\*.pf\n> Executable file paths and their execution timestamps (+ execution counts)\n[File] IconCache\n> \\Users\\informant\\AppData\\Local\\IconCache.db\n> Executable file paths and their icon images\n[Reg] UserAssist\n> HKU\\informant\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\UserAssist\\*\\Count\\\n> Executable file paths and their execution timestamps (+ execution counts)\n[Reg] Application Compatibility (Shimcache)\n> HKLM\\SYSTEM\\ControlSet###\\Control\\Session Manager\\AppCompatCache\\\n> Executable file paths and their modified timestamps\n[Reg] Application Compatibility Cache\n> HKU\\informant\\Software\\Microsoft\\Windows NT\\CurrentVersion\\AppCompatFlags\\Compatibility Assistant\\\n> Executable file paths and their modified timestamps\n[Reg] MuiCache\n> HKU\\informant\\Software\\Classes\\Local Settings\\Software\\Microsoft\\Windows\\Shell\\MuiCache\\\n> Executable file paths"
+  },
+  "DLC-012": {
+    "answer": "2015-03-22 10:51:14 | 4608 | Starting up\n2015-03-22 11:00:08 | 4624 | Logon\n2015-03-22 11:22:54 | 4624 | Logon\n2015-03-22 12:00:08 | 4647 | Logoff\n(Some | 2015-03-22 12:00:09 | 1100 | Shutdown\nduplicated and | 2015-03-23 13:24:23 | 4624 | Logon\nmeaningless | 2015-03-23 13:24:23 | 4608 | Starting up\nitems are | 2015-03-23 14:36:07 | 4624 | Logon\nexcluded) | 2015-03-23 16:00:22 | 4624 | Logon\n2015-03-23 16:01:02 | 4624 | Logon\n2015-03-23 17:02:53 | 4647 | Logoff\n2015-03-23 17:02:59 | 1100 | Shutdown\n2015-03-24 09:21:29 | 4624 | Logon\n2015-03-24 09:21:29 | 4608 | Starting up\n2015-03-24 09:23:40 | 4624 | Logon\n2015-03-24 11:14:30 | 4624 | Logon\n2015-03-24 11:22:39 | 4624 | Logon\n2015-03-24 11:46:14 | 4624 | Logon\n2015-03-24 14:28:38 | 4624 | Logon\n2015-03-24 16:58:52 | 4624 | Logon\n2015-03-24 17:07:25 | 4647 | Logoff\n2015-03-24 17:07:26 | 1100 | Shutdown\n2015-03-25 09:05:41 | 4624 | Logon\n2015-03-25 09:05:41 | 4608 | Starting up\n2015-03-25 09:07:49 | 4624 | Logon\n2015-03-25 09:23:59 | 4624 | Logon\n2015-03-25 10:31:53 | 4624 | Logon\n2015-03-25 10:45:59 | 4637 | Logoff\n2015-03-25 10:50:28 | 4624 | Logon\n2015-03-25 10:50:30 | 4624 | Logon\n2015-03-25 10:50:50 | 4624 | Logon\n2015-03-25 10:56:55 | 4624 | Logon\n2015-03-25 10:57:18 | 4624 | Logon\n2015-03-25 11:18:54 | 4624 | Logon\n2015-03-25 11:30:57 | 4647 | Logoff\n2015-03-25 11:31:00 | 1100 | Shutdown\n(Timezone is applied)"
+  },
+  "DLC-013": {
+    "answer": [
+      "Microsoft Internet Explorer v11.0.9600.17691",
+      "Google Chrome v41.0.2272.101"
+    ],
+    "evidence_ids": []
+  },
+  "DLC-014": {
+    "answer": "MS IE | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\History\\\n(9 or lower) | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Temporary Internet Files\\\nC:\\Users\\informant\\AppData\\Roaming\\Microsoft\\Windows\\Cookies\\\nMS IE 11 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\WebCache\\WebCacheV01.dat\nChrome | C:\\Users\\informant\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\History\nC:\\Users\\informant\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Application Cache\\\nC:\\Users\\informant\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Media Cache\\\nC:\\Users\\informant\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\GPUCache\\\nC:\\Users\\informant\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Cookies\\\nC:\\Users\\informant\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Extension Cookies\nC:\\Users\\informant\\AppData\\Local\\Google\\Chrome\\User Data\\Default\\Extensions\\\n……"
+  },
+  "DLC-015": {
+    "answer": "Timestamp | URL | Browser\n2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/ie-8-welcome | IE 8\n11:09:01\n2015-03-22 | https://www.google.com/ | IE 8\n11:09:47\n(Some | 2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/download-ie | IE 8\nduplicated and | 11:10:50\nmeaningless | 2015-03-22 | http://download.microsoft.com/download/7/1/7/7179A150-F2D2-4502- | IE 8\n11:11:04 | 9D70-4B59EA148EAA/IE11-Windows6.1-x64-en-us.exe\nitems are | 2015-03-22 | https://dl.google.com/update2/1.3.26.9/GoogleInstaller_en.application?appg | IE 8\nexcluded) | 11:11:06 | uid%3D%7B8A69D345-D564-463C-AFF1-\n2015-03-22 | https://www.google.com/intl/en/chrome/browser/welcome.html | Chrome\n11:11:58\n2015-03-22 | https://www.google.com/#q=outlook+2013+settings | Chrome\n11:27:59\n2015-03-23 | http://www.bing.com/ | Chrome\n13:26:58\n2015-03-23 | https://www.google.com/webhp?hl=en | Chrome\n13:26:58\n2015-03-23 | http://go.microsoft.com/fwlink/?LinkId=69157 | IE 11\n13:27:36\n2015-03-23 | http://www.microsoft.com/en-us/ie-firstrun/win-7/ie-11/vie | IE 11\n13:27:49\n2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=data+leakage+methods | Chrome\n14:02:09\n2015-03-23 | http://www.sans.org/reading-room/whitepapers/awareness/data-leakage- | Chrome\n14:02:18 | threats-mitigation_1931\n2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=leaking+confidential+info | Chrome\n14:02:44 | rmation\n2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=information+leakage+case | Chrome\n14:03:40 | s\n2015-03-23 | http://www.emirates247.com/business/technology/top-5-sources-leaking- | Chrome\n14:04:54 | personal-data-2015-03-\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:05:48 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=intellect\nual+property+theft\n2015-03-23 | http://www.fbi.gov/about-us/investigate/white_collar/ipr/ipr | Chrome\n14:05:55\n2015-03-23 | http://en.wikipedia.org/wiki/Intellectual_property | Chrome\n14:06:01\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:06:27 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to\n+leak+a+secret\n2015-03-23 | http://research.microsoft.com/en-us/um/people/yael/publications/2001- | Chrome\n14:06:53 | leak_secret.pdf\n2015-03-23 | http://www.bing.com/news/search?q=file+sharing+and+tethering&FORM= | IE 11\n14:07:58 | HDRSC6\n2015-03-23 | http://sysinfotools.com/blog/tethering-internet-files-sharing/ | IE 11\n14:08:18\n2015-03-23 | http://www.bing.com/search?q=DLP%20DRM&qs=n&form=QBRE&pq=dl | IE 11\n14:08:31 | p%20drm&sc=8-7&sp=-\n1&sk=&cvid=6e206ee8751e4ad89f882ed52daf3aea&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=0\n2015-03-23 | http://www.bing.com/search?q=e- | IE 11\n14:08:54 | mail%20investigation&qs=n&form=QBRE&pq=e-\nmail%20investigation&sc=8-7&sp=-\n1&sk=&cvid=fe1c3738d8c7471284731724166959af&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=1\n2015-03-23 | http://www.bing.com/search?q=Forensic+Email+Investigation&FORM=QS | IE 11\n14:10:03 | RE1&sid=BE5E388F8757406CAA32E58334719A20&format=jsonv2&json\ncbid=3\n2015-03-23 | http://www.bing.com/search?q=what%20is%20windows%20system%20arti | IE 11\n14:10:27 | facts&qs=n&form=QBRE&pq=what%20is%20windows%20system%20arti\nfacts&sc=0-27&sp=-\n1&sk=&cvid=1ef4ace146854d97acf263b53bf97b8c&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=4\n2015-03-23 | http://resources.infosecinstitute.com/windows-systems-and-artifacts-in- | IE 11\n14:11:12 | digital-forensics-part-i-registry/\n2015-03-23 | http://www.bing.com/search?q=investigation%20on%20windows%20machi | IE 11\n14:11:50 | ne&qs=n&form=QBRE&pq=investigation%20on%20windows%20machine\n&sc=8-4&sp=-\n1&sk=&cvid=eb73de7f523c48769d56201379f55e67&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=5\n2015-03-23 | https://technet.microsoft.com/en-us/library/cc162846.aspx | IE 11\n14:12:07\n2015-03-23 | http://www.bing.com/search?q=windows%20event%20logs&qs=n&form=Q | IE 11\n14:12:35 | BRE&pq=windows%20event%20logs&sc=0-32&sp=-\n1&sk=&cvid=36b33ac5151246398f7dc1ca79de069c&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=6\n2015-03-23 | https://support.microsoft.com/en-us/kb/308427 | IE 11\n14:12:45\n2015-03-23 | http://en.wikipedia.org/wiki/Event_Viewer | IE 11\n14:12:52\n2015-03-23 | http://www.bing.com/search?q=cd%20burning%20method&qs=n&form=Q | IE 11\n14:13:20 | BRE&pq=cd%20burning%20method&sc=8-2&sp=-\n1&sk=&cvid=b7dbe6fb67424c578172ba57330a0894&sid=BE5E388F8757\n406CAA32E58334719A20&format=jsonv2&jsoncbid=7\n2015-03-23 | http://www.bing.com/search?q=cd%20burning%20method%20in%20windo | IE 11\n14:13:37 | ws&qs=n&form=QBRE&pq=cd%20burning%20method%20in%20window\ns&sc=0-0&sp=-\n1&sk=&cvid=acec9b1dcb8146c58258ad65c770d76e&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=8\n2015-03-23 | https://msdn.microsoft.com/en- | IE 11\n14:13:57 | us/library/windows/desktop/dd562212(v=vs.85).aspx\n2015-03-23 | http://www.bing.com/search?q=external%20device%20and%20forensics&q | IE 11\n14:14:11 | s=n&form=QBRE&pq=external%20device%20and%20forensics&sc=8-\n9&sp=-\n1&sk=&cvid=c30c4b1f36114b1c9bc683838c69823a&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=9\n2015-03-23 | http://www.forensicswiki.org/wiki/USB_History_Viewing | IE 11\n14:14:24\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:14:50 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=cloud+s\ntorage\n2015-03-23 | http://en.wikipedia.org/wiki/Cloud_storage | Chrome\n14:15:09\n2015-03-23 | http://www.pcadvisor.co.uk/test-centre/internet/3506734/best-cloud-storage- | Chrome\n14:15:32 | dropbox-google-drive-onedrive-icloud/\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:15:44 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=digital+\nforensics\n2015-03-23 | http://en.wikipedia.org/wiki/Digital_forensics | Chrome\n14:15:49\n2015-03-23 | http://nij.gov/topics/forensics/evidence/digital/pages/welcome.aspx | Chrome\n14:16:06\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:16:55 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to\n+delete+data\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:17:14 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=anti-\nforensics\n2015-03-23 | http://forensicswiki.org/wiki/Anti-forensic_techniques | Chrome\n14:17:19\n2015-03-23 | https://defcon.org/images/defcon-20/dc-20-presentations/Perklin/DEFCON- | Chrome\n14:18:00 | 20-Perklin-AntiForensics.pdf\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:18:10 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=system\n+cleaner\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:18:30 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to\n+recover+data\n2015-03-23 | https://www.google.com/search?q=information+leakage+cases&hl=en&biw | Chrome\n14:19:03 | =950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=data+re\ncovery+tools\n2015-03-23 | http://en.wikipedia.org/wiki/List_of_data_recovery_software | Chrome\n14:19:17\n2015-03-23 | http://www.forensicswiki.org/wiki/Tools:Data_Recovery | Chrome\n14:19:21\n2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=apple+icloud | Chrome\n15:55:09\n2015-03-23 | https://www.apple.com/icloud/setup/pc.html | Chrome\n15:55:28\n2015-03-23 | https://www.google.com/webhp?hl=en#hl=en&q=google+drive | Chrome\n15:56:04\n2015-03-23 | https://www.google.com/drive/download/ | Chrome\n15:56:15\n2015-03-23 | http://www.bing.com/news?FORM=Z9LH3 | IE 11\n16:43:52\n2015-03-23 | http://www.bing.com/news?q=Soccer+News&FORM=NSBABR | IE 11\n16:45:30\n2015-03-23 | http://www.bing.com/news?q=top+stories&FORM=NWRFSH | IE 11\n16:53:46\n2015-03-23 | http://www.bing.com/news?q=world+news&FORM=NSBABR | IE 11\n16:55:10\n2015-03-23 | http://www.bing.com/news?q=entertainment+news&FORM=NSBABR | IE 11\n16:55:18\n2015-03-23 | http://www.bing.com/news?q=business+news&FORM=NSBABR | IE 11\n16:55:54\n2015-03-24 | https://news.google.com/news/section?pz=1&cf=all&ned=us&topic=w&siid | Chrome\n11:22:46 | p=0b2226a6a5dab3b27ee85fc5e8d21f28f01e\n2015-03-24 | https://news.google.com/news/section?pz=1&cf=all&ned=us&topic=tc&siid | Chrome\n11:23:16 | p=e6116f8175cb189b8dd7fd58ef6bc922ec04&ar=1427212899\n2015-03-24 | https://news.google.com/news?pz=1&cf=all&ned=us&siidp=0c33ef04190b | Chrome\n14:59:52 | 3734a22c5bae18801ff1041e\n2015-03-24 | https://news.google.com/news/section?pz=1&cf=all&ned=us&topic=w&siid | Chrome\n15:00:27 | p=538c61c825aba06be7485be747a619778015\n2015-03-24 | https://www.google.com/#q=security+checkpoint+cd-r | Chrome\n17:06:50\n2015-03-25 | http://www.bing.com/search?q=anti- | IE 11\n10:46:44 | forensic+tools&qs=n&form=QBLH&pq=anti-forensic+tools&sc=8-\n13&sp=-1&sk=&cvid=e799e715fa2244a5a7967675bdcca9d3\n2015-03-25 | http://www.bing.com/search?q=eraser&qs=n&form=QBRE&pq=eraser&sc | IE 11\n10:46:54 | =8-6&sp=-\n1&sk=&cvid=e3b983fe889944179093ff5199b2eac4&sid=C7E8F3776E804\n120B57C623F21EF33C4&format=jsonv2&jsoncbid=0\n2015-03-25 | http://eraser.heidi.ie/ | IE 11\n10:46:59\n2015-03-25 | http://iweb.dl.sourceforge.net/project/eraser/Eraser%206/6.2/Eraser%206.2. | IE 11\n10:47:34 | 0.2962.exe\n2015-03-25 | http://www.bing.com/search?q=ccleaner&qs=n&form=QBRE&pq=ccleaner | IE 11\n10:47:51 | &sc=8-8&sp=-\n1&sk=&cvid=d434736d4e514ad497f68734a6779104&sid=C7E8F3776E80\n4120B57C623F21EF33C4&format=jsonv2&jsoncbid=1\n2015-03-25 | http://www.piriform.com/ccleaner/download | IE 11\n10:48:12\n(Timezone is applied)"
+  },
+  "DLC-016": {
+    "answer": "Timestamp | Keyword (URL) | Browser\n2015-03-23 | data leakage method | Chrome\n14:02:09\n(https://www.google.com/webhp?hl=en#hl=en&q=data+leakage+methods)\n2015-03-23 | leaking confidential information | Chrome\n(Some | 14:02:44\nduplicated and | (https://www.google.com/webhp?hl=en#hl=en&q=leaking+confidential+inf\normation)\nmeaningless\n2015-03-23 | information leakage cases | Chrome\nitems are | 14:03:40\nexcluded) | (https://www.google.com/webhp?hl=en#hl=en&q=information+leakage+cases)\n2015-03-23 | intellectual property theft | Chrome\n14:05:48\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw\n=950&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVY\nH3FMO1sQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=intellect\nual+property+theft)\n2015-03-23 | how to leak a secret | Chrome\n14:06:27\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to+leak+a+secret)\n2015-03-23 | file sharing and tethering | IE 11\n14:07:58\n(http://www.bing.com/news/search?q=file+sharing+and+tethering&FORM\n=HDRSC6)\n2015-03-23 | DLP DRM | IE 11\n14:08:31\n(http://www.bing.com/search?q=DLP%20DRM&qs=n&form=QBRE&pq=d\nlp%20drm&sc=8-7&sp=-\n1&sk=&cvid=6e206ee8751e4ad89f882ed52daf3aea&sid=BE5E388F87574\n06CAA32E58334719A20&format=jsonv2&jsoncbid=0)\n2015-03-23 | e-mail investigation | IE 11\n14:08:54\n(http://www.bing.com/search?q=e-\nmail%20investigation&qs=n&form=QBRE&pq=e-\nmail%20investigation&sc=8-7&sp=-\n1&sk=&cvid=fe1c3738d8c7471284731724166959af&sid=BE5E388F875740\n6CAA32E58334719A20&format=jsonv2&jsoncbid=1)\n2015-03-23 | Forensic Email Investigation | IE 11\n14:10:03\n(http://www.bing.com/search?q=Forensic+Email+Investigation&FORM=QSRE1\n&sid=BE5E388F8757406CAA32E58334719A20&format=jsonv2&jsoncbid=3)\n2015-03-23 | what is windows system artifacts | IE 11\n14:10:27\n(http://www.bing.com/search?q=what%20is%20windows%20system%20a\nrtifacts&qs=n&form=QBRE&pq=what%20is%20windows%20system%2\n0artifacts&sc=0-27&sp=-\n1&sk=&cvid=1ef4ace146854d97acf263b53bf97b8c&sid=BE5E388F8757406\nCAA32E58334719A20&format=jsonv2&jsoncbid=4)\n2015-03-23 | investigation on windows machine | IE 11\n14:11:50\n(http://www.bing.com/search?q=investigation%20on%20windows%20mac\nhine&qs=n&form=QBRE&pq=investigation%20on%20windows%20mac\nhine&sc=8-4&sp=-\n1&sk=&cvid=eb73de7f523c48769d56201379f55e67&sid=BE5E388F875740\n6CAA32E58334719A20&format=jsonv2&jsoncbid=5)\n2015-03-23 | windows event logs | IE 11\n14:12:35\n(http://www.bing.com/search?q=windows%20event%20logs&qs=n&form=\nQBRE&pq=windows%20event%20logs&sc=0-32&sp=-\n1&sk=&cvid=36b33ac5151246398f7dc1ca79de069c&sid=BE5E388F875740\n6CAA32E58334719A20&format=jsonv2&jsoncbid=6)\n2015-03-23 | cd burning method | IE 11\n14:13:20\n(http://www.bing.com/search?q=cd%20burning%20method&qs=n&form=\nQBRE&pq=cd%20burning%20method&sc=8-2&sp=-\n1&sk=&cvid=b7dbe6fb67424c578172ba57330a0894&sid=BE5E388F875740\n6CAA32E58334719A20&format=jsonv2&jsoncbid=7)\n2015-03-23 | cd burning method in windows | IE 11\n14:13:37\n(http://www.bing.com/search?q=cd%20burning%20method%20in%20win\ndows&qs=n&form=QBRE&pq=cd%20burning%20method%20in%20win\ndows&sc=0-0&sp=-\n1&sk=&cvid=acec9b1dcb8146c58258ad65c770d76e&sid=BE5E388F875740\n6CAA32E58334719A20&format=jsonv2&jsoncbid=8)\n2015-03-23 | external device and forensics | IE 11\n14:14:11\n(http://www.bing.com/search?q=external%20device%20and%20forensics\n&qs=n&form=QBRE&pq=external%20device%20and%20forensics&sc=8\n-9&sp=-\n1&sk=&cvid=c30c4b1f36114b1c9bc683838c69823a&sid=BE5E388F875740\n6CAA32E58334719A20&format=jsonv2&jsoncbid=9)\n2015-03-23 | cloud storage | Chrome\n14:14:50\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=cloud+storage)\n2015-03-23 | digital forensics | Chrome\n14:15:44\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=digital+forensics)\n2015-03-23 | how to delete data | Chrome\n14:16:55\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to+delete+data)\n2015-03-23 | anti-forensics | Chrome\n14:17:14\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=anti-forensics)\n2015-03-23 | system cleaner | Chrome\n14:18:10\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=system+cleaner)\n2015-03-23 | how to recover data | Chrome\n14:18:30\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=how+to+recover+data)\n2015-03-23 | data recovery tools | Chrome\n14:19:03\n(https://www.google.com/search?q=information+leakage+cases&hl=en&biw=950\n&bih=499&site=webhp&tbm=vid&source=lnms&sa=X&ei=3VUQVYH3FMO1s\nQTf1YGwBw&ved=0CAoQ_AUoBA&dpr=1#hl=en&q=data+recovery+tools)\n2015-03-23 | apple icloud | Chrome\n15:55:09\n(https://www.google.com/webhp?hl=en#hl=en&q=apple+icloud)\n2015-03-23 | google drive | Chrome\n15:56:04\n(https://www.google.com/webhp?hl=en#hl=en&q=google+drive)\n2015-03-24 | security checkpoint cd-r | Chrome\n17:06:50\n(https://www.google.com/#q=security+checkpoint+cd-r)\n2015-03-25 | anti-forensic tools | IE 11\n10:46:44\n(http://www.bing.com/search?q=anti-\nforensic+tools&qs=n&form=QBLH&pq=anti-forensic+tools&sc=8-\n13&sp=-1&sk=&cvid=e799e715fa2244a5a7967675bdcca9d3)\n2015-03-25 | eraser | IE 11\n10:46:54\n(http://www.bing.com/search?q=eraser&qs=n&form=QBRE&pq=eraser&sc\n=8-6&sp=-\n1&sk=&cvid=e3b983fe889944179093ff5199b2eac4&sid=C7E8F3776E8041\n20B57C623F21EF33C4&format=jsonv2&jsoncbid=0)\n2015-03-25 | ccleaner | IE 11\n10:47:51\n(http://www.bing.com/search?q=ccleaner&qs=n&form=QBRE&pq=ccleaner\n&sc=8-8&sp=-\n1&sk=&cvid=d434736d4e514ad497f68734a6779104&sid=C7E8F3776E804\n120B57C623F21EF33C4&format=jsonv2&jsoncbid=1)\n(Timezone is applied)"
+  },
+  "DLC-017": {
+    "answer": {
+      "timestamp_local": "2015-03-23 14:40:17",
+      "keyword": "secret"
+    },
+    "evidence_ids": []
+  },
+  "DLC-018": {
+    "answer": "Microsoft Outlook 2013",
+    "evidence_ids": []
+  },
+  "DLC-019": {
+    "answer": "C:\\Users\\informant\\AppData\\Local\\Microsoft\\Office\\iaman.informant@nist.gov.ost",
+    "evidence_ids": []
+  },
+  "DLC-020": {
+    "answer": "iaman.informant@nist.gov",
+    "evidence_ids": []
+  },
+  "DLC-021": {
+    "answer": "Timestamp | E-Mail Communication\n2015-03-23 | Source | [Inbox]\n13:29:27 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Hello, Iaman\nBody | How are you doing?\n(Timezone\nis applied) | 2015-03-23 | Source | [Sent Items]\n14:44:31 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | RE: Hello, Iaman\nBody | Successfully secured.\n---------------------------\nFrom: spy\nSent: Monday, March 23, 2015 1:29 PM\nTo: iaman\nSubject: Hello, Iaman\nHow are you doing?\n2015-03-23 | Source | [Inbox]\n15:14:58 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Good job, buddy.\nBody | Good, job.\nI need a more detailed data about this business.\n2015-03-23 | Source | [Inbox]\n15:20:41 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | RE: Good job, buddy.\nBody | Okay, I got it.\nI’ll be in touch.\n---------------------------\nFrom: iaman\nSent: Monday, March 23, 2015 3:19 PM\nTo: spy\nSubject: RE: Good job, buddy.\nThis is a sample.\n---------------------------\nFrom: spy\nSent: Monday, March 23, 2015 3:15 PM\nTo: iaman\nSubject: Good job, buddy.\nGood, job.\nI need a more detailed data about this business.\n2015-03-23 | Source | [Inbox]\n15:26:22 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Important request\nBody | I confirmed it.\nBut, I need a more data.\nDo your best.\n2015-03-23 | Source | [Sent Items]\n15:27:05 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | RE: Important request\nBody | Umm….. I need time to think.\n---------------------------\nFrom: spy\nSent: Monday, March 23, 2015 3:26 PM\nTo: iaman\nSubject: Important request\nI confirmed it.\nBut, I need a more data.\nDo your best.\n2015-03-23 | Source | Recovered Item from unused area of OST file\n16:38:47 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | It's me\nBody | Use links below,\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing\n2015-03-23 | Source | [Deleted Items]\n16:41:19 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | RE: It's me\nBody | I got it.\n---------------------------\nFrom: iaman\nSent: Monday, March 23, 2015 4:39 PM\nTo: spy\nSubject: It's me\nUse links below,\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing\n2015-03-24 | Source | [Inbox]\n09:25:57 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Last request\nBody | This is the last request.\nI want to get the remaining data.\nSource | [Deleted Items]\nFrom -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\n2015-03-24 | Subject | RE: Last request\n09:35:10 | Body | This is the last time..\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 9:34 AM\nTo: iaman\nSubject: RE: Last request\nNo problem.\nU can directly deliver storage devices that stored it.\n---------------------------\nFrom: iaman\nSent: Tuesday, March 24, 2015 9:30 AM\nTo: spy\nSubject: RE: Last request\nStop it!\nIt is very hard to transfer all data over the internet!\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 9:26 AM\nTo: iaman\nSubject: Last request\nThis is the last request.\nI want to get the remaining data.\n2015-03-24 | Source | [Deleted Items]\n15:34:02 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | RE: Watch out!\nBody | I am trying.\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 3:33 PM\nTo: iaman\nSubject: Watch out!\nUSB device may be easily detected.\nSo, try another method.\n2015-03-24 | Source | [Deleted Items]\n17:05:09 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | Done\nBody | It’s done. See you tomorrow.\nConsiderati | - Fortunately, a suspected OST file was not protected and encrypted with a password.\nons | - OST file parsing -> Inbox, Deleted Items, Contact, and Calendar…\n- Deleted e-mail recovery from unused area of OST file."
+  },
+  "DLC-022": {
+    "answer": "Device Name | Volume Name | Serial No. | First Connected | Connected Time\nTime | After Reboot\nSanDisk Cruzer | 4C530012450531101593 2015-03-23 | 2015-03-24\nFit USB Device | 14:31:10 Mon | 09:38:00 Tue\nSanDisk Cruzer | IAMAN $_@ | 4C530012550531106501 2015-03-24 | 2015-03-24\nFit USB Device | 09:58:32 Tue | 09:58:33 Tue"
+  },
+  "DLC-024": {
+    "answer": "10.11.11.128",
+    "evidence_ids": []
+  },
+  "DLC-027": {
+    "answer": "Timestamp | Directory Path | Source\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Common Data\\ | ShellBag\n16:24:01 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Past Projects\\ | ShellBag\n16:24:08 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\design\\ | ShellBag\n16:24:12 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ | ShellBag\n16:24:15 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\final\\ | ShellBag\n16:24:16 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\technical review\\ | ShellBag\n16:24:18 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\proposal\\ | ShellBag\n16:24:20 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\progress\\ | ShellBag\n16:24:27 | (created)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ | JumpList\n16:26:53\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ | .LNK\n16:26:54 | (Windows)\n2015-03-23 | V:\\Secret Project Data\\ | ShellBag\n16:27:24 | (created)\n2015-03-23 | V:\\Secret Project Data\\final\\ | ShellBag\n16:27:29 | (created)\n2015-03-23 | V:\\Secret Project Data\\final\\ | JumpList\n16:27:33\n2015-03-23 | V:\\Secret Project Data\\final\\ | .LNK\n16:27:33 | (Windows)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\ | ShellBag\n16:28:17 | (last accessed)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\ | ShellBag\n16:28:17 | (last accessed)\n2015-03-24 | \\\\10.11.11.128\\secured_drive\\ | ShellBag\n09:47:54 | (last accessed)\n2015-03-24 | \\\\10.11.11.128\\secured_drive\\Past Projects\\ | ShellBag\n09:47:54 | (last accessed)\n(Timezone is applied)"
+  },
+  "DLC-028": {
+    "answer": "Timestamp | Directory Path | Source\n2015-03-23 | \\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\ | JumpList\n16:26:53 | pricing decision\\(secret_project)_pricing_decision.xlsx\n2015-03-23 | \\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\ | .LNK\n16:26:53 | pricing decision\\(secret_project)_pricing_decision.xlsx | (Windows)\n2015-03-23 | \\\\10.11.11.128\\SECURED_DRIVE\\Secret Project Data\\ | .LNK\n16:26:53 | pricing decision\\(secret_project)_pricing_decision.xlsx | (Office)\n2015-03-23 | \\\\10.11.11.128\\secured_drive\\Secret Project Data\\ | Registry\n16:26:56 | pricing decision\\(secret_project)_pricing_decision.xlsx | (Office)\n2015-03-23 | V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx | JumpList\n16:27:33\n2015-03-23 | V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx | .LNK\n16:27:33 | (Windows)\n2015-03-23 | V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx | .LNK\n16:27:37 | (Office)\n2015-03-23 | V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx | Registry\n16:27:37 | (Office)\n(Timezone is applied)"
+  },
+  "DLC-029": {
+    "answer": "Cloud Service | Type | Traces\nGoogle Drive | File/Dir | \\Program Files (x86)\\Google\\Drive\\\nGoogle Drive | File/Dir | \\User\\informant\\AppData\\Google\\Drive\\user_default\\\n> sync_config.db (deleted)\n> snapshot.db | (deleted)\n> sync_log.log\n…\nGoogle Drive | File/Dir | \\User\\informant\\Downloads\\googledrivesync.exe\nGoogle Drive | Registry | HKU\\informant\\Software\\Google\\Drive\nGoogle Drive | Registry | HKU\\informant\\Software\\Classes\\GoogleDrive.*\nApple iCloud | File/Dir | \\User\\informant\\Downloads\\icloudsetup.exe"
+  },
+  "DLC-030": {
+    "answer": "Timestamp | File name | Modified Time (UTC-05)\n2015-03-23 | happy_holiday.jpg | 2015-01-30 11:49:20\n16:42:17\n2015-03-23 | do_u_wanna_build_a_snow_man.mp3 | 2015-01-29 15:35:14\n16:42:17\n(Timezone is applied)"
+  },
+  "DLC-031": {
+    "answer": {
+      "logon_time_local": "2015-03-23 16:05:32",
+      "account": "iaman.informant.personal@gmail.com"
+    },
+    "evidence_ids": []
+  },
+  "DLC-036": {
+    "answer": "Timestamp | Type | Source\n2015-03-24 14:48:40 | File Created | NTFS MFT Entry\n2015-03-24 14:59:30 | File Modified | $STANDARD_INFORMATION\n2015-03-24 14:59:30 | Last Accessed | attribute\n2015-03-24 14:59:30 | Entry Modified\n2015-03-24 14:48:40 | File Created | NTFS MFT Entry\n2015-03-24 14:59:30 | File Modified | $FILE_NAME\n2015-03-24 14:59:30 | Last Accessed | attribute\n2015-03-24 14:59:30 | Entry Modified\n2015-03-24 14:32:00 | File Created | OOXML\n2015-03-24 14:59:00 | File Modified | \\docProps\\core.xml\n(Timezone is applied)"
+  },
+  "DLC-037": {
+    "answer": {
+      "method": "Printed to XPS format",
+      "timestamp_local": "2015-03-25 11:28:34",
+      "path": "\\Users\\informant\\Desktop\\Resignation_Letter_(Iaman_Informant).xps"
+    },
+    "evidence_ids": []
+  },
+  "DLC-038": {
+    "answer": [
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_32.db",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_64.db",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_256.db",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Explorer\\thumbcache_idx.db"
+    ],
+    "evidence_ids": []
+  },
+  "DLC-040": {
+    "answer": "\\Users\\informant\\AppData\\Roaming\\Microsoft\\Sticky Notes\\StickyNotes.snt",
+    "evidence_ids": []
+  },
+  "DLC-041": {
+    "answer": {
+      "modified_local": "2015-03-24 14:31:59",
+      "content": "Tomorrow…\nEverything will be OK…"
+    },
+    "evidence_ids": []
+  },
+  "DLC-042": {
+    "answer": "Search & Indexing | Enabled\nDB File path | C:\\ProgramData\\Microsoft\\Search\\Data\\Applications\\Windows\\Windows.edb"
+  },
+  "DLC-043": {
+    "answer": [
+      "Internet Explorer History",
+      "Microsoft Outlook",
+      "Files in %UserProfile% (Excluding ‘AppData’ directory)",
+      "Start Menu (/ProgramData/Microsoft/Windows/Start Menu/)",
+      "Sticky Note"
+    ],
+    "evidence_ids": []
+  },
+  "DLC-044": {
+    "answer": "Date Modified | Microsoft IE TargetUrl\n2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/ie-8-welcome\n11:09:22\n2015-03-22 | http://www.msn.com/?ocid=iehp\n11:09:23\n2015-03-22 | https://www.google.com/?gws_rd=ssl\n11:09:40\n2015-03-22 | https://www.google.com/search?hl=en&source=hp&q=internet+explorer+11\n11:09:50 | &gbv=2&oq=internet+explorer+11&gs_l=heirloom-\nhp.3..0l10.5163.7893.0.9562.20.13.0.7.7.0.156.1110.11j2.13.0.msedr...0...1ac\n.1.34.heirloom-hp..0.20.1250.5j7Xm44tv5w\n2015-03-22 | http://www.google.com/url?url=http://windows.microsoft.com/en-us/internet-\n11:09:52 | explorer/download-\nie&rct=j&frm=1&q=&esrc=s&sa=U&ei=6ykQVZWLGbeJsQT7goDACg&v\ned=0CB8QFjAA&usg=AFQjCNEwsIz17kY-jTXbaWPcQDfBbVEi7A\n2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/download-ie\n11:09:54\n2015-03-22 | http://www.google.com/url?url=http://windows.microsoft.com/en-us/internet-\n11:09:56 | explorer/ie-11-worldwide-\nlanguages&rct=j&frm=1&q=&esrc=s&sa=U&ei=6ykQVZWLGbeJsQT7goD\nACg&ved=0CCoQFjAB&usg=AFQjCNE7UKIWEBiWO2N96IFeo6ZywhR\nLfw\n2015-03-22 | http://windows.microsoft.com/en-us/internet-explorer/ie-11-worldwide-\n11:10:24 | languages\n2015-03-22 | https://www.google.com/webhp?hl=en\n11:10:54\n2015-03-22 | https://www.google.com/chrome/index.html?hl=en&brand=CHNG&utm_sou\n11:10:58 | rce=en-hpp&utm_medium=hpp&utm_campaign=en\n2015-03-22 | http://download.microsoft.com/download/7/1/7/7179A150-F2D2-4502-\n11:11:06 | 9D70-4B59EA148EAA/IE11-Windows6.1-x64-en-us.exe\n2015-03-22 | https://www.google.com/chrome/browser/thankyou.html?brand=CHNG&plat\n11:11:16 | form=win&clickonceinstalled=1\n2015-03-23 | https://odc.officeapps.live.com/odc/emailhrd?lcid=1033&syslcid=1033&uilci\n13:26:33 | d=1033&app=5&ver=15&build=15.0.4420&p=0&a=1&hm=1&sp=0\n2015-03-23 | http://www.microsoft.com/en-us/ie-firstrun/win-7/ie-11/vie\n13:27:49\n2015-03-23 | http://www.bing.com/search\n13:27:49\n2015-03-23 | http://go.microsoft.com/fwlink/?LinkId=69157\n13:27:49\n2015-03-23 | http://www.bing.com/\n13:28:19\n2015-03-23 | http://www.bing.com/news/search?q=Top Stories&FORM=NSBABR\n14:07:52\n2015-03-23 | http://www.bing.com/search?q=Top+Stories&FORM=HDRSC1\n14:07:55\n2015-03-23 | http://www.bing.com/news/search?q=file+sharing+and+tethering&FORM=H\n14:07:58 | DRSC6\n2015-03-23 | http://www.bing.com/search?q=file+sharing+and+tethering&qs=n&form=QB\n14:08:00 | LH&pq=file+sharing+and+tethering&sc=0-18&sp=-\n1&sk=&cvid=171b77e4ffd54b2a92c4e97abf995fe1\n2015-03-23 | http://sysinfotools.com/blog/tethering-internet-files-sharing/\n14:08:18\n2015-03-23 | http://resources.infosecinstitute.com/windows-systems-and-artifacts-in-\n14:11:13 | digital-forensics-part-i-registry/\n2015-03-23 | https://technet.microsoft.com/en-us/library/cc162846.aspx\n14:12:08\n2015-03-23 | https://support.microsoft.com/en-us/kb/308427\n14:12:45\n2015-03-23 | http://en.wikipedia.org/wiki/Event_Viewer\n14:12:52\n2015-03-23 | https://msdn.microsoft.com/en-\n14:13:58 | us/library/windows/desktop/dd562212(v=vs.85).aspx\n2015-03-23 | http://www.forensicswiki.org/wiki/USB_History_Viewing\n14:14:25\n2015-03-23 | http://www.bing.com/search?q=external%20device%20and%20forensics&qs\n16:43:48 | =n&form=QBRE&pq=external%20device%20and%20forensics&sc=8-\n9&sp=-1&sk=&cvid=c30c4b1f36114b1c9bc683838c69823a\n2015-03-23 | http://www.bing.com/?FORM=Z9FD1\n16:43:50\n2015-03-23 | http://www.bing.com/news?FORM=Z9LH3\n16:43:52\n2015-03-23 | http://www.bing.com/news?q=science+technology+news&FORM=NWBTC\n16:44:58 | B\n2015-03-23 | http://www.wired.com/?p=1756538\n16:45:22\n2015-03-23 | http://www.bing.com/news?q=Soccer+News&FORM=NSBABR\n16:45:30\n2015-03-23 | http://www.bing.com/news?q=top+stories&FORM=NWRFSH\n16:53:47\n2015-03-23 | http://www.bing.com/news?q=us+news&FORM=NSBABR\n16:55:09\n2015-03-23 | http://www.bing.com/news?q=world+news&FORM=NSBABR\n16:55:10\n2015-03-23 | http://www.bing.com/news?q=local&FORM=NSBABR\n16:55:17\n2015-03-23 | http://www.bing.com/news?q=entertainment+news&FORM=NSBABR\n16:55:18\n2015-03-23 | http://www.bing.com/news?q=science+technology+news&FORM=NSBABR\n16:55:29\n2015-03-23 | http://www.bing.com/news?q=business+news&FORM=NSBABR\n16:55:55\n2015-03-23 | http://www.bing.com/news?q=political+news&FORM=NSBABR\n16:55:56\n2015-03-23 | http://www.bing.com/news?q=sports+news&FORM=NSBABR\n16:55:57\n2015-03-23 | http://www.bing.com/news?q=health+news&FORM=NSBABR\n16:55:59\n2015-03-23 | http://www.bing.com/news?q=top+stories&FORM=NSBABR\n16:56:09\n2015-03-23 | http://www.wired.com/2015/03/stealing-data-computers-using-heat/\n16:56:33\n(Timezone is applied)"
+  },
+  "DLC-045": {
+    "answer": "Timestamp | E-Mail Communication\n2015-03-23 | Source | [Inbox]\n13:29:29 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Hello, Iaman\nBody | How are you doing?\n(Timezone\n2015-03-23 | Source | [Sent Items]\nis applied) | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\n14:44:32\nSubject | RE: Hello, Iaman\nBody | Successfully secured.\n---------------------------\nFrom: spy\nSent: Monday, March 23, 2015 1:29 PM\nTo: iaman\nSubject: Hello, Iaman\nHow are you doing?\n2015-03-23 | Source | [Inbox]\n15:14:58 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Good job, buddy.\nBody | Good, job.\nI need a more detailed data about this business.\n2015-03-23 | Source | [Sent Items]\n15:19:22 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | Good job, buddy.\n(Windows.edb only) | Attachment | space_and_earth.mp4\nBody | This is a sample.\n---------------------------\nFrom: spy\nSent: Monday, March 23, 2015 3:15 PM\nTo: iaman\nSubject: Good job, buddy.\nGood, job.\nI need a more detailed data about this business.\n2015-03-23 | Source | [Inbox]\n15:20:41 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | RE: Good job, buddy.\nBody | Okay, I got it.\nI’ll be in touch.\n---------------------------\nFrom: iaman\nSent: Monday, March 23, 2015 3:19 PM\nTo: spy\nSubject: RE: Good job, buddy.\nThis is a sample.\n---------------------------\nFrom: spy\nSent: Monday, March 23, 2015 3:15 PM\nTo: iaman\nSubject: Good job, buddy.\nGood, job.\nI need a more detailed data about this business.\n2015-03-23 | Source | [Inbox]\n15:26:22 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Important request\nBody | I confirmed it.\nBut, I need a more data.\nDo your best.\n2015-03-23 | Source | [Sent Items]\n15:27:05 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | RE: Important request\nBody | Umm….. I need time to think.\n---------------------------\nFrom: spy\nSent: Monday, March 23, 2015 3:26 PM\nTo: iaman\nSubject: Important request\nI confirmed it.\nBut, I need a more data.\nDo your best.\n2015-03-23 | Source | [Sent Items]\n16:38:48 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | It's me\nBody | Use links below,\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing\n2015-03-23 | Source | [Inbox]\n16:41:19 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | RE: It's me\nBody | I got it.\n---------------------------\nFrom: iaman\nSent: Monday, March 23, 2015 4:39 PM\nTo: spy\nSubject: It's me\nUse links below,\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaVl8yVU5mWHlGbWc/view?usp=sharing\nhttps://drive.google.com/file/d/0Bz0ye6gXtiZaakx6d3R3c0JmM1U/view?usp=sharing\n2015-03-24 | Source | [Inbox]\n09:25:57 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Last request\nBody | This is the last request.\nI want to get the remaining data.\n2015-03-24 | Source | [Sent Items]\n09:30:11 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | RE: Last request\n(Windows.edb only) | Body | Stop it!\nIt is very hard to transfer all data over the internet!\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 9:26 AM\nTo: iaman\nSubject: Last request\nThis is the last request.\nI want to get the remaining data.\n2015-03-24 | Source | [Inbox]\n09:33:45 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | RE: Last request\n(Windows.edb only) | Body | No problem.\nU can directly deliver storage devices that stored it.\n---------------------------\nFrom: iaman\nSent: Tuesday, March 24, 2015 9:30 AM\nTo: spy\nSubject: RE: Last request\nStop it!\nIt is very hard to transfer all data over the internet!\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 9:26 AM\nTo: iaman\nSubject: Last request\nThis is the last request.\nI want to get the remaining data.\n2015-03-24 | Source | [Sent Items]\n09:35:10 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | RE: Last request\nBody | This is the last time..\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 9:34 AM\nTo: iaman\nSubject: RE: Last request\nNo problem.\nU can directly deliver storage devices that stored it.\n---------------------------\nFrom: iaman\nSent: Tuesday, March 24, 2015 9:30 AM\nTo: spy\nSubject: RE: Last request\nStop it!\nIt is very hard to transfer all data over the internet!\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 9:26 AM\nTo: iaman\nSubject: Last request\nThis is the last request.\nI want to get the remaining data.\n2015-03-24 | Source | [Inbox]\n15:32:42 | From -> To | spy.conspirator@nist.gov -> iaman.informant@nist.gov\nSubject | Watch out!\n(Windows.edb only) | Body | USB device may be easily detected.\nSo, try another method.\n2015-03-24 | Source | [Sent Items]\n15:34:02 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | RE: Watch out!\nBody | I am trying.\n---------------------------\nFrom: spy\nSent: Tuesday, March 24, 2015 3:33 PM\nTo: iaman\nSubject: Watch out!\nUSB device may be easily detected.\nSo, try another method.\n2015-03-24 | Source | [Sent Items]\n17:05:10 | From -> To | iaman.informant@nist.gov -> spy.conspirator@nist.gov\nSubject | Done\nBody | It’s done. See you tomorrow.\nConsiderati | - Microsoft ESE (Extensible Storage Engine) database format\nons | - Windows.edb\n> ‘System_ItemPathDisplay’ column\n> ‘System_Message_FromName’ column\n> ‘System_Message_ToAddress’ column\n> ‘System_Message_ToName’ column\n> ‘System_Message_DateSent’ column\n> ‘System_Message_DateReceived’ column\n> ‘System_Message_AttachmentNames’ column\n> ‘System_Search_AutoSummary’ column\n> ‘System_Search_AutoSummary’ column\n…\n- Some e-mail items can be found only in Windows Search database."
+  },
+  "DLC-046": {
+    "answer": "Date Created | Full Path\n2015-03-23 | C:\\\\Users\\\\informant\\\\Desktop\\\\Google Drive.lnk\n16:05:33\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:40:09 | Data\\\\design\\\\space_and_earth.mp4\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:40:09 | Data\\\\design\\\\winter_whether_advisory.zip\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:40:10 | Data\\\\design\\\\winter_storm.amr\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:40:11 | Data\\\\proposal\\\\[secret_project]_detailed_proposal.docx\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:40:13 | Data\\\\proposal\\\\[secret_project]_proposal.docx\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:47:58 | Data\\\\design\\\\[secret_project]_detailed_design.pptx\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:47:58 | Data\\\\final\\\\[secret_project]_final_meeting.pptx\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:47:58 | Data\\\\pricing decision\\\\(secret_project)_market_analysis.xlsx\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:47:58 | Data\\\\pricing decision\\\\(secret_project)_market_shares.xls\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:47:58 | Data\\\\pricing decision\\\\(secret_project)_price_analysis_#1.xlsx\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\S data\\\\Secret Project Data\\\\Secret Project\n09:47:59 | Data\\\\proposal\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\Resignation_Letter_(Iaman_Informant).docx\n14:48:41\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\n15:52:06\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\IE11-Windows6.1-x64-en-us.exe\n15:52:36\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Chrysanthemum.jpg\n15:52:47\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Hydrangeas.jpg\n15:52:47\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Desert.jpg\n15:52:47\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Lighthouse.jpg\n15:52:47\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Koala.jpg\n15:52:47\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Jellyfish.jpg\n15:52:47\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Tulips.jpg\n15:52:47\n2015-03-24 | C:\\\\Users\\\\informant\\\\Desktop\\\\temp\\\\Penguins.jpg\n15:52:47\n(Timezone is applied)"
+  },
+  "DLC-047": {
+    "answer": {
+      "path": "\\System Volume Information\\{9b365826-d2ef-11e4-b734-000c29ff2429}{Global GUID}",
+      "created_local": "2015-03-25 10:57:27",
+      "size_bytes": 335544320
+    },
+    "evidence_ids": []
+  },
+  "DLC-048": {
+    "answer": "Date Created | Date Modified | Path | Size | Format\n2015-03-23 | 2015-03-23 | \\User\\informant\\AppData\\Google\\Drive | 20 KB | SQLite\n16:02:51 | 16:47:55 | \\user_default\\snapshot.db\n2015-03-23 | 2015-03-23 | \\User\\informant\\AppData\\Google\\Drive | 11 KB | SQLite\n16:02:51 | 16:47:55 | \\user_default\\sync_config.db\n2015-03-23 | 2015-03-23 | \\User\\informant\\AppData\\Google\\Drive | 341 KB | TEXT\n16:02:51 | 16:47:56 | \\user_default\\sync_log.log\n[ Current system image vs. VSC ]\n- The last log inside sync_log.log from VSC was added at 2015-03-23 16:47:56.\n- Two SQLite files (snapshot.db and sync_config.db) exist in VSC.\n- These files were deleted because of the logoff activity in 2015-03-25.\n- In other words, VSC was created before the logoff activity.\n(Timezone is applied)"
+  },
+  "DLC-049": {
+    "answer": "Record Info | Column | Size (bytes) | Data\ndoc_id | (69-13)/2 = 28 | 0Bz0ye6gXtiZaVl8yVU5mWHlGbWc\n[File offset 0x702] | Filename | (75-13)/2 = 31 | do_u_wanna_build_a_snow_man.mp3\nmodified | 4 | 0x54CBB610 (1422636560)\nRecordSize: 0x76 | -> 2015-01-30 11:49:20 (UTC-05)\nRowID: 0x03 | created | 4 | 0x5510786D (1427142765)\nHeaderSize: 0x0C | -> 2015-03-23 16:32:45 (UTC-04)\nacl_role | 0 | 0\ndoc_type | 0 | 1\nremoved | 0 | 0\nsize | 3 | 0x686F86 (6844294)\n-> 6,844,294 bytes\nchecksum | (77-13)/2 = 32 | 2c4553f99533d85adb104b3a5c38521a\nshared | 0 | 1\nresource_type | (21-13)/2 = 4 | file\ndoc_id | fixed size (28) | 0Bz0ye6gXtiZaakx6d3R3c0JmM1U\n[File offset 0x77A] | Filename | (47-13)/2 = 17 | happy_holiday.jpg\nmodified | 4 | 0x54CA9982 (1422563714)\nFirst 4 bytes are | -> 2015-01-29 15:35:14 (UTC-05)\noverwritten | created | 4 | 0x5510786A (1427142762)\n-> 2015-03-23 16:32:42 (UTC-04)\nRecordSize: N/A | acl_role | 0 | 0\nRowID: N/A | doc_type | 0 | 1\nHeaderSize: N/A\nremoved | 0 | 0\nsize | 3 | 0x6B8C5 (440517)\n-> 440,517 bytes\nchecksum | (77-13)/2 = 32 | 0c77d6a2704155dbfdf29817769b7478\nshared | 0 | 1\nresource_type | (21-13)/2 = 4 | file\nConsideratio | - Deleted SQLite record recovery\nns | > http://www.sqlite.org/fileformat2.html\n>…\n- (Deleted record #1) File offset 0x702 of snapshot.db from VSC\n- (Deleted record #2) File offset 0x77A of snapshot.db from VSC"
+  },
+  "DLC-051": {
+    "answer": "$I Name | Timestamp | Original File (or Directory) Path\nDeleted\n$I40295N | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prop\n15:51:47\n$IXWGVWC | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prog\n15:51:47\n$I55Z163 | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\pd\n15:51:47\n$I9M7UMY | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr\n15:51:47\n$I508CBB.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Hydr\n16:11:42 | angeas.jpg\n$I8YP3XK.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Jellyf\n16:11:42 | ish.jpg\n$IDOI3HE.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Tulip\n16:11:42 | s.jpg\n$IFVCH5V.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Peng\n16:11:42 | uins.jpg\n$II3FM2A.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Dese\n16:11:42 | rt.jpg\n$IIQGWTT.ini | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\deskt\n16:11:42 | op.ini\n$IJEMT64.exe | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\IE11-\n16:11:42 | Windows6.1-x64-en-us.exe\n$IKXD1U3.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Chry\n16:11:42 | santhemum.jpg\n$IU3FKWI.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Koal\n16:11:42 | a.jpg\n$IX538VH.jpg | 2015-03-24 | C:\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Light\n16:11:42 | house.jpg\n(Timezone is applied)"
+  },
+  "DLC-052": {
+    "answer": "Timestamp | Behavior | Description\n2015-03-25 | Search | anti-forensic tools\n10:46:44 | anti-forensic methods\n2015-03-25 | Search | eraser\n10:46:54 | anti-forensic methods\n2015-03-25 | Download | http://iweb.dl.sourceforge.net/project/eraser/Eraser%206\n10:47:34 | anti-forensic tools | /6.2/Eraser%206.2.0.2962.exe\n2015-03-25 | Search | ccleaner\n10:47:51 | anti-forensic methods\n2015-03-25 | Download | http://www.piriform.com/ccleaner/download\n10:48:12 | anti-forensic tools\n2015-03-25 | Install | \\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\ER\n10:50:14 | anti-forensic tools | ASER 6.2.0.2962.EXE\n2015-03-25 | Install | \\USERS\\INFORMANT\\DESKTOP\\DOWNLOAD\\CCS\n10:57:56 | anti-forensic tools | ETUP504.EXE\n2015-03-25 | Run | \\PROGRAM FILES\\Eraser\\Eraser.exe\n11:13:30 | anti-forensic tools\n2015-03-25 | Wiping | \\User\\Informant\\Desktop\\Temp\\Chrysanthemum.jpg\n11:13:39 | files & directories | \\User\\Informant\\Desktop\\Temp\\Desert.jpg\n\\User\\Informant\\Desktop\\Temp\\Hydrangeas.jpg\n~ 11:14:44 | using Eraser | \\User\\Informant\\Desktop\\Temp\\IE11-Windows6.1-x64-en-us.exe\n\\User\\Informant\\Desktop\\Temp\\Jellyfish.jpg\n\\User\\Informant\\Desktop\\Temp\\Koala.jpg\n\\User\\Informant\\Desktop\\Temp\\Lighthouse.jpg\n\\User\\Informant\\Desktop\\Temp\\Penguins.jpg\n\\User\\Informant\\Desktop\\Temp\\Tulips.jpg\n\\User\\Informant\\Desktop\\Temp\\Tulips.jpg\n\\User\\Informant\\Desktop\\Temp\\\n(See below)\n2015-03-25 | Delete files | \\Users\\informant\\Desktop\\Download\\ccsetup504.exe\n11:15:45 | [Shift] + [Delete] | \\Users\\informant\\Desktop\\Download\\Eraser 6.2.0.2962.exe\n2015-03-25 | Run | \\PROGRAM FILES\\CCLEANER\\CCLEANER64.EXE\n11:15:50 | anti-forensic tools\n2015-03-25 | Uninstall | \\PROGRAM FILES\\CCLEANER\\UNINST.EXE\n11:18:29 | anti-forensic tools\n2015-03-25 | Disconnecting | sync_log.log\n11:22:47 | Google drive account\n> 2015-03-25 11:22:47,053 -0400 INFO pid=3164\n1528:MainThread | common.sync_app:1630\nSigning Out\n> 2015-03-25 11:22:48,878 -0400 INFO pid=3164\n1528:MainThread | common.sync_app:1741\nDeleting file:\nC:\\Users\\INFORM~1\\AppData\\Local\\Google\\Dr\nive\\user_default\\sync_config.db\n> 2015-03-25 11:22:48,878 -0400 INFO pid=3164\n1528:MainThread | common.sync_app:1741\nDeleting file:\nC:\\Users\\INFORM~1\\AppData\\Local\\Google\\Dr\nive\\user_default\\snapshot.db\nDelete some e-mails | See Question 21 and Question 45.\nN/A | in Outlook | (1) It's me\n(2) RE: It's me\n(3) Good job, buddy.\n(4) RE: Last request\n(5) Watch out!\n(6) RE: Watch out!\n(7) Done\n(Timezone is applied)"
+  },
+  "DLC-061": {
+    "answer": "Service Pack 1",
+    "evidence_ids": [
+      "EV-DLC-061"
+    ]
+  },
+  "DLC-062": {
+    "answer": {
+      "disabled": true,
+      "registry_value": 1
+    },
+    "evidence_ids": [
+      "EV-DLC-062"
+    ]
+  },
+  "DLC-063": {
+    "answer": "WIN-D9RGPJQ68G8"
+  },
+  "DLC-064": {
+    "answer": "VMware",
+    "evidence_ids": []
+  },
+  "DLC-065": {
+    "answer": "Explorer.EXE, 2015-03-25 15:30:55 UTC (USER32 event 1074, 'power off')"
+  },
+  "DLC-066": {
+    "answer": "ERASER.EXE-CE61944A.pf",
+    "evidence_ids": [
+      "EV-DLC-066"
+    ]
+  },
+  "DLC-067": {
+    "answer": "CCLEANER64.EXE-779BD542.pf",
+    "evidence_ids": [
+      "EV-DLC-067"
+    ]
+  },
+  "DLC-068": {
+    "answer": "C:\\$Recycle.Bin\\S-1-5-21-2425377081-3129163575-2985601102-1000",
+    "evidence_ids": []
+  },
+  "DLC-069": {
+    "answer": "S-1-5-21-2425377081-3129163575-2985601102",
+    "evidence_ids": []
+  },
+  "DLC-070": {
+    "answer": "informant",
+    "evidence_ids": []
+  },
+  "DLC-071": {
+    "answer": "2015-03-22T15:52:30+00:00",
+    "evidence_ids": []
+  },
+  "DLC-072": {
+    "answer": [
+      "admin11",
+      "ITechTeam"
+    ],
+    "evidence_ids": []
+  },
+  "DLC-073": {
+    "answer": [
+      "2015-03-22T15:53:44Z",
+      "2015-03-22T15:57:02Z"
+    ],
+    "evidence_ids": []
+  },
+  "DLC-074": {
+    "answer": "2015-03-22T15:55:57+00:00",
+    "evidence_ids": []
+  },
+  "DLC-075": {
+    "answer": "ITechTeam (no logon events and no user profile folder)"
+  },
+  "DLC-076": {
+    "answer": [
+      "informant",
+      "admin11",
+      "temporary"
+    ],
+    "evidence_ids": []
+  },
+  "DLC-077": {
+    "answer": {
+      "user": "Company",
+      "target": "Company-PC",
+      "times": [
+        "2015-03-23T20:23:27Z",
+        "2015-03-24T13:47:06Z"
+      ]
+    },
+    "evidence_ids": []
+  },
+  "DLC-078": {
+    "answer": [
+      "2015-03-24T18:28:38Z",
+      "2015-03-25T14:45:59Z"
+    ],
+    "evidence_ids": []
+  },
+  "DLC-079": {
+    "answer": {
+      "count": 1,
+      "time": "2015-03-25T15:12:28Z"
+    },
+    "evidence_ids": []
+  },
+  "DLC-080": {
+    "answer": "2015-03-25T15:15:50+00:00",
+    "evidence_ids": []
+  },
+  "DLC-081": {
+    "answer": {
+      "path": "C:\\Users\\informant\\Desktop\\Download\\Eraser 6.2.0.2962.exe",
+      "time": "2015-03-25T14:50:14Z"
+    },
+    "evidence_ids": []
+  },
+  "DLC-082": {
+    "answer": {
+      "path": "C:\\Users\\informant\\Desktop\\Download\\ccsetup504.exe",
+      "time": "2015-03-25T14:57:56Z"
+    },
+    "evidence_ids": []
+  },
+  "DLC-083": {
+    "answer": ".NET Framework 4.0",
+    "evidence_ids": []
+  },
+  "DLC-084": {
+    "answer": "XPS Viewer (xpsrchvw.exe), 2015-03-25 15:28:47 UTC"
+  },
+  "DLC-085": {
+    "answer": {
+      "count": 4,
+      "time": "2015-03-23T20:10:19Z"
+    },
+    "evidence_ids": []
+  },
+  "DLC-086": {
+    "answer": {
+      "first": "\\\\10.11.11.128\\secured_drive",
+      "second": "cmd"
+    },
+    "evidence_ids": []
+  },
+  "DLC-087": {
+    "answer": "Bonjour Service (mDNSResponder.exe), part of the Apple iCloud install"
+  },
+  "DLC-088": {
+    "answer": "2015-03-25T15:21:30+00:00",
+    "evidence_ids": []
+  },
+  "DLC-089": {
+    "answer": "security checkpoint cd-r",
+    "evidence_ids": [
+      "EV-DLC-089"
+    ]
+  },
+  "DLC-091": {
+    "answer": "DEFCON-20-Perklin-AntiForensics.pdf",
+    "evidence_ids": []
+  },
+  "DLC-092": {
+    "answer": {
+      "icloudsetup.exe": 71647536,
+      "googledrivesync.exe": 880208
+    },
+    "evidence_ids": [
+      "EV-DLC-092"
+    ]
+  },
+  "DLC-093": {
+    "answer": "2015-03-23T19:55:47+00:00",
+    "evidence_ids": [
+      "EV-DLC-093"
+    ]
+  },
+  "DLC-094": {
+    "answer": "https://support.apple.com/kb/DL1455",
+    "evidence_ids": [
+      "EV-DLC-094"
+    ]
+  },
+  "DLC-095": {
+    "answer": "E:\\RM#1\\Secret Project Data\\proposal\\[secret_project]_proposal.docx",
+    "evidence_ids": []
+  },
+  "DLC-096": {
+    "answer": "V:\\Secret Project Data\\final\\[secret_project]_final_meeting.pptx",
+    "evidence_ids": []
+  },
+  "DLC-097": {
+    "answer": "\\\\10.11.11.128\\secured_drive\\Secret Project Data\\pricing decision\\(secret_project)_pricing_decision.xlsx",
+    "evidence_ids": []
+  },
+  "DLC-098": {
+    "answer": {
+      "filename": "winter_whether_advisory.zip",
+      "time": "2015-03-24T20:44:18Z"
+    },
+    "evidence_ids": [
+      "EV-DLC-098"
+    ]
+  },
+  "DLC-099": {
+    "answer": {
+      "bytes": 178139,
+      "creation_time": "2015-03-25T15:28:33Z"
+    },
+    "evidence_ids": [
+      "EV-DLC-099"
+    ]
+  },
+  "DLC-100": {
+    "answer": [
+      "secret",
+      "pricing decision",
+      "final",
+      "BD-RE Drive (D:)",
+      "BD-RE Drive (D:) IAMAN CD"
+    ],
+    "evidence_ids": [
+      "EV-DLC-100"
+    ]
+  },
+  "DLC-101": {
+    "answer": "spy.conspirator@nist.gov",
+    "evidence_ids": []
+  },
+  "DLC-102": {
+    "answer": {
+      "subject": "It's me",
+      "link_count": 2
+    },
+    "evidence_ids": []
+  },
+  "DLC-103": {
+    "answer": "'USB device may be easily detected. So, try another method.' (2015-03-24 3:33 PM local = 19:33 UTC)"
+  },
+  "DLC-104": {
+    "answer": "Subject 'Done', 2015-03-24 21:05:09 UTC, text 'It's done. See you tomorrow.'"
+  },
+  "DLC-105": {
+    "answer": "Deliver the storage devices that hold the data directly (in person)"
+  },
+  "DLC-106": {
+    "answer": {
+      "label": "Authorized USB",
+      "serial": "5C75-4D3E"
+    },
+    "evidence_ids": []
+  },
+  "DLC-107": {
+    "answer": {
+      "vid": "VID_0781",
+      "pid": "PID_5571"
+    },
+    "evidence_ids": []
+  },
+  "DLC-108": {
+    "answer": {
+      "9E6A-5B82": "2015-03-24T13:58:34Z",
+      "B4D8-5399": "2015-03-24T21:02:34Z"
+    },
+    "evidence_ids": []
+  },
+  "DLC-109": {
+    "answer": {
+      "drive": "E:",
+      "folder": "RM#1"
+    },
+    "evidence_ids": []
+  },
+  "DLC-110": {
+    "answer": {
+      "drive": "D:",
+      "label": "IAMAN CD"
+    },
+    "evidence_ids": []
+  },
+  "DLC-111": {
+    "answer": "V:",
+    "evidence_ids": []
+  },
+  "DLC-112": {
+    "answer": "2015-03-23T20:26:04+00:00",
+    "evidence_ids": [
+      "EV-DLC-112"
+    ]
+  },
+  "DLC-113": {
+    "answer": "2015-03-23T20:05:32Z",
+    "evidence_ids": [
+      "EV-DLC-113"
+    ]
+  },
+  "DLC-114": {
+    "answer": "2015-03-23T19:56:30+00:00",
+    "evidence_ids": [
+      "EV-DLC-114"
+    ]
+  },
+  "DLC-115": {
+    "answer": "6.2.0.2962"
+  },
+  "DLC-116": {
+    "answer": "5.04",
+    "evidence_ids": []
+  },
+  "DLC-117": {
+    "answer": "Empty (only desktop.ini); folder last modified 2015-03-25 15:14 UTC"
+  },
+  "DLC-118": {
+    "answer": "2015-03-25T14:50:24+00:00",
+    "evidence_ids": [
+      "EV-DLC-118"
+    ]
+  },
+  "DLC-119": {
+    "answer": "IAMAN CD",
+    "evidence_ids": []
+  },
+  "DLC-120": {
+    "answer": "XPS Viewer",
+    "evidence_ids": []
+  },
+  "DLC-002": {
+    "answer": {
+      "partition_1_filesystem": "NTFS",
+      "partition_1_start_sector": 2048,
+      "partition_1_total_sectors": 204800,
+      "partition_1_size": "100 MB",
+      "partition_2_filesystem": "NTFS",
+      "partition_2_start_sector": 206848,
+      "partition_2_total_sectors": 41734144,
+      "partition_2_size": "19.9 GB"
+    }
+  },
+  "DLC-023": {
+    "answer": "Timestamp | USN | Path (Of course, just file names are OK) | Event\n2015-03-23 | 56306184 | \\Users\\informant\\Desktop\\S data\\[secret_project]_detailed_proposal.docx | Renamed\n14:41:40 | Old\n56306328 | \\Users\\informant\\Desktop\\S data\\landscape.png | Renamed\nNew\n2015-03-23 | 56307712 | \\Users\\informant\\Desktop\\S data\\[secret_project]_design_concept.ppt | Renamed\n14:41:55 | Old\n56307848 | \\Users\\informant\\Desktop\\S data\\space_and_earth.mp4 | Renamed\nNew\n2015-03-23 | 58506640 | \\Users\\informant\\Desktop\\S data\\(secret_project)_pricing_decision.xlsx | Renamed\n16:30:44 | Old\n58506776 | \\Users\\informant\\Desktop\\S data\\happy_holiday.jpg | Renamed\nNew\n2015-03-23 | 58510288 | \\Users\\informant\\Desktop\\S data\\[secret_project]_final_meeting.pptx | Renamed\n16:31:02 | Old\n58510424 | \\Users\\informant\\Desktop\\S data\\do_u_wanna_build_a_snow_man.mp3 | Renamed\nNew\n2015-03-24 | 59801680 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\design\\ | Renamed\n09:49:51 | [secret_project]_detailed_design.pptx | Old\n59801816 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\design\\ | Renamed\nwinter_whether_advisory.zip | New\n2015-03-24 | 59802408 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\design\\ | Renamed\n09:50:08 | [secret_project]_revised_points.ppt | Old\n59802544 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\design\\ | Renamed\nwinter_storm.amr | New\n2015-03-24 | 59803456 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\design\\ | Renamed\n09:50:49 | [secret_project]_design_concept.ppt | Old\n59803592 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\design\\ | Renamed\nspace_and_earth.mp4 | New\n2015-03-24 | 59814352 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\final\\ | Renamed\n09:52:35 | [secret_project]_final_meeting.pptx | Old\n59814488 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\final\\ | Renamed\ndo_u_wanna_build_a_snow_man.mp3 | New\n2015-03-24 | 59814904 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\n09:52:56 | (secret_project)_market_analysis.xlsx | Old\n59815040 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\nnew_years_day.jpg | New\n2015-03-24 | 59815232 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\n09:53:08 | (secret_project)_market_shares.xls | Old\n59815360 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\nsuper_bowl.avi | New\n2015-03-24 | 59815536 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\n09:53:38 | (secret_project)_price_analysis_#1.xlsx | Old\n59815680 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\nmy_favorite_movies.7z | New\n2015-03-24 | 59815968 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\n09:53:52 | (secret_project)_price_analysis_#2.xls | Old\n59816104 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\nmy_favorite_cars.db | New\n2015-03-24 | 59816312 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\n09:54:05 | (secret_project)_pricing_decision.xlsx | Old\n59816448 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\pricing decision\\ | Renamed\nhappy_holiday.jpg | New\n2015-03-24 | 59816880 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress\\ | Renamed\n09:54:23 | [secret_project]_progress_#1.docx | Old\n59817008 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress\\ | Renamed\nmy_smartphone.png | New\n2015-03-24 | 59817984 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress\\ | Renamed\n09:54:43 | [secret_project]_progress_#2.docx | Old\n59818112 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress\\ | Renamed\nnew_year_calendar.one | New\n2015-03-24 | 59818320 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress\\ | Renamed\n09:54:52 | [secret_project]_progress_#3.doc | Old\n59818448 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\progress\\ | Renamed\nmy_friends.svg | New\n2015-03-24 | 59818624 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\proposal\\ | Renamed\n09:55:08 | [secret_project]_detailed_proposal.docx | Old\n59818768 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\proposal\\ | Renamed\na_gift_from_you.gif | New\n2015-03-24 | 59818976 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\proposal\\ | Renamed\n09:55:17 | [secret_project]_proposal.docx | Old\n59819096 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\proposal\\ | Renamed\nlandscape.png | New\n2015-03-24 | 59819272 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\n09:55:32 | [secret_project]_technical_review_#1.docx | Old\n59819416 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\ndiary_#1d.txt | New\n2015-03-24 | 59819592 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\n09:55:42 | [secret_project]_technical_review_#1.pptx | Old\n59819736 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\ndiary_#1p.txt | New\n2015-03-24 | 59819912 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\n09:55:53 | [secret_project]_technical_review_#2.docx | Old\n59820056 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\ndiary_#2d.txt | New\n2015-03-24 | 59823280 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\n09:56:09 | [secret_project]_technical_review_#2.ppt | Old\n59823424 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\ndiary_#2p.txt | New\n2015-03-24 | 59823600 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\n09:56:14 | [secret_project]_technical_review_#3.doc | Old\n59823744 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\ndiary_#3d.txt | New\n2015-03-24 | 59823920 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\n09:56:20 | [secret_project]_technical_review_#3.ppt | Old\n59824064 | \\Users\\informant\\Desktop\\S data\\Secret Project Data\\technical review\\ | Renamed\ndiary_#3p.txt | New\n(Timezone is applied)"
+  },
+  "DLC-025": {
+    "answer": "Timestamp | Directory Path | Source\n2015-03-24 | E:\\Secret Project Data\\ | ShellBag\n10:00:19 | (created)\n2015-03-24 | E:\\Secret Project Data\\technical review\\ | ShellBag\n10:01:11 | (created)\n2015-03-24 | E:\\Secret Project Data\\proposal\\ | ShellBag\n10:01:14 | (created)\n2015-03-24 | E:\\Secret Project Data\\progress\\ | ShellBag\n10:01:15 | (created)\n2015-03-24 | E:\\Secret Project Data\\pricing decision\\ | ShellBag\n10:01:17 | (created)\n2015-03-24 | E:\\Secret Project Data\\design\\ | ShellBag\n10:01:29 | (last accessed)\n2015-03-24 | E:\\Secret Project Data\\ | ShellBag\n16:54:07 | (last accessed)\n2015-03-24 | E:\\Secret Project Data\\progress\\ | ShellBag\n16:54:07 | (last accessed)\n(Timezone is applied)"
+  },
+  "DLC-026": {
+    "answer": "Timestamp | Directory Path | Source\n2015-03-24 | E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\ | JumpList\n10:01:23\n2015-03-24 | E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\ppt\\ | JumpList\n10:01:29\n2015-03-24 | E:\\Secret Project Data\\design\\winter_whether_advisory.zip\\ | ShellBag\n10:01:29 | (created)\n(Timezone is applied)"
+  },
+  "DLC-032": {
+    "answer": "Windows default CD/DVD burning feature\n(-> No 3rd party application was used for burning CD-R)"
+  },
+  "DLC-033": {
+    "answer": "Timestamp | Source | Description\n2015-03-24 | $UsnJrnl | Burning Type 2: With a CD/DVD/ player (Mastered)\n15:47:47 | --------------------\n> DAT67383.tmp, DAT34216.tmp\n> FIL39751.tmp, POST39751.tmp\n2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)\n15:47:47 | (System)\n2015-03-24 | $UsnJrnl | Burning Type 2: With a CD/DVD/ player (Mastered)\n15:56:01 | --------------------\n> DAT32224.tmp, DAT08538.tmp\n> FIL66692.tmp, POST66692.tmp\n2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)\n15:56:11 | (System)\n2015-03-24 | $UsnJrnl | Burning Type 2: With a CD/DVD/ player (Mastered)\n16:24:19 | --------------------\n> DAT67829.tmp, DAT74017.tmp\n> FIL51898.tmp, POST51898.tmp\n2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)\n16:24:46 | (System)\n2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)\n16:41:21 | (System) | --------------------\n> DAT85234.tmp, DAT11399.tmp\n> FIL61821.tmp, POST61821.tmp\n2015-03-24 | Event Log | Burning Type 2: With a CD/DVD/ player (Mastered)\n16:41:21 | (System)\n2015-03-24 | Registry | Selecting the method ‘Type 1: Like a USB flash drive’\n16:53:16 | (Burning Option) | --------------------\n> A registry key was updated because the suspect\nselected a new method for burning CD-R\n> It can be inferred from timestamps of RM#3 image\n2015-03-24 | RM#3 image | Formatting Type 1: Like a USB flash drive\n16:53:17\n2015-03-24 | RM#3 image | Burning Type 1: Like a USB flash drive\n16:54 ~ 16:58 | --------------------\n> Creating 17 confidential files\n> Renaming files\n> Creating 3 meaningless files\n> Deleting 17 confidential files\n(Timezone is applied)"
+  },
+  "DLC-034": {
+    "answer": [
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\de\\winter_storm.amr",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\de\\winter_whether_advisory.zip",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\pd\\my_favorite_cars.db",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\pd\\my_favorite_movies.7z",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\pd\\new_years_day.jpg",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\pd\\super_bowl.avi",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prog\\my_friends.svg",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prog\\my_smartphone.png",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prog\\new_year_calendar.one",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prop\\a_gift_from_you.gif",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\prop\\landscape.png",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr\\diary_#1d.txt",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr\\diary_#1p.txt",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr\\diary_#2d.txt",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr\\diary_#2p.txt",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr\\diary_#3d.txt",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\tr\\diary_#3p.txt",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Penguins.jpg",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Koala.jpg",
+      "\\Users\\informant\\AppData\\Local\\Microsoft\\Windows\\Burn\\Burn\\Tulips.jpg"
+    ]
+  },
+  "DLC-035": {
+    "answer": "Timestamp | File (or Directory) Path | Source\n2015-03-24 | D:\\de\\winter_whether_advisory.zip\\ | JumpList\n16:44:13\n2015-03-24 | D:\\de\\winter_whether_advisory.zip\\ppt\\ | JumpList\n16:44:14\n2015-03-24 | D:\\de\\winter_whether_advisory.zip\\ppt\\slides\\ | JumpList\n16:44:16\n2015-03-24 | D:\\de\\winter_whether_advisory.zip\\ppt\\slideMasters\\ | JumpList\n16:44:18\n2015-03-24 | D:\\de\\winter_whether_advisory.zip | .LNK\n16:44:18 | (Windows)\n2015-03-24 | D:\\Penguins.jpg | .LNK\n17:01:10 | (Windows)\n2015-03-24 | D:\\Koala.jpg | .LNK\n17:01:12 | (Windows)\n2015-03-24 | D:\\Tulips.jpg | .LNK\n17:01:14 | (Windows)\n(Timezone is applied)"
+  },
+  "DLC-050": {
+    "answer": "Outlook OST files were excluded by the following snapshot configuration.\nHKLM\\System\\CurrentControlSet\\Control\\BackupRestore\\FilesNotToSnapshot\\\n> OutlookOST: $UserProfile$\\AppData\\Local\\Microsoft\\Outlook\\*.ost"
+  },
+  "DLC-053": {
+    "answer": "Recovery | Filename (Path) | Format | Filesize | Viewable\nType\nMetadata | \\DESIGN\\winter_storm.amr | PPT | 13.8 MB O\n\\DESIGN\\winter_whether_advisory.zip | PPTX | 15.6 MB O\n(FAT | \\pricing decision\\my_favorite_cars.db | XLS | 1.20 MB O\nDirectory | \\pricing decision\\my_favorite_movies.7z | XLSX | 97.7 KB O\nEntry) | \\pricing decision\\new_years_day.jpg | XLSX | 9.76 MB O\n\\pricing decision\\super_bowl.avi | XLS | 9.81 MB O\n\\PROGRESS\\my_friends.svg | DOC | 57.0 KB O\n\\PROGRESS\\my_smartphone.png | DOCX | 4.23 MB O\n\\PROGRESS\\new_year_calendar.one | DOCX | 26.7 KB O\n\\PROPOSAL\\a_gift_from_you.gif | DOCX | 33.5 MB O\n\\PROPOSAL\\landscape.png | DOCX | 6.18 MB O\n\\technical review\\diary_#1d.txt | DOCX | 118 KB | O\n\\technical review\\diary_#1p.txt | PPTX | 447 KB | O\n\\technical review\\diary_#2d.txt | DOCX | 643 KB | O\n\\technical review\\diary_#2p.txt | PPT | 1.10 MB O\n\\technical review\\diary_#3d.txt | DOC | 2.25 MB O\n\\technical review\\diary_#3p.txt | PPT | 317 KB | O\nCarving | - All other files do not have a relationship with this scenario.\n- Results from TestData (PhotoRec)\n> OGG, 3GP, GIF, JPG, XLS, DOC, MOV, MP4, MPG, PNG, TIF, WMA,\nWMV, XML…"
+  },
+  "DLC-054": {
+    "answer": "Quick format for deleting data"
+  },
+  "DLC-055": {
+    "answer": "Filename | Format | Filesize | JumpList and ShellBag entry in PC\nwinter_storm.amr | PPT | 13.8 MB | None\nwinter_whether_advisory.zip PPTX | 15.6 MB E:\\Secret Project Data\\design\\winter_whether_advisory.zip\nmy_favorite_cars.db | XLS | 1.20 MB | None\nmy_favorite_movies.7z | XLSX | 97.7 KB | None\nnew_years_day.jpg | XLSX | 9.76 MB | None\nsuper_bowl.avi | XLS | 9.81 MB | None\nmy_friends.svg | DOC | 57.0 KB | None\nmy_smartphone.png | DOCX | 4.23 MB | None\nnew_year_calendar.one | DOCX | 26.7 KB | None\na_gift_from_you.gif | DOCX | 33.5 MB | None\nlandscape.png | DOCX | 6.18 MB | None\ndiary_#1d.txt | DOCX | 118 KB | None\ndiary_#1p.txt | PPTX | 447 KB | None\ndiary_#2d.txt | DOCX | 643 KB | None\ndiary_#2p.txt | PPT | 1.10 MB | None\ndiary_#3d.txt | DOC | 2.25 MB | None\ndiary_#3p.txt | PPT | 317 KB | None\n(Timezone is applied)"
+  },
+  "DLC-056": {
+    "answer": "Recovery | Filename inferred from | Format | Filesize | Viewable\nType | the First Page & its storage format\nData | [secret_project]_revised_points.ppt | PPT | 13.8 MB | O\nCarving | [secret_project]_detailed_design.pptx | PPTX | 15.6 MB | O\n[secret_project]_price_analysis_#1.xlsx | XLSX | 97.7 KB | O\n[secret_project]_price_analysis_#2.xls | XLS | 1.20 MB | O\n[secret_project]_market_analysis.xlsx | XLSX | 9.76 MB | O\n[secret_project]_market_shares.xls | XLS | 9.81 MB | O\n[secret_project]_progress_#1.docx | DOCX | 4.23 MB | O\n[secret_project]_progress_#2.docx | DOCX | 26.7 KB | O\n[secret_project]_progress_#3.doc | DOC | 56.0 KB | O\n[secret_project]_detailed_proposal.docx | DOCX | - | Partial\n[secret_project]_proposal.docx | DOCX | 6.18 MB | O\n[secret_project]_technical_review_#1.docx | DOCX | 118 KB | O\n[secret_project]_technical_review_#1.pptx | PPTX | 447 KB | O\n[secret_project]_technical_review_#2.docx | DOCX | 643 KB | O\n[secret_project]_technical_review_#2.ppt | PPT | 1.10 MB | O\n[secret_project]_technical_review_#3.doc | DOC | 2.25 MB | O\n[secret_project]_technical_review_#3.ppt | PPT | 317 KB | O"
+  },
+  "DLC-057": {
+    "answer": "(1) Formatting CD-R (Burning Type 1: Like a USB flash drive)\n(2) Copying confidential files and some meaningless files to CD-R\n(3) Deleting confidential files from CD-R for hiding them"
+  },
+  "DLC-090": {
+    "answer": "2015-03-23T18:02:09Z"
+  }
+}

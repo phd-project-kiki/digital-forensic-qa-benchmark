@@ -1,0 +1,28 @@
+{
+  "reference": {
+    "total": 120,
+    "eligible": 116,
+    "evaluated": 71,
+    "pending": 45,
+    "mean_score": 1.0,
+    "complete_mean": null,
+    "status_counts": {
+      "human_review_pending": 45,
+      "scored": 71,
+      "qualitative": 4
+    }
+  },
+  "evidence": {
+    "total": 120,
+    "eligible": 17,
+    "evaluated": 17,
+    "pending": 0,
+    "mean_score": 1.0,
+    "complete_mean": 1.0,
+    "status_counts": {
+      "not_validated": 99,
+      "scored": 17,
+      "qualitative": 4
+    }
+  }
+}
